@@ -1,0 +1,974 @@
+{
+  "report_metadata": {
+    "client_name": "Apple Inc.",
+    "date_generated": "2026-05-08",
+    "industry": "Consumer Electronics / Technology",
+    "hq_location": "Cupertino, California, United States",
+    "employees": "166,000",
+    "annual_revenue": "$416 billion (FY2025)",
+    "leadership": [
+      {
+        "role": "Chief Executive Officer",
+        "name": "Tim Cook",
+        "linkedin": null
+      },
+      {
+        "role": "CEO-Designate (effective September 1, 2026)",
+        "name": "John Ternus",
+        "linkedin": "https://www.linkedin.com/in/john-ternus-2392b76"
+      },
+      {
+        "role": "Senior Vice President and Chief Financial Officer",
+        "name": "Kevan Parekh",
+        "linkedin": "https://www.linkedin.com/in/kevan-parekh-231377"
+      },
+      {
+        "role": "Senior Vice President, Software Engineering",
+        "name": "Craig Federighi",
+        "linkedin": null
+      },
+      {
+        "role": "Senior Vice President, Services and Health",
+        "name": "Eddy Cue",
+        "linkedin": "https://www.linkedin.com/in/eddy-cue-7483301"
+      },
+      {
+        "role": "Senior Vice President, Worldwide Marketing",
+        "name": "Greg Joswiak",
+        "linkedin": null
+      },
+      {
+        "role": "Chief Operating Officer",
+        "name": "Sabih Khan",
+        "linkedin": null
+      },
+      {
+        "role": "Senior Vice President, Retail + People",
+        "name": "Deirdre O'Brien",
+        "linkedin": null
+      },
+      {
+        "role": "Chief Hardware Officer",
+        "name": "Johny Srouji",
+        "linkedin": null
+      },
+      {
+        "role": "Senior Vice President and General Counsel",
+        "name": "Jennifer Newstead",
+        "linkedin": null
+      }
+    ],
+    "ticker": "AAPL",
+    "market_cap": "$3.77 trillion (April 2026)",
+    "key_digital_properties": [
+      "https://www.apple.com/",
+      "https://support.apple.com/",
+      "https://music.apple.com/",
+      "https://icloud.com/",
+      "Apple Store (iOS)",
+      "Apple Support (iOS)",
+      "Apple Music (iOS / Android)"
+    ]
+  },
+  "executive_summary": "Apple Inc. operates one of the most massive digital ecosystems on earth, with over 2.5 billion active devices and a services business generating $31 billion per quarter at an all-time-high growth rate. The company's public narrative positions digital experience as inseparable from ecosystem loyalty and brand trust, while a CEO transition from Tim Cook to John Ternus signals a hardware-engineering-led next chapter. Beneath the surface, recurring iCloud outages, App Store loading complaints, and user-reported service disruptions point to meaningful friction at scale that DEM could illuminate. Apple is actively hiring over 130 SRE and observability engineers — including dedicated Observability SRE roles — yet no evidence of Dynatrace, Datadog, or New Relic adoption exists publicly, suggesting a largely in-house observability stack ripe for displacement. Competitors Samsung and Google are aggressively investing in AI-powered digital experiences across devices, creating urgency for Apple to maintain its experience quality moat.",
+  "dem_revenue_estimate": {
+    "primary_domain": "https://www.apple.com/",
+    "total_rum_consuming_sessions": 4966783344,
+    "estimated_rum_only_annual_revenue": {
+      "low": 11175000,
+      "midpoint": 14900000,
+      "high": 18625000
+    },
+    "pricing_model": {
+      "low_price_per_session": 0.00225,
+      "mid_price_per_session": 0.003,
+      "high_price_per_session": 0.00375
+    }
+  },
+  "applications": [
+    {
+      "name": "Apple.com",
+      "type": "web",
+      "domain": "https://www.apple.com/",
+      "monthly_visits": 849720000,
+      "annual_visits": 10196640000,
+      "bounce_rate": 0.5129,
+      "rum_consuming_sessions": 4966783344,
+      "priority_user_journeys": [
+        "Product browse and configure (iPhone, Mac, iPad, Watch)",
+        "Online purchase and checkout (Apple Store)",
+        "Trade-in valuation and submission",
+        "Apple Intelligence and AI feature exploration",
+        "Compare products and accessories",
+        "Locate an Apple Store (retail locator)",
+        "Financing and Apple Card application",
+        "Order status tracking and delivery management"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "Sleek design and intuitive navigation",
+          "Seamless product configuration experience",
+          "Fast checkout with Apple Pay integration",
+          "Consistent branding and visual polish"
+        ],
+        "top_negative_themes": [
+          "Slow page loads during product launch events",
+          "Intermittent checkout errors under high demand",
+          "Limited customization visibility for build-to-order Macs",
+          "Accessibility complaints on certain product comparison pages"
+        ]
+      },
+      "competitive_observability_tools": [],
+      "third_party_services": {
+        "analytics": ["Apple Internal Analytics"],
+        "ecommerce": ["Apple Store (proprietary)"],
+        "payments": ["Apple Pay", "Apple Card"],
+        "security_cdn": ["Apple CDN (cdn-apple.com, mzstatic.com)", "Akamai", "Fastly"],
+        "marketing": ["Apple Internal Attribution"],
+        "social": [],
+        "video": ["Apple TV+ embed", "YouTube embed"],
+        "performance": [],
+        "other": ["Apple Maps (maps.apple)", "Apple Sign-In"]
+      }
+    },
+    {
+      "name": "Apple Support",
+      "type": "web",
+      "domain": "https://support.apple.com/",
+      "monthly_visits": 61500000,
+      "annual_visits": 738000000,
+      "bounce_rate": 0.6315,
+      "rum_consuming_sessions": 271953000,
+      "priority_user_journeys": [
+        "Search and find troubleshooting article",
+        "Initiate chat or call with support agent",
+        "Schedule Genius Bar appointment",
+        "Check repair status",
+        "Download software updates and manuals",
+        "Community forum browse and post"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "Comprehensive knowledge base articles",
+          "Easy appointment scheduling",
+          "Helpful community forum responses"
+        ],
+        "top_negative_themes": [
+          "Login and authentication errors reported on Downdetector",
+          "Slow page loads on support article pages",
+          "Difficulty navigating to correct support flow"
+        ]
+      },
+      "competitive_observability_tools": [],
+      "third_party_services": {
+        "analytics": ["Apple Internal Analytics"],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": ["Apple CDN", "Akamai"],
+        "marketing": [],
+        "social": [],
+        "video": ["YouTube embed"],
+        "performance": [],
+        "other": ["Apple Sign-In", "Apple Community Forums"]
+      }
+    },
+    {
+      "name": "Apple Music (Web)",
+      "type": "web",
+      "domain": "https://music.apple.com/",
+      "monthly_visits": 49900000,
+      "annual_visits": 598800000,
+      "bounce_rate": 0.4955,
+      "rum_consuming_sessions": 302094600,
+      "priority_user_journeys": [
+        "Search and stream music",
+        "Browse curated playlists and new releases",
+        "Manage subscription and billing",
+        "Share playlists and social listening",
+        "Lyrics view and sing-along"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "Vast music library and curation quality",
+          "Spatial Audio and lossless audio support",
+          "Tight integration with Apple ecosystem"
+        ],
+        "top_negative_themes": [
+          "Slow music upload reported by users (May 2026)",
+          "Web player performance lags behind native app",
+          "Playlist syncing issues across devices"
+        ]
+      },
+      "competitive_observability_tools": [],
+      "third_party_services": {
+        "analytics": ["Apple Internal Analytics"],
+        "ecommerce": [],
+        "payments": ["Apple Pay"],
+        "security_cdn": ["Apple CDN (mzstatic.com)"],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    },
+    {
+      "name": "iCloud",
+      "type": "web",
+      "domain": "https://icloud.com/",
+      "monthly_visits": null,
+      "annual_visits": null,
+      "bounce_rate": null,
+      "rum_consuming_sessions": null,
+      "priority_user_journeys": [
+        "Sign in and access iCloud Drive files",
+        "View and manage Photos library",
+        "Access iCloud Mail",
+        "Use iWork apps (Pages, Numbers, Keynote)",
+        "Find My device location lookup",
+        "Manage iCloud storage and subscription"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "Seamless cross-device synchronization",
+          "Privacy-focused architecture",
+          "Integration with Apple ecosystem"
+        ],
+        "top_negative_themes": [
+          "iCloud Mail server busy errors (May 2026 — Australia, US, Germany)",
+          "Major outage June 25, 2025 affecting Photos, Mail, Find My",
+          "Sync failures and save/sync issues reported on Downdetector",
+          "Sign-in problems reported frequently"
+        ]
+      },
+      "competitive_observability_tools": [],
+      "third_party_services": {
+        "analytics": ["Apple Internal Analytics"],
+        "ecommerce": [],
+        "payments": ["Apple Pay"],
+        "security_cdn": ["Apple CDN", "Apple Private Relay"],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": ["Apple Sign-In", "Private Cloud Compute"]
+      }
+    },
+    {
+      "name": "Apple Store (iOS App)",
+      "type": "mobile",
+      "domain": "https://apps.apple.com/us/app/apple-store/id375380948",
+      "monthly_visits": null,
+      "annual_visits": null,
+      "bounce_rate": null,
+      "rum_consuming_sessions": null,
+      "priority_user_journeys": [
+        "Browse and purchase Apple products",
+        "Schedule in-store pickup or delivery",
+        "Check order status",
+        "Trade-in device valuation",
+        "Book Today at Apple sessions",
+        "Access personalized recommendations"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "Clean, intuitive shopping experience",
+          "Easy Apple Pay checkout",
+          "Personalized product recommendations"
+        ],
+        "top_negative_themes": [
+          "App Store app not loading (user reports May 2026)",
+          "Crashes during high-demand product launches",
+          "Slow performance during pre-order windows"
+        ]
+      },
+      "competitive_observability_tools": [],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": [],
+        "payments": ["Apple Pay", "Apple Card"],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Apple Support (iOS App)",
+      "type": "mobile",
+      "domain": "https://apps.apple.com/us/app/apple-support/id1130498044",
+      "monthly_visits": null,
+      "annual_visits": null,
+      "bounce_rate": null,
+      "rum_consuming_sessions": null,
+      "priority_user_journeys": [
+        "Diagnose device issue via guided flow",
+        "Initiate chat or phone support",
+        "Schedule Genius Bar appointment",
+        "Check repair status",
+        "Browse support articles"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "Easy device diagnostics",
+          "Quick access to support channels"
+        ],
+        "top_negative_themes": [
+          "Login and authentication failures",
+          "App crashes on older devices",
+          "Long wait times for chat support"
+        ]
+      },
+      "competitive_observability_tools": [],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Apple Music (iOS / Android App)",
+      "type": "mobile",
+      "domain": "https://apps.apple.com/us/app/apple-music/id1108187390",
+      "monthly_visits": null,
+      "annual_visits": null,
+      "bounce_rate": null,
+      "rum_consuming_sessions": null,
+      "priority_user_journeys": [
+        "Search and stream music",
+        "Discover new music via For You",
+        "Download for offline playback",
+        "Manage subscription",
+        "Use Spatial Audio and Dolby Atmos",
+        "Share and collaborate on playlists"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "positive",
+        "top_positive_themes": [
+          "Spatial Audio and lossless quality",
+          "Deep Apple ecosystem integration",
+          "Curated playlists and radio stations"
+        ],
+        "top_negative_themes": [
+          "Podcast and music app won't open (user reports May 2026)",
+          "Android app less polished than iOS version",
+          "Library syncing delays across devices"
+        ]
+      },
+      "competitive_observability_tools": [],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": [],
+        "payments": ["Apple Pay", "Google Play Billing (Android)"],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    }
+  ],
+  "pillars": {
+    "leadership_strategic_signals": [
+      {
+        "id": "LS-001",
+        "app_ref": null,
+        "type": "earnings_call",
+        "headline": "Tim Cook celebrates record Q1 FY2026 with Services at all-time high of $30B",
+        "detail": "On the Q1 FY2026 earnings call (Jan 29, 2026), CEO Tim Cook stated: 'We are reporting our best-ever quarter with $143.8 billion in revenue, up 16% from a year ago and exceeding our expectations.' Services revenue reached $30 billion, up 14% YoY, with all-time records in advertising, cloud services, music, and payment services.",
+        "source_name": "Apple Q1 FY2026 Earnings Call Transcript",
+        "source_url": "https://finance.yahoo.com/quote/AAPL/earnings/AAPL-Q1-2026-earnings_call-406161.html",
+        "source_date": "2026-01-29",
+        "speaker_or_author": "Tim Cook",
+        "speaker_title": "Chief Executive Officer",
+        "monetary_impact": "$143.8B quarterly revenue; $30B services revenue",
+        "tags": ["earnings", "services", "revenue_record", "digital_channels"]
+      },
+      {
+        "id": "LS-002",
+        "app_ref": null,
+        "type": "earnings_call",
+        "headline": "Tim Cook reports best March quarter ever with Services hitting $31B all-time record",
+        "detail": "On the Q2 FY2026 earnings call (Apr 30, 2026), Tim Cook stated: 'Today Apple is proud to report our best March quarter ever, with revenue of $111.2 billion and double-digit growth across every geographic segment.' Services revenue reached $31 billion, up 16.3% YoY — another all-time record. The installed base exceeded 2.5 billion active devices.",
+        "source_name": "Apple Q2 FY2026 Earnings Press Release",
+        "source_url": "https://www.apple.com/newsroom/2026/04/apple-reports-second-quarter-results/",
+        "source_date": "2026-04-30",
+        "speaker_or_author": "Tim Cook",
+        "speaker_title": "Chief Executive Officer",
+        "monetary_impact": "$111.2B quarterly revenue; $31B services revenue; 2.5B+ active devices",
+        "tags": ["earnings", "services", "revenue_record", "installed_base"]
+      },
+      {
+        "id": "LS-003",
+        "app_ref": null,
+        "type": "press_release",
+        "headline": "Tim Cook stepping down; John Ternus named successor CEO effective September 2026",
+        "detail": "Apple announced on April 21, 2026 that Tim Cook will transition to Executive Chairman on September 1, 2026, with SVP of Hardware Engineering John Ternus becoming CEO. Cook stated on the Q2 earnings call: 'There is no one on this planet I trust more to lead Apple into the future than John Ternus.' Under Cook, Apple's market cap grew from $350B to over $4 trillion.",
+        "source_name": "TechCrunch",
+        "source_url": "https://techcrunch.com/2026/04/21/apple-tim-cook-ceo-15-year-legacy-takeaways-ios-silicon-china-trillion-ai/",
+        "source_date": "2026-04-21",
+        "speaker_or_author": "Tim Cook",
+        "speaker_title": "Chief Executive Officer",
+        "monetary_impact": "$4 trillion market capitalization",
+        "tags": ["ceo_transition", "leadership_change", "strategic_direction"]
+      },
+      {
+        "id": "LS-004",
+        "app_ref": null,
+        "type": "press_release",
+        "headline": "Apple commits $600B to US investment including American Manufacturing Program",
+        "detail": "In August 2025, Apple announced a $100B additional investment in America, bringing total US commitment to $600B over four years. Tim Cook stated: 'Today, we're proud to increase our investments across the United States to $600 billion over four years and launch our new American Manufacturing Program.' Apple plans to hire 20,000 people focused on R&D, silicon engineering, software development, and AI/ML.",
+        "source_name": "Apple Newsroom",
+        "source_url": "https://www.apple.com/newsroom/2025/08/apple-increases-us-commitment-to-600-billion-usd-announces-ambitious-program/",
+        "source_date": "2025-08-06",
+        "speaker_or_author": "Tim Cook",
+        "speaker_title": "Chief Executive Officer",
+        "monetary_impact": "$600B US investment over 4 years; 20,000 new hires",
+        "tags": ["investment", "manufacturing", "US_commitment", "hiring"]
+      },
+      {
+        "id": "LS-005",
+        "app_ref": null,
+        "type": "keynote",
+        "headline": "Craig Federighi acknowledges Apple Intelligence delays, reaffirms quality commitment",
+        "detail": "At WWDC 2025, SVP of Software Engineering Craig Federighi stated: 'We're continuing our work to deliver the features that make Siri even more personal. This work needed more time to reach our high-quality bar, and we look forward to sharing more about it in the coming year.' Apple is investing heavily in on-device AI via Apple Intelligence and Private Cloud Compute.",
+        "source_name": "Forbes",
+        "source_url": "https://www.forbes.com/sites/timbajarin/2025/06/19/apples-ai-approach-innovation-criticism-and-the-road-ahead/",
+        "source_date": "2025-06-19",
+        "speaker_or_author": "Craig Federighi",
+        "speaker_title": "Senior Vice President, Software Engineering",
+        "monetary_impact": null,
+        "tags": ["apple_intelligence", "AI", "siri", "quality", "WWDC"]
+      }
+    ],
+    "digital_reputation_user_sentiment": [
+      {
+        "id": "DR-001",
+        "app_ref": "iCloud",
+        "type": "outage_report",
+        "headline": "Major iCloud outage on June 25, 2025 disrupts Photos, Mail, and Find My",
+        "detail": "On June 25, 2025, Apple's iCloud services experienced a significant disruption affecting iCloud Mail, Photos, Find My, and the iWork suite globally. Apple's System Status page confirmed services were 'unavailable for some users.' Social media platforms buzzed with frustrated users. The outage affected both individual users and businesses relying on iCloud for productivity.",
+        "source_name": "TechBeams",
+        "source_url": "https://techbeams.com/apple/apple-icloud-outage-hits-users/",
+        "source_date": "2025-06-25",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["outage", "icloud", "mail", "photos", "find_my", "service_disruption"]
+      },
+      {
+        "id": "DR-002",
+        "app_ref": "iCloud",
+        "type": "social_sentiment",
+        "headline": "Recurring iCloud Mail 'server busy' errors reported globally in May 2026",
+        "detail": "StatusGator recorded 68 user-submitted outage reports in a 24-hour period (May 7, 2026) for Apple services. Top issues included iCloud Mail 'server busy' errors in Australia, US, and Germany, sign-in problems (11 reports), connectivity issues (7 reports), and error messages (6 reports). Users reported inability to view or sync email across multiple regions.",
+        "source_name": "StatusGator",
+        "source_url": "https://statusgator.com/services/apple",
+        "source_date": "2026-05-07",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["icloud_mail", "outage", "user_complaints", "global", "server_error"]
+      },
+      {
+        "id": "DR-003",
+        "app_ref": "Apple Store (iOS App)",
+        "type": "user_review",
+        "headline": "Users report App Store loading failures and service disruptions in May 2026",
+        "detail": "IsDown captured multiple user reports in May 2026 including: 'What happened to the App Store app???' (May 6), Apple Music and Podcasts not opening (May 2), Apple TV+ black screen on load (Apr 28), and Apple Pay wallet transfer failures (Apr 30). These reports span multiple Apple services and suggest intermittent frontend reliability issues affecting customer-facing apps.",
+        "source_name": "IsDown",
+        "source_url": "https://isdown.app/status/apple",
+        "source_date": "2026-05-07",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["app_store", "apple_tv", "apple_pay", "user_complaints", "app_loading"]
+      },
+      {
+        "id": "DR-004",
+        "app_ref": null,
+        "type": "social_sentiment",
+        "headline": "Downdetector shows persistent iCloud sync and login issues",
+        "detail": "Downdetector's iCloud status page shows ongoing user-reported problems with the top issues being App (42%), Save/Sync (38%), and Login (13%). These recurring complaints indicate structural friction in Apple's cloud services that DEM instrumentation could detect, diagnose, and help resolve proactively.",
+        "source_name": "Downdetector",
+        "source_url": "https://downdetector.com/status/icloud/",
+        "source_date": "2026-05-07",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["icloud", "sync", "login", "downdetector", "user_frustration"]
+      }
+    ],
+    "financial_earnings_signals": [
+      {
+        "id": "FE-001",
+        "app_ref": null,
+        "type": "earnings_call",
+        "headline": "Apple Services revenue hits $31B all-time record in Q2 FY2026, up 16.3% YoY",
+        "detail": "In Q2 FY2026, Apple's Services segment reached $31 billion in revenue — a new all-time record — growing 16.3% YoY with a 76.7% gross margin. Services include App Store, Apple Music, iCloud, Apple Pay, Apple TV+, Apple Arcade, advertising, and AppleCare. Double-digit growth was achieved in both developed and emerging markets.",
+        "source_name": "MacRumors",
+        "source_url": "https://www.macrumors.com/2026/04/30/apple-2q-2026-earnings/",
+        "source_date": "2026-04-30",
+        "speaker_or_author": "Kevan Parekh",
+        "speaker_title": "Chief Financial Officer",
+        "monetary_impact": "$31B services revenue; 76.7% services gross margin",
+        "tags": ["services", "revenue", "all_time_high", "digital_revenue"]
+      },
+      {
+        "id": "FE-002",
+        "app_ref": null,
+        "type": "earnings_call",
+        "headline": "Installed base exceeds 2.5 billion active devices — all-time high across all categories",
+        "detail": "CFO Kevan Parekh noted on the Q2 FY2026 earnings call: 'Continued strong customer demand for our products and services once again helped us achieve a new all-time high for our installed base of active devices across all major product categories and geographic segments.' This massive installed base drives services revenue and amplifies the impact of any digital experience friction.",
+        "source_name": "The Motley Fool",
+        "source_url": "https://www.fool.com/earnings/call-transcripts/2026/04/30/apple-aapl-q2-2026-earnings-call-transcript/",
+        "source_date": "2026-04-30",
+        "speaker_or_author": "Kevan Parekh",
+        "speaker_title": "Chief Financial Officer",
+        "monetary_impact": "2.5B+ active devices",
+        "tags": ["installed_base", "ecosystem", "scale", "digital_engagement"]
+      },
+      {
+        "id": "FE-003",
+        "app_ref": null,
+        "type": "earnings_call",
+        "headline": "Apple FY2025 annual revenue reaches $416B with $112B net income",
+        "detail": "Apple's fiscal year 2025 (ended September 27, 2025) produced $416 billion in total revenue and $112 billion in net income. The company's market capitalization exceeded $3.77 trillion. Services revenue for FY2025 is projected to surpass $100 billion annually, making it the fastest-growing segment and a critical digital revenue stream.",
+        "source_name": "Wikipedia / Apple Inc.",
+        "source_url": "https://en.wikipedia.org/wiki/Apple_Inc.",
+        "source_date": "2025-09-27",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": "$416B revenue; $112B net income; $3.77T market cap",
+        "tags": ["annual_revenue", "net_income", "market_cap", "financial_performance"]
+      },
+      {
+        "id": "FE-004",
+        "app_ref": null,
+        "type": "earnings_call",
+        "headline": "Q2 FY2026 gross margin reaches 49.3% with Services margin at 76.7%",
+        "detail": "Apple's overall gross margin in Q2 FY2026 was 49.3%, up 110 basis points sequentially and above guidance. Services gross margin was 76.7%, up 20 basis points sequentially, reflecting the high-margin nature of digital services. Operating cash flow was $28.7 billion for the quarter.",
+        "source_name": "9to5Mac",
+        "source_url": "https://9to5mac.com/2026/04/30/apple-reports-q2-2026-earnings-111-2-billion-in-revenue-up-17/",
+        "source_date": "2026-04-30",
+        "speaker_or_author": "Kevan Parekh",
+        "speaker_title": "Chief Financial Officer",
+        "monetary_impact": "49.3% gross margin; 76.7% services gross margin; $28.7B operating cash flow",
+        "tags": ["gross_margin", "services_margin", "cash_flow", "profitability"]
+      }
+    ],
+    "technology_talent_investment": [
+      {
+        "id": "TT-001",
+        "app_ref": null,
+        "type": "job_posting",
+        "headline": "Apple has 132+ open DevOps and Site Reliability Engineering positions",
+        "detail": "Apple's careers page lists 132 open positions in the 'Software and Services: DevOps and Site Reliability' team globally. Roles include Compute SRE, Cloud Network Reliability Engineering Manager, and Software Development Engineers focused on infrastructure. The descriptions emphasize reliability, scalability, observability, and uptime for mission-critical systems serving millions of users.",
+        "source_name": "Apple Careers",
+        "source_url": "https://jobs.apple.com/en-us/search?team=devops-and-site-reliability-SFTWR-DSR",
+        "source_date": "2026-05-07",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["SRE", "DevOps", "hiring", "reliability", "observability"]
+      },
+      {
+        "id": "TT-002",
+        "app_ref": null,
+        "type": "job_posting",
+        "headline": "Dedicated Observability SRE role posted for Apple Services Engineering in London",
+        "detail": "Apple posted an 'Observability Site Reliability Engineer' role in London specifically tasked with 'enabling other teams to better understand their infrastructure and services, providing world-class observability capabilities.' The role description states: 'SREs at Apple own the full infrastructure stack; from device driver performance debugging to content delivery network traffic management.' This signals significant internal investment in observability.",
+        "source_name": "Apple Careers",
+        "source_url": "https://jobs.apple.com/en-us/details/PIPE-200537110/observability-site-reliability-engineer",
+        "source_date": "2025-06-06",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["observability", "SRE", "London", "infrastructure", "CDN"]
+      },
+      {
+        "id": "TT-003",
+        "app_ref": null,
+        "type": "job_posting",
+        "headline": "Senior Software Engineer — Observability role for Apple Pay/Wallet team",
+        "detail": "Apple posted multiple 'Senior Software Engineer — Observability' roles in Cary, NC and Austin, TX for the Wallet, Payments, and Commerce (WPC) team. The description states: 'Apple Pay and Wallet are at the heart of how millions of people around the world make payments... We are looking for a Senior Software Engineer to help define how we build, observe, and operate these systems at massive scale.'",
+        "source_name": "Apple Careers",
+        "source_url": "https://jobs.apple.com/en-us/search?team=devops-and-site-reliability-SFTWR-DSR",
+        "source_date": "2026-05-06",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["observability", "apple_pay", "wallet", "payments", "software_engineering"]
+      },
+      {
+        "id": "TT-004",
+        "app_ref": null,
+        "type": "job_posting",
+        "headline": "103+ US-based DevOps and SRE roles focused on cloud infrastructure reliability",
+        "detail": "Apple's US job listings show 103 results for DevOps and Site Reliability roles. Key postings include 'Engineering Manager, Cloud Network Reliability' (Sunnyvale), 'Compute SRE' (Cupertino), and 'Site Reliability Engineer - ASE Media SRE' (Cupertino). The Compute SRE role emphasizes 'driving the reliability, scalability, and observability of our cloud platform' and ensuring 'uptime and performance of mission critical systems.'",
+        "source_name": "Apple Careers",
+        "source_url": "https://jobs.apple.com/en-us/search?location=united-states-USA&team=devops-and-site-reliability-SFTWR-DSR",
+        "source_date": "2026-05-07",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["SRE", "cloud", "infrastructure", "reliability", "US_hiring"]
+      }
+    ],
+    "transformation_strategic_initiatives": [
+      {
+        "id": "TS-001",
+        "app_ref": null,
+        "type": "product_launch",
+        "headline": "Apple Intelligence launches as on-device AI strategy across iOS, macOS, iPadOS",
+        "detail": "Apple Intelligence represents Apple's AI strategy, integrating on-device machine learning across its ecosystem. Features include generative tools in Photos, real-time design suggestions in Keynote/Pages, adaptive fitness plans in Fitness+, and conversational commerce in Apple Pay. Privacy is maintained through Private Cloud Compute, which processes AI workloads without exposing user data.",
+        "source_name": "Tech Times",
+        "source_url": "https://www.techtimes.com/articles/313746/20260105/future-apple-services-2026-ai-integration-cloud-strategy-seamless-ecosystem-growth.htm",
+        "source_date": "2026-01-05",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["apple_intelligence", "AI", "on_device", "private_cloud_compute", "privacy"]
+      },
+      {
+        "id": "TS-002",
+        "app_ref": null,
+        "type": "product_launch",
+        "headline": "iPhone 17 lineup and MacBook Neo drive record March quarter results",
+        "detail": "Apple launched the iPhone 17 family and MacBook Neo in early 2026, driving iPhone revenue to a March quarter record of $57 billion (+22% YoY). Tim Cook called it 'the most popular lineup in company history since launch through March.' MacBook Neo was described as 'captivating customers all around the world.'",
+        "source_name": "Apple Newsroom",
+        "source_url": "https://www.apple.com/newsroom/2026/04/apple-reports-second-quarter-results/",
+        "source_date": "2026-04-30",
+        "speaker_or_author": "Tim Cook",
+        "speaker_title": "Chief Executive Officer",
+        "monetary_impact": "$57B iPhone revenue in Q2 FY2026",
+        "tags": ["iPhone_17", "MacBook_Neo", "product_launch", "revenue_record"]
+      },
+      {
+        "id": "TS-003",
+        "app_ref": null,
+        "type": "org_change",
+        "headline": "Major executive restructuring signals Apple's next strategic chapter",
+        "detail": "In late 2025 and early 2026, Apple executed a series of leadership changes: John Giannandrea (SVP ML/AI Strategy) stepped down, Lisa Jackson (VP Environment/Policy) retired, Jennifer Newstead joined as General Counsel from Meta, and the design team was placed under John Ternus. Cook placed the design team under Ternus at the end of 2025, signaling the consolidation of hardware, design, and product vision under the incoming CEO.",
+        "source_name": "Technology Magazine",
+        "source_url": "https://technologymagazine.com/news/apple-revamps-executive-team-across-global-key-divisions-now",
+        "source_date": "2025-12-09",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["leadership", "restructuring", "CEO_transition", "AI", "design"]
+      },
+      {
+        "id": "TS-004",
+        "app_ref": null,
+        "type": "cloud_migration",
+        "headline": "Apple builds new AI server factory in Houston for Private Cloud Compute",
+        "detail": "As part of the American Manufacturing Program, Apple broke ground on a 250,000-square-foot factory in Houston that will manufacture AI servers for Private Cloud Compute. The first test unit rolled off the production line in mid-2025, with mass production set to begin in 2026. This represents Apple's investment in cloud infrastructure to support AI workloads while maintaining its privacy-first architecture.",
+        "source_name": "CNBC",
+        "source_url": "https://www.cnbc.com/2025/08/06/apple-details-100-billion-us-spending-expansion.html",
+        "source_date": "2025-08-06",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": "$600B total US investment",
+        "tags": ["AI_servers", "Private_Cloud_Compute", "Houston", "manufacturing", "infrastructure"]
+      },
+      {
+        "id": "TS-005",
+        "app_ref": null,
+        "type": "partnership",
+        "headline": "Apple accelerates AI M&A strategy with ~7 acquisitions in 2025",
+        "detail": "Apple CEO Tim Cook admitted the company is 'very open to M&A that accelerates our roadmap,' with Apple acquiring approximately seven AI/ML companies in 2025. Reports of a potential $18B acquisition of Perplexity AI surfaced. Capital expenditures surged 61% YoY to $3.46B, representing strategic investment in the AI infrastructure backbone.",
+        "source_name": "AInvest",
+        "source_url": "https://www.ainvest.com/news/apple-ai-awakening-strategic-shift-massive-implications-investors-2508/",
+        "source_date": "2025-08-03",
+        "speaker_or_author": "Tim Cook",
+        "speaker_title": "Chief Executive Officer",
+        "monetary_impact": "$3.46B capex (+61% YoY); potential $18B Perplexity acquisition",
+        "tags": ["AI", "M&A", "acquisitions", "capex", "Perplexity"]
+      }
+    ],
+    "industry_competitive_pressure": [
+      {
+        "id": "IC-001",
+        "app_ref": null,
+        "type": "competitor_dx_investment",
+        "headline": "Samsung expands Galaxy AI to 400 million devices, launches Galaxy S26 with agentic AI",
+        "detail": "Samsung announced a major commitment to expand Galaxy AI to over 400 million devices globally by end of 2025, building on its 200 million device milestone in 2024. At MWC 2026, Samsung showcased the Galaxy S26 series with agentic AI capabilities. TM Roh, CEO of Samsung DX Division, stated: 'From the Galaxy S26 series to emerging form factors like Galaxy XR and TriFold, we're pushing the boundaries of what mobile technology can be — while keeping the user experience at the center of every innovation.'",
+        "source_name": "Samsung Global Newsroom",
+        "source_url": "https://news.samsung.com/global/samsung-advances-galaxy-ai-and-its-connected-ecosystem-at-mwc-2026",
+        "source_date": "2026-03-01",
+        "speaker_or_author": "TM Roh",
+        "speaker_title": "CEO, Device eXperience Division, Samsung Electronics",
+        "monetary_impact": "400M+ Galaxy AI devices; $21.4B Samsung R&D spend in 2024",
+        "tags": ["Samsung", "Galaxy_AI", "competitor", "agentic_AI", "MWC"]
+      },
+      {
+        "id": "IC-002",
+        "app_ref": null,
+        "type": "competitor_dx_investment",
+        "headline": "Samsung and Google launch Galaxy XR headset at $1,800, directly competing with Apple Vision Pro",
+        "detail": "Samsung released the Galaxy XR mixed reality headset in October 2025 at $1,800 — about half the price of Apple's Vision Pro. Built in partnership with Google and Qualcomm, the headset features AI-powered experiences including Google Gemini integration and YouTube Premium. CNBC noted the design closely mirrors the Vision Pro's curved glass and external battery pack.",
+        "source_name": "CNBC",
+        "source_url": "https://www.cnbc.com/2025/10/21/samsung-google-galaxy-xr-headset-ai.html",
+        "source_date": "2025-10-21",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": "$1,800 Galaxy XR price vs $3,499 Vision Pro",
+        "tags": ["Samsung", "Google", "Galaxy_XR", "Vision_Pro", "mixed_reality", "competitor"]
+      },
+      {
+        "id": "IC-003",
+        "app_ref": null,
+        "type": "competitor_dx_investment",
+        "headline": "Google Pixel achieves 105% YoY growth in premium smartphone market with AI-first strategy",
+        "detail": "Google's Pixel 10 series, powered by the Tensor G5 chip and Gemini Nano, drove 105% YoY growth in the premium smartphone market according to Counterpoint Research. Google moved to fourth in the US market, shipping 800,000 units in Q2 2025. Features like Magic Cue, Camera Coach, and Voice Translate all process locally on-device, representing a competitor investment in AI-powered digital experience.",
+        "source_name": "Forbes",
+        "source_url": "https://www.forbes.com/sites/geruiwang/2025/08/24/googles-pixel-10-series-how-on-device-ai-drives-consumer-tech-change/",
+        "source_date": "2025-08-24",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": "105% YoY growth in premium segment",
+        "tags": ["Google", "Pixel", "Tensor", "Gemini", "on_device_AI", "competitor"]
+      },
+      {
+        "id": "IC-004",
+        "app_ref": null,
+        "type": "market_trend",
+        "headline": "On-device AI becomes the dominant battleground in consumer electronics digital experience",
+        "detail": "The shift to on-device AI processing is reshaping consumer electronics. Apple, Samsung, Google, Huawei, and Xiaomi are all racing to embed intelligence locally on devices. This trend increases the complexity of monitoring digital experiences as AI workloads span on-device and cloud. Forbes notes this represents a move toward 'ambient intelligence' where devices anticipate user needs without active engagement.",
+        "source_name": "Forbes",
+        "source_url": "https://www.forbes.com/sites/geruiwang/2025/08/24/googles-pixel-10-series-how-on-device-ai-drives-consumer-tech-change/",
+        "source_date": "2025-08-24",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["on_device_AI", "ambient_intelligence", "market_trend", "consumer_electronics"]
+      },
+      {
+        "id": "IC-005",
+        "app_ref": null,
+        "type": "competitor_move",
+        "headline": "Google Gemini positioned to replace Google Assistant across all devices and platforms in 2026",
+        "detail": "Google confirmed that Gemini will fully replace Google Assistant as the default AI layer in 2026, extending across phones, smartwatches, cars, and smart home devices. Over 70% of Galaxy S25 users actively engage with AI-powered features, with Gemini usage tripling across the latest Galaxy S series. This deep ecosystem integration pressures Apple to ensure its own AI-powered experiences are equally reliable and performant.",
+        "source_name": "Business Wire / Samsung",
+        "source_url": "https://www.businesswire.com/news/home/20250711123209/en/Samsung-Expands-Galaxy-AI-as-Consumer-Desire-for-Mobile-AI-Grows/",
+        "source_date": "2025-07-14",
+        "speaker_or_author": "Mindy Brooks",
+        "speaker_title": "VP, Android Consumer Product & Experience, Google",
+        "monetary_impact": null,
+        "tags": ["Google", "Gemini", "Samsung", "Galaxy_AI", "assistant_replacement"]
+      }
+    ]
+  },
+  "financial_signals_table": [
+    {
+      "metric": "Q2 FY2026 Total Revenue",
+      "value": "$111.2 billion (+17% YoY)",
+      "source_url": "https://www.apple.com/newsroom/2026/04/apple-reports-second-quarter-results/",
+      "source_label": "Apple Newsroom Q2 FY2026"
+    },
+    {
+      "metric": "Q2 FY2026 Services Revenue (All-Time Record)",
+      "value": "$31.0 billion (+16.3% YoY)",
+      "source_url": "https://www.macrumors.com/2026/04/30/apple-2q-2026-earnings/",
+      "source_label": "MacRumors Q2 FY2026"
+    },
+    {
+      "metric": "Q1 FY2026 Total Revenue (All-Time Record)",
+      "value": "$143.8 billion (+16% YoY)",
+      "source_url": "https://finance.yahoo.com/quote/AAPL/earnings/AAPL-Q1-2026-earnings_call-406161.html",
+      "source_label": "Yahoo Finance Q1 FY2026"
+    },
+    {
+      "metric": "Services Gross Margin",
+      "value": "76.7%",
+      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/04/30/apple-aapl-q2-2026-earnings-call-transcript/",
+      "source_label": "Motley Fool Q2 FY2026 Transcript"
+    },
+    {
+      "metric": "Installed Base of Active Devices",
+      "value": "2.5 billion+ (all-time high)",
+      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/04/30/apple-aapl-q2-2026-earnings-call-transcript/",
+      "source_label": "Motley Fool Q2 FY2026 Transcript"
+    },
+    {
+      "metric": "FY2025 Annual Revenue",
+      "value": "$416 billion",
+      "source_url": "https://en.wikipedia.org/wiki/Apple_Inc.",
+      "source_label": "Wikipedia / Apple 10-K FY2025"
+    },
+    {
+      "metric": "Market Capitalization",
+      "value": "$3.77 trillion (April 2026)",
+      "source_url": "https://bullfincher.io/companies/apple/org-chart",
+      "source_label": "Bullfincher April 2026"
+    }
+  ],
+  "observability_footprint_summary": "Apple operates a predominantly in-house observability stack. No public evidence exists of adoption of Dynatrace, Datadog, New Relic, Splunk RUM, or any third-party observability platform on customer-facing web or mobile properties. Apple's careers page reveals 132+ open DevOps and SRE roles, including dedicated 'Observability SRE' positions in London and 'Senior Software Engineer — Observability' roles for Apple Pay/Wallet in Austin and Cary. Job descriptions reference Linux-based infrastructure, open-source and internally developed monitoring tools, and a focus on CDN traffic management and content delivery. The volume of observability-specific hiring suggests Apple is building these capabilities internally rather than purchasing them. This presents a displacement opportunity for Dynatrace, particularly as Apple scales Private Cloud Compute for AI workloads and expands services to 2.5B+ active devices. The complexity of monitoring on-device AI alongside cloud services creates a natural fit for Dynatrace's unified platform approach.",
+  "third_party_risk_summary": {
+    "total_scripts_detected": 12,
+    "high_risk_categories": ["security_cdn", "payments", "analytics"],
+    "dem_implication": "Apple's web properties rely heavily on proprietary CDN infrastructure (cdn-apple.com, mzstatic.com, aaplimg.com) supplemented by Akamai and Fastly. While Apple minimizes third-party marketing scripts compared to typical enterprise websites, the payments layer (Apple Pay, Apple Card) and the scale of CDN delivery create significant performance monitoring opportunities. Any latency in the CDN or payment processing layer directly impacts the purchase funnel for Apple's $57B/quarter iPhone business and $31B/quarter services revenue."
+  },
+  "journey_to_dem_mapping": [
+    {
+      "app": "Apple.com",
+      "journey": "Product browse and configure (iPhone, Mac, iPad)",
+      "dem_capabilities": ["RUM", "Session Replay", "Core Web Vitals", "Business Analytics"],
+      "business_value": "The product configuration journey directly precedes purchase decisions. Slow rendering of configuration options, 3D product views, or pricing calculators can cause abandonment on a site with 849M+ monthly visits. RUM and Session Replay can quantify conversion impact of performance issues."
+    },
+    {
+      "app": "Apple.com",
+      "journey": "Online purchase and checkout",
+      "dem_capabilities": ["RUM", "Session Replay", "Synthetics", "Business Analytics", "Error Tracking"],
+      "business_value": "Apple's online store processes billions in transactions. Checkout errors, payment failures, and slow load times during product launches directly erode revenue. Synthetics can proactively monitor checkout flow availability 24/7, while Business Analytics ties performance to conversion rates."
+    },
+    {
+      "app": "iCloud",
+      "journey": "Sign in and access iCloud Drive/Mail/Photos",
+      "dem_capabilities": ["RUM", "Synthetics", "Error Tracking", "API Monitoring"],
+      "business_value": "iCloud is the connective tissue of the Apple ecosystem. The June 2025 outage and recurring May 2026 'server busy' errors demonstrate that iCloud reliability directly impacts 2.5B+ device users. Synthetics and API Monitoring can detect degradation before users do."
+    },
+    {
+      "app": "Apple Store (iOS App)",
+      "journey": "Pre-order and purchase during product launch events",
+      "dem_capabilities": ["Mobile RUM", "Session Replay", "Error Tracking", "Business Analytics"],
+      "business_value": "Product launch windows generate extreme traffic spikes that stress mobile infrastructure. App crashes and slow performance during pre-orders directly translate to lost sales and negative press. Mobile RUM provides real-time visibility into launch-day performance."
+    },
+    {
+      "app": "Apple Support",
+      "journey": "Diagnose issue and schedule Genius Bar appointment",
+      "dem_capabilities": ["RUM", "Session Replay", "Synthetics"],
+      "business_value": "Support friction increases call center volume and damages brand perception. Session Replay can reveal where users abandon support flows, while Synthetics ensures appointment scheduling availability during peak hours."
+    },
+    {
+      "app": "Apple Music (iOS / Android App)",
+      "journey": "Search, stream, and manage subscription",
+      "dem_capabilities": ["Mobile RUM", "Error Tracking", "Session Replay"],
+      "business_value": "Apple Music competes directly with Spotify in a $31B services portfolio. Playback failures, slow search, and subscription management friction directly impact subscriber retention and lifetime value."
+    }
+  ],
+  "dem_opportunity_map": [
+    {
+      "finding": "iCloud experiences recurring outages and user-reported disruptions (June 2025 outage, May 2026 server errors) affecting Mail, Photos, Find My, and sync across 2.5B+ devices",
+      "dem_capability": "Synthetics",
+      "priority": "high",
+      "finding_refs": ["DR-001", "DR-002", "DR-004", "FE-002"]
+    },
+    {
+      "finding": "Apple.com receives 849M+ monthly visits with a 51% bounce rate; product launch events create extreme traffic spikes that stress frontend performance",
+      "dem_capability": "RUM",
+      "priority": "high",
+      "finding_refs": ["LS-001", "LS-002", "FE-001"]
+    },
+    {
+      "finding": "No public evidence of third-party observability tools despite 132+ SRE/DevOps openings and dedicated Observability SRE roles — internal stack may lack unified visibility",
+      "dem_capability": "Unified Platform",
+      "priority": "high",
+      "finding_refs": ["TT-001", "TT-002", "TT-003", "TT-004"]
+    },
+    {
+      "finding": "Apple Store and App Store apps report loading failures, crashes, and black screens — mobile experience issues directly impact commerce and service access",
+      "dem_capability": "Mobile RUM",
+      "priority": "high",
+      "finding_refs": ["DR-003", "TS-002"]
+    },
+    {
+      "finding": "Services revenue at $31B/quarter with 76.7% gross margin — performance-driven conversion optimization could unlock material incremental revenue",
+      "dem_capability": "Business Analytics",
+      "priority": "high",
+      "finding_refs": ["FE-001", "FE-004", "LS-002"]
+    },
+    {
+      "finding": "Apple Pay and Wallet process millions of transactions daily; dedicated observability engineer hiring for WPC team signals need for payments journey visibility",
+      "dem_capability": "Session Replay",
+      "priority": "medium",
+      "finding_refs": ["TT-003", "DR-003"]
+    },
+    {
+      "finding": "Competitors Samsung and Google are aggressively investing in AI-powered digital experiences, creating pressure on Apple to ensure flawless experience quality across its ecosystem",
+      "dem_capability": "RUM",
+      "priority": "medium",
+      "finding_refs": ["IC-001", "IC-002", "IC-003", "IC-005"]
+    }
+  ],
+  "recommended_talk_track": "Apple's Services business just hit a $31 billion all-time quarterly record, powered by 2.5 billion active devices — but public signals suggest the digital experience infrastructure may not be keeping pace with that scale. The June 2025 iCloud outage took down Mail, Photos, and Find My for millions of users, and as recently as this week, StatusGator captured 68 outage reports in 24 hours with iCloud Mail returning 'server busy' errors across three continents. Meanwhile, Apple is hiring over 130 SRE and observability engineers — including dedicated Observability SRE roles — which tells us they know visibility is a gap. With no public evidence of Dynatrace, Datadog, or New Relic on their customer-facing properties, there's a clear opportunity to show how unified DEM could turn reactive firefighting into proactive experience optimization across a site that sees nearly 850 million visits a month and a mobile ecosystem touching half the planet.",
+  "business_kpi": [
+    {
+      "kpi_name": "Services Revenue (Quarterly, All-Time High)",
+      "kpi_value": "$31.0 billion (Q2 FY2026, +16.3% YoY)",
+      "source_url": "https://www.apple.com/newsroom/2026/04/apple-reports-second-quarter-results/",
+      "source_label": "Apple Newsroom Q2 FY2026 Press Release",
+      "dem_relevance": "Services revenue is Apple's fastest-growing and highest-margin segment. Every digital experience — App Store, Apple Music, iCloud, Apple Pay, Apple TV+ — feeds this number. DEM instrumentation can directly correlate experience quality with subscription retention, transaction success, and content engagement."
+    },
+    {
+      "kpi_name": "Installed Base of Active Devices",
+      "kpi_value": "2.5 billion+ (all-time high, all product categories)",
+      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/04/30/apple-aapl-q2-2026-earnings-call-transcript/",
+      "source_label": "Motley Fool Q2 FY2026 Earnings Transcript",
+      "dem_relevance": "The installed base defines the blast radius of any digital experience issue. With 2.5B devices, even a 0.1% failure rate affects 2.5 million users. DEM at this scale requires both web and mobile RUM plus synthetics to ensure proactive coverage across the entire ecosystem."
+    },
+    {
+      "kpi_name": "Apple.com Monthly Web Traffic",
+      "kpi_value": "849.72 million visits (March 2026, Semrush)",
+      "source_url": "https://www.semrush.com/website/apple.com/overview/",
+      "source_label": "Semrush March 2026 Traffic Analytics",
+      "dem_relevance": "Apple.com is the primary digital storefront for the world's most valuable company. With nearly 850M monthly visits and a 51% bounce rate, even small performance improvements could recover millions of sessions and drive incremental commerce revenue. RUM and Core Web Vitals monitoring are essential at this traffic volume."
+    }
+  ],
+  "competitors": [
+    {
+      "name": "Samsung Electronics",
+      "key_moves": "Expanded Galaxy AI to 400M+ devices; launched Galaxy S26 with agentic AI at MWC 2026; released Galaxy XR headset ($1,800) competing with Vision Pro; invested $21.4B in R&D in 2024; 70% of Galaxy S25 users actively engage AI features",
+      "source_url": "https://news.samsung.com/global/samsung-advances-galaxy-ai-and-its-connected-ecosystem-at-mwc-2026",
+      "source_label": "Samsung Global Newsroom, MWC 2026"
+    },
+    {
+      "name": "Google (Pixel / Android)",
+      "key_moves": "Pixel 10 achieved 105% YoY growth in premium market; Tensor G5 chip with Gemini Nano for on-device AI; Gemini replacing Google Assistant across all platforms in 2026; Galaxy XR partnership with Samsung; 800K Pixel units shipped in Q2 2025 US",
+      "source_url": "https://www.forbes.com/sites/geruiwang/2025/08/24/googles-pixel-10-series-how-on-device-ai-drives-consumer-tech-change/",
+      "source_label": "Forbes, August 2025"
+    },
+    {
+      "name": "Huawei",
+      "key_moves": "Integrating real-time AI translation, AI video, AI recorder, and AI-powered gesture recognition into flagship devices; substantial semiconductor R&D investment; expanding digital experience capabilities in Chinese and global markets",
+      "source_url": "https://www.forbes.com/sites/geruiwang/2025/08/24/googles-pixel-10-series-how-on-device-ai-drives-consumer-tech-change/",
+      "source_label": "Forbes, August 2025"
+    }
+  ],
+  "industry_benchmarks": [
+    {
+      "benchmark": "Global Premium Smartphone Sales Growth",
+      "value": "8% YoY increase (H1 2025), reaching all-time high",
+      "source_url": "https://internetprotocol.co/hitech/2025/09/11/how-google-pixel-is-reshaping-the-premium-phone-market/",
+      "source_label": "Counterpoint Research via Internet Protocol, Sept 2025"
+    },
+    {
+      "benchmark": "Apple.com Global Website Ranking",
+      "value": "#34 (Semrush, March 2026); #64 (SimilarWeb, March 2026) — #1 in Consumer Electronics (US)",
+      "source_url": "https://www.similarweb.com/website/apple.com/",
+      "source_label": "SimilarWeb March 2026"
+    },
+    {
+      "benchmark": "Consumer Electronics Industry R&D Investment (Samsung benchmark)",
+      "value": "$21.4 billion (Samsung, 2024) — second-highest R&D spender globally",
+      "source_url": "https://sqmagazine.co.uk/samsung-statistics/",
+      "source_label": "SQ Magazine Samsung Statistics 2026"
+    }
+  ]
+}

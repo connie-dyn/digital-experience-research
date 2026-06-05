@@ -1,0 +1,228 @@
+{
+  "client": "Costco",
+  "dem_revenue_estimate": {
+    "primary_domain": "costco.com",
+    "estimated_rum_only_annual_revenue": {
+      "low": 1647000,
+      "high": 2747000,
+      "midpoint": 2197000
+    }
+  },
+  "applications": [
+    {
+      "name": "Costco.com (US)",
+      "type": "web",
+      "annual_rum_consuming_sessions": 732600000,
+      "priority_user_journeys": [
+        "Browse weekly/featured savings and add to cart",
+        "Membership sign-in / account creation / renewal",
+        "Grocery same-day (Instacart-powered) flow from selection to delivery scheduling",
+        "General merchandise checkout (payment, tax, shipping, confirmation)",
+        "Pharmacy entry from main nav and eligibility checks",
+        "Photo services order submission and payment",
+        "Order tracking, returns, and customer service contact",
+        "Store/warehouse locator and gas price lookup",
+        "Digital membership card access and wallet add",
+        "Credit card (Citi) promotion and application handoff"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "Value-for-money pricing and bulk deals",
+          "Ease of using digital membership card",
+          "Breadth of product selection online",
+          "Warehouse information and gas price visibility"
+        ],
+        "top_negative_themes": [
+          "Customer service responsiveness and refunds",
+          "Delivery and third-party fulfillment issues",
+          "Occasional site/app glitches at checkout or sign-in",
+          "Confusion around promos/coupons timing"
+        ]
+      },
+      "competitive_observability_tools": [],
+      "third_party_services": {
+        "analytics": [
+          "Meta Pixel (historically on pharmacy pages per litigation filings)"
+        ],
+        "ecommerce": [],
+        "payments": [
+          "Costco Anywhere Visa by Citi (card program reference)"
+        ],
+        "security_cdn": [],
+        "marketing": [
+          "Meta business tools (per litigation context)"
+        ],
+        "social": [
+          "Meta/Facebook integrations (alleged in filings)"
+        ],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Costco Travel",
+      "type": "web",
+      "annual_rum_consuming_sessions": 46990000,
+      "priority_user_journeys": [
+        "Search vacation packages and price calendar",
+        "Flight + hotel bundle build and compare",
+        "Cruise selection and cabin hold",
+        "Rental car Low Price Finder search and book",
+        "Theme park package selection and checkout",
+        "Sign-in with Costco membership to retrieve offers",
+        "Payment and confirmation with itinerary delivery",
+        "Amend/cancel booking self-service",
+        "Customer support contact from itinerary",
+        "Cross-navigation back to main Costco.com"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "positive",
+        "top_positive_themes": [
+          "Member‑exclusive pricing and added value (e.g., shop cards)",
+          "Ease of comparing packages and rental car deals",
+          "Deep content per session (long dwell, many pages)",
+          "Trust in Costco-branded travel offers"
+        ],
+        "top_negative_themes": [
+          "Limited inventory/options vs. OTAs in some destinations",
+          "Occasional date/package availability mismatches",
+          "Handoffs to supplier sites increasing friction"
+        ]
+      },
+      "competitive_observability_tools": [],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Costco Business Delivery",
+      "type": "web",
+      "annual_rum_consuming_sessions": 14800000,
+      "priority_user_journeys": [
+        "Business sign-in and account validation",
+        "Office/restaurant supplies browse and cart build",
+        "Bulk quantity and delivery window selection",
+        "Tax exemption handling and payment",
+        "Order status and delivery tracking",
+        "Repeat ordering and list management",
+        "Invoice retrieval and account statements",
+        "Warehouse vs. delivery eligibility checks",
+        "Cross-sell to Business Center services"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "Bulk pricing for SMB needs",
+          "Convenient repeat orders and lists",
+          "Local delivery in metro zones"
+        ],
+        "top_negative_themes": [
+          "Higher bounce and shorter sessions (navigation friction)",
+          "Delivery slot constraints",
+          "Sign-in redirects to centralized auth flows"
+        ]
+      },
+      "competitive_observability_tools": [],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Costco Mobile App (iOS)",
+      "type": "mobile",
+      "annual_rum_consuming_sessions": 0,
+      "priority_user_journeys": [
+        "Open app to present Digital Membership Card at entry/checkout",
+        "In‑app shop, add to cart, and pay",
+        "Gas price lookup and warehouse services",
+        "Pharmacy refills and reminders",
+        "Receipts and order history access",
+        "Photo services order",
+        "Travel browse and handoff"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "positive",
+        "top_positive_themes": [
+          "High app ratings and stability",
+          "Digital card convenience",
+          "Receipt history and order tracking",
+          "Pharmacy refill usability"
+        ],
+        "top_negative_themes": [
+          "Occasional sign‑in friction",
+          "Feature discoverability across many functions",
+          "Regional availability differences"
+        ]
+      },
+      "competitive_observability_tools": [],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Costco Mobile App (Android)",
+      "type": "mobile",
+      "annual_rum_consuming_sessions": 0,
+      "priority_user_journeys": [
+        "Open app to present Digital Membership Card at entry/checkout",
+        "Shop, pay, and track orders",
+        "Pharmacy refills and account management",
+        "Gas price lookup and warehouse locator",
+        "Receipts and digital wallet",
+        "Travel browse and handoff"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "positive",
+        "top_positive_themes": [
+          "Strong ratings with frequent updates",
+          "Digital card and pay‑ahead flows",
+          "Pharmacy convenience",
+          "Warehouse tools and gas pricing"
+        ],
+        "top_negative_themes": [
+          "Intermittent bugs across releases",
+          "Account verification loops for some members",
+          "UI density on smaller screens"
+        ]
+      },
+      "competitive_observability_tools": [],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    }
+  ]
+}

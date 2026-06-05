@@ -1,0 +1,11 @@
+{
+  "name": "digital-experience-research-viewer",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Local viewer for DEM client JSON outputs",
+  "scripts": {
+    "manifest": "node ./scripts/build-client-manifest.mjs",
+    "serve": "npx serve . -l 4173",
+    "start": "npm run manifest && npm run serve"
+  }
+}

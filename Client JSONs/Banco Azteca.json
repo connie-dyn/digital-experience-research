@@ -1,0 +1,212 @@
+{
+  "client": "Banco Azteca",
+  "dem_revenue_estimate": {
+    "primary_domain": "www.bancoazteca.com.mx",
+    "estimated_rum_only_annual_revenue": {
+      "low": 5000,
+      "high": 9000,
+      "midpoint": 7000
+    }
+  },
+  "applications": [
+    {
+      "name": "Banco Azteca Main Website",
+      "type": "web",
+      "domain": "www.bancoazteca.com.mx",
+      "annual_rum_consuming_sessions": 2317000,
+      "priority_user_journeys": [
+        "Discover retail banking products such as savings accounts, debit cards, and personal loans from the homepage and product detail pages.",
+        "Locate nearby branches and ATMs using the branch/ATM finder and then transition to in-person service.",
+        "Start or resume the process of opening a new account or Guardadito product and hand off to mobile or in-branch completion.",
+        "Research credit card and loan options, compare terms, and proceed to an application or pre-approval flow.",
+        "Access information about remittances and cross-border money transfers and then move to mobile or branch channels to complete transactions.",
+        "Navigate from marketing campaigns or social media links to specific landing pages and then into authenticated channels (web or app).",
+        "Review educational content and FAQs about digital banking, security practices, and how to use the mobile app.",
+        "Access links to download the Banco Azteca mobile app from the App Store or Google Play and complete installation."
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "Perceived breadth of financial products and services available through Banco Azteca’s digital ecosystem.",
+          "Convenience of being able to manage money, loans, and remittances without always visiting a branch.",
+          "Trust in Banco Azteca as a long-standing Mexican bank with regional presence.",
+          "Appreciation for educational content and guidance on digital banking and financial literacy.",
+          "Satisfaction with the ability to connect web discovery with mobile execution of key tasks."
+        ],
+        "top_negative_themes": [
+          "Frustration when web experiences feel slower or less intuitive than the mobile app.",
+          "Confusion around navigation between marketing pages and secure banking areas.",
+          "Occasional complaints about broken links or pages not loading correctly during peak times.",
+          "Perceived lack of transparency or clarity in some product information compared to in-branch explanations.",
+          "Concerns about security when redirected between different Banco Azteca domains or subdomains."
+        ]
+      },
+      "competitive_observability_tools": [
+        "Dynatrace",
+        "Adobe Analytics"
+      ],
+      "third_party_services": {
+        "analytics": [
+          "Adobe Analytics",
+          "Adobe Dynamic Tag Management"
+        ],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [
+          "Akamai (inferred)",
+          "Cloudflare (inferred)"
+        ],
+        "marketing": [
+          "Adobe tag management",
+          "Meta Pixel (inferred)",
+          "Google Tag Manager (inferred)"
+        ],
+        "social": [
+          "Facebook social plugins (inferred)",
+          "X (Twitter) widgets (inferred)"
+        ],
+        "video": [
+          "YouTube embeds (inferred)"
+        ],
+        "performance": [
+          "Akamai (inferred)",
+          "Cloudflare (inferred)"
+        ],
+        "other": [
+          "Dynatrace"
+        ]
+      }
+    },
+    {
+      "name": "Banco Azteca Online Banking Portal",
+      "type": "web",
+      "domain": "ebanking2.bancoazteca.com.mx",
+      "annual_rum_consuming_sessions": 679000,
+      "priority_user_journeys": [
+        "Log in securely to online banking to view account balances and recent transactions across multiple products.",
+        "Initiate and complete interbank transfers and internal transfers between Banco Azteca accounts.",
+        "Schedule and pay loans, credit cards, and utility bills from checking or savings accounts.",
+        "Manage remittances, including receiving and tracking cross-border transfers.",
+        "Download account statements and transaction histories for personal recordkeeping or dispute resolution.",
+        "Update personal data, contact information, and security settings such as passwords and multi-factor authentication.",
+        "Enroll in or manage digital alerts and notifications for balances, payments, and suspicious activity.",
+        "Start loan or credit card applications from within authenticated banking and track application status."
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "Ability to complete core banking tasks online without visiting a branch.",
+          "Perception of strong security controls for login and transaction confirmation.",
+          "Convenience of centralized access to multiple products in a single authenticated experience.",
+          "Satisfaction with the availability of statements and transaction history for self-service.",
+          "Positive feedback when transfers and payments process quickly and reliably."
+        ],
+        "top_negative_themes": [
+          "Complaints about occasional login issues, timeouts, or session expirations during critical tasks.",
+          "Reports of errors or delays in processing transfers and bill payments.",
+          "Perceived complexity of navigation and difficulty finding specific features within the portal.",
+          "Frustration with limited or slow customer support when digital issues occur.",
+          "Concerns about system maintenance windows or downtime impacting access to funds."
+        ]
+      },
+      "competitive_observability_tools": [
+        "Dynatrace",
+        "Adobe Analytics"
+      ],
+      "third_party_services": {
+        "analytics": [
+          "Adobe Analytics",
+          "Adobe Dynamic Tag Management"
+        ],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [
+          "Akamai (inferred)",
+          "Cloudflare (inferred)"
+        ],
+        "marketing": [
+          "Meta Pixel (inferred)",
+          "Google Tag Manager (inferred)"
+        ],
+        "social": [],
+        "video": [],
+        "performance": [
+          "Akamai (inferred)",
+          "Cloudflare (inferred)"
+        ],
+        "other": [
+          "Dynatrace",
+          "Fraud and device fingerprinting tools (inferred)"
+        ]
+      }
+    },
+    {
+      "name": "Banco Azteca Mobile App",
+      "type": "mobile",
+      "app_identifiers": {
+        "ios": "Banco Azteca (App Store)",
+        "android": "Banco Azteca (Google Play)"
+      },
+      "annual_rum_consuming_sessions": 90000000,
+      "priority_user_journeys": [
+        "Register and onboard as a new digital customer, including opening a Guardadito account directly in the app.",
+        "Log in with biometric or PIN authentication to quickly view balances and recent transactions.",
+        "Send and receive transfers, including SPEI transfers, internal transfers, and remittances, with confirmation and receipts.",
+        "Request and manage personal loans, including simulation, application, approval, and repayment tracking.",
+        "Pay credit cards, loans, and utility bills from linked accounts or cards within a few taps.",
+        "Generate and use QR codes for payments and collections in physical and digital commerce contexts.",
+        "Manage debit and credit cards, including card activation, blocking/unblocking, and limit adjustments.",
+        "Use the AI-powered virtual assistant (Olivia) to resolve questions, check transactions, and handle simple service requests.",
+        "Access educational content, financial tips, and personalized offers through in-app stories and notifications.",
+        "Locate branches and ATMs and navigate there using integrated maps from within the app."
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "High convenience of managing most banking needs directly from the mobile app.",
+          "Positive perception of the app’s user interface and continuous improvements over time.",
+          "Appreciation for the breadth of services, including loans, remittances, payments, and card management in one place.",
+          "Satisfaction with the AI assistant Olivia for quick answers and guidance on transactions and products.",
+          "Value placed on being able to avoid branch visits and handle urgent tasks on the go."
+        ],
+        "top_negative_themes": [
+          "Reports of app crashes, errors, or slow performance during peak usage or after updates.",
+          "Complaints about failed or delayed transfers and payments, sometimes causing financial stress.",
+          "Frustration with identity verification, login issues, or account blocking that feels hard to resolve digitally.",
+          "Perceived gaps in customer support responsiveness when problems occur inside the app.",
+          "Concerns about security and privacy when errors or unexpected behaviors appear during sensitive operations."
+        ]
+      },
+      "competitive_observability_tools": [
+        "Dynatrace"
+      ],
+      "third_party_services": {
+        "analytics": [
+          "Adobe Analytics (inferred)",
+          "Firebase/Google Analytics for Firebase (inferred)"
+        ],
+        "ecommerce": [],
+        "payments": [
+          "In-app payment orchestration via Banco Azteca’s own rails"
+        ],
+        "security_cdn": [
+          "Mobile app security SDKs and device integrity checks (inferred)"
+        ],
+        "marketing": [
+          "Push notification and in-app messaging platforms (inferred)"
+        ],
+        "social": [],
+        "video": [
+          "Embedded video content via in-app web views or YouTube (inferred)"
+        ],
+        "performance": [
+          "Dynatrace Real User Monitoring (inferred)",
+          "Mobile performance monitoring SDKs (inferred)"
+        ],
+        "other": [
+          "Fraud detection and risk scoring services (inferred)"
+        ]
+      }
+    }
+  ]
+}

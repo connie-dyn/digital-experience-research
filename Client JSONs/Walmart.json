@@ -1,0 +1,109 @@
+{
+  "client": "Walmart",
+  "dem_revenue_estimate": {
+    "primary_domain": "walmart.com",
+    "estimated_rum_only_annual_revenue": {
+      "low": 8487000,
+      "high": 14145000,
+      "midpoint": 11316000
+    }
+  },
+  "applications": [
+    {
+      "name": "Walmart Web",
+      "type": "web",
+      "annual_rum_consuming_sessions": 3773000000,
+      "priority_user_journeys": [
+        "Homepage to product search to product detail to cart to checkout",
+        "Grocery ordering with pickup scheduling",
+        "Delivery ordering including Express Delivery",
+        "Pharmacy prescription refilling and management",
+        "Order tracking and fulfillment updates",
+        "Account management and reorder flows",
+        "Store locator and in‑store item availability checking"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "Low prices",
+          "Large product assortment",
+          "Fast delivery options",
+          "Useful order tracking",
+          "Convenient pickup experience"
+        ],
+        "top_negative_themes": [
+          "Website glitches",
+          "Checkout errors",
+          "Search relevance issues",
+          "Delayed deliveries during peak periods",
+          "Customer service responsiveness"
+        ]
+      },
+      "competitive_observability_tools": [
+        "Akamai",
+        "Cloudflare",
+        "Adobe Experience Cloud",
+        "Microsoft Azure platform services"
+      ],
+      "third_party_services": {
+        "analytics": ["Adobe Analytics", "Google Analytics"],
+        "ecommerce": ["Salesforce Commerce integrations"],
+        "payments": ["PayPal", "Credit card processors"],
+        "security_cdn": ["Akamai", "Cloudflare", "Fastly"],
+        "marketing": ["Meta Pixel", "Adobe Ads"],
+        "social": ["Pinterest integrations"],
+        "video": ["YouTube embeds"],
+        "performance": ["Akamai", "Fastly"],
+        "other": ["Various platform domains from Azure and Salesforce ecosystems"]
+      }
+    },
+    {
+      "name": "Walmart App",
+      "type": "mobile",
+      "annual_rum_consuming_sessions": 2675000000,
+      "priority_user_journeys": [
+        "Grocery pickup ordering and check‑in",
+        "Same‑day delivery ordering",
+        "Walmart Pay in‑store checkout",
+        "Barcode scanning and price checking",
+        "Pharmacy prescription refill and vaccination scheduling",
+        "Order tracking and curbside arrival detection",
+        "Shopping list creation and reordering",
+        "AR‑based virtual try‑on and in‑home previews"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "positive",
+        "top_positive_themes": [
+          "Easy curbside pickup",
+          "Fast reorder flows",
+          "Integrated grocery + general merchandise shopping",
+          "Helpful barcode scanner",
+          "Strong value and convenience"
+        ],
+        "top_negative_themes": [
+          "App freezes or crashes",
+          "Glitches with Walmart Pay",
+          "Order substitutions frustrations",
+          "Delivery delays in some regions",
+          "Search/indexing accuracy issues"
+        ]
+      },
+      "competitive_observability_tools": [
+        "Adobe Analytics",
+        "Firebase Analytics",
+        "Azure Mobile frameworks"
+      ],
+      "third_party_services": {
+        "analytics": ["Adobe Analytics", "Google/Firebase Analytics"],
+        "ecommerce": ["Internal Walmart services"],
+        "payments": ["Walmart Pay", "Credit card processors"],
+        "security_cdn": ["Akamai", "Cloudflare"],
+        "marketing": ["Meta Pixel"],
+        "social": ["Pinterest SDK"],
+        "video": ["YouTube player integrations"],
+        "performance": ["Azure CDN", "Akamai"],
+        "other": ["Internal Walmart microservices and platform integrations"]
+      }
+    }
+  ]
+}

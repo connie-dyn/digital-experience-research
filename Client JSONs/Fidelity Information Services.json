@@ -1,0 +1,914 @@
+{
+  "report_metadata": {
+    "client_name": "Fidelity Information Services, LLC",
+    "date_generated": "2026-04-30",
+    "industry": "Financial technology / IT services and IT consulting",
+    "hq_location": "Jacksonville, Florida, United States",
+    "employees": 44000,
+    "annual_revenue": 10680000000,
+    "leadership": [
+      {
+        "role": "Chief Executive Officer and President",
+        "name": "Stephanie Ferris",
+        "linkedin": "https://www.linkedin.com/in/stephanieferris"
+      },
+      {
+        "role": "Chief Financial Officer",
+        "name": "James Kehoe",
+        "linkedin": null
+      },
+      {
+        "role": "Chief Technology Officer",
+        "name": "Firdaus Bhathena",
+        "linkedin": null
+      },
+      {
+        "role": "Chief Client Officer",
+        "name": "Kelly Beatty",
+        "linkedin": null
+      },
+      {
+        "role": "Chief Marketing & Communications Officer",
+        "name": "Ellyn Raftery",
+        "linkedin": null
+      }
+    ],
+    "ticker": "FIS",
+    "market_cap": 24530000000,
+    "key_digital_properties": [
+      "fisglobal.com",
+      "ebtedge.com",
+      "FIS Mobile",
+      "ebtEDGE",
+      "FIS Client Portal",
+      "Digital One Flex Mobile 6.0",
+      "Finxact"
+    ]
+  },
+  "executive_summary": "FIS publicly positions digital channels, modernization, and client experience as strategic priorities across its leadership messaging, product launches, and banking transformation narrative. Its digital estate spans a large public corporate site, a sizable consumer benefits property, and mobile applications used for client service and benefit management. Public customer feedback shows meaningful friction in key benefit-management journeys, especially login and credential recovery, which creates a visible opening for deeper digital experience monitoring. At the same time, FIS already shows signs of a maturing observability posture through web instrumentation and reliability hiring, suggesting DEM expansion can be framed as both optimization and consolidation. Competitive and industry signals reinforce that mobile-first banking, self-service quality, and seamless digital journeys are no longer optional differentiators but table stakes.",
+  "dem_revenue_estimate": {
+    "primary_domain": "fisglobal.com",
+    "total_rum_consuming_sessions": 140926980,
+    "estimated_rum_only_annual_revenue": {
+      "low": 317000,
+      "midpoint": 423000,
+      "high": 528000
+    },
+    "pricing_model": {
+      "low_price_per_session": 0.00225,
+      "mid_price_per_session": 0.003,
+      "high_price_per_session": 0.00375
+    }
+  },
+  "applications": [
+    {
+      "name": "fisglobal.com",
+      "type": "web",
+      "domain": "https://www.fisglobal.com/",
+      "monthly_visits": 11950000,
+      "annual_visits": 143400000,
+      "bounce_rate": 0.4469,
+      "rum_consuming_sessions": 79314540,
+      "priority_user_journeys": [
+        "Research FIS products and solutions",
+        "Navigate to client support or client portal resources",
+        "Explore banking, payments, and capital markets solution pages",
+        "Download thought leadership, brochures, and product resources",
+        "Request a demo or contact sales",
+        "Access developer and platform information",
+        "Register for events or learn about FIS programs",
+        "Review company leadership and corporate information"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [],
+        "top_negative_themes": []
+      },
+      "competitive_observability_tools": [
+        "Dynatrace",
+        "Dynatrace RUM",
+        "Ruxit",
+        "Akamai mPulse"
+      ],
+      "third_party_services": {
+        "analytics": [
+          "Hotjar",
+          "6sense",
+          "6sense JS"
+        ],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": [
+          "Qualified",
+          "Salesforce Marketing Cloud Personalisation",
+          "Demandbase",
+          "Digioh"
+        ],
+        "social": [],
+        "video": [],
+        "performance": [
+          "Akamai mPulse",
+          "Optimizely"
+        ],
+        "other": []
+      }
+    },
+    {
+      "name": "ebtedge.com",
+      "type": "web",
+      "domain": "https://www.ebtedge.com/",
+      "monthly_visits": 6100000,
+      "annual_visits": 73200000,
+      "bounce_rate": 0.1583,
+      "rum_consuming_sessions": 61612440,
+      "priority_user_journeys": [
+        "Check current EBT balance",
+        "Review deposit history",
+        "Review transaction history",
+        "View benefit schedule",
+        "Manage PIN or security settings",
+        "Report fraud or account issues",
+        "Find eligible retailers or ATMs",
+        "Access help and support resources"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [],
+        "top_negative_themes": []
+      },
+      "competitive_observability_tools": [],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    },
+    {
+      "name": "FIS Mobile",
+      "type": "mobile",
+      "domain": "https://apps.apple.com/us/app/fis-mobile/id1233675275",
+      "monthly_visits": 0,
+      "annual_visits": 0,
+      "bounce_rate": 0,
+      "rum_consuming_sessions": 0,
+      "priority_user_journeys": [
+        "Log in to access the FIS client relationship experience",
+        "Monitor product status and issue updates",
+        "View support tickets and ticket details",
+        "Receive bulletins and push notifications",
+        "Reach client portal contacts and support resources"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "Useful client relationship app for FIS users",
+          "Some users report acceptable performance"
+        ],
+        "top_negative_themes": [
+          "Login loops and authentication friction",
+          "Low ratings and inconsistent usability",
+          "Dashboard and performance issues"
+        ]
+      },
+      "competitive_observability_tools": [],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    },
+    {
+      "name": "ebtEDGE",
+      "type": "mobile",
+      "domain": "https://apps.apple.com/us/app/ebtedge/id1398046228",
+      "monthly_visits": 0,
+      "annual_visits": 0,
+      "bounce_rate": 0,
+      "rum_consuming_sessions": 0,
+      "priority_user_journeys": [
+        "Log in securely with biometrics or credentials",
+        "Check SNAP/TANF/WIC balances",
+        "Review deposits and transaction history",
+        "View benefit schedules",
+        "Freeze or unfreeze card",
+        "Reset PIN or report card issues",
+        "Find SNAP retailers and ATMs",
+        "Use support resources or alerts"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "negative",
+        "top_positive_themes": [
+          "Fast access to balances and transaction history",
+          "Simple benefit-management workflows for some users",
+          "Useful security features like biometrics and card controls"
+        ],
+        "top_negative_themes": [
+          "Forced logouts and login failures",
+          "Password and security-question issues",
+          "Weak support responsiveness",
+          "Card integration and app stability problems"
+        ]
+      },
+      "competitive_observability_tools": [],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    }
+  ],
+  "pillars": {
+    "leadership_strategic_signals": [
+      {
+        "id": "LS-001",
+        "app_ref": null,
+        "type": "press_release",
+        "headline": "FIS framed mobile banking UX as a strategic priority in its Digital One Flex Mobile launch",
+        "detail": "In announcing Digital One Flex Mobile 6.0, Hashim Toussaint, head of Digital Solutions at FIS, said mobile banking is now the primary method consumers use to interact with their bank and that applications must be slick, intuitive, and rich with functionality.",
+        "source_name": "Business Wire",
+        "source_url": "https://www.businesswire.com/news/home/20240522283934/en/FIS-Reimagines-the-Banking-Experience-for-the-Digital-Age-with-New-Mobile-Banking-Application/",
+        "source_date": "2024-05-22",
+        "speaker_or_author": "Hashim Toussaint",
+        "speaker_title": "Head of Digital Solutions, FIS",
+        "monetary_impact": null,
+        "tags": [
+          "mobile banking",
+          "digital experience",
+          "ux",
+          "customer experience"
+        ]
+      },
+      {
+        "id": "LS-002",
+        "app_ref": null,
+        "type": "press_release",
+        "headline": "FIS publicly tied modernization to front-end digital channels and customer-facing systems",
+        "detail": "In launching its Bank Modernization Framework, FIS said banks are not just modernizing the core but modernizing the bank, explicitly including front-end systems and digital channels in the transformation scope.",
+        "source_name": "FIS",
+        "source_url": "https://www.fisglobal.com/about-us/media-room/press-release/2025/fis-redefines-banking-modernization-with-client-at-the-core",
+        "source_date": "2025-09-17",
+        "speaker_or_author": "Peter Boyer",
+        "speaker_title": "SVP, Interim Head of Banking, FIS",
+        "monetary_impact": "Rising IT costs projected to grow at 9% annually were cited as a modernization driver.",
+        "tags": [
+          "modernization",
+          "digital channels",
+          "customer experience",
+          "banking transformation"
+        ]
+      },
+      {
+        "id": "LS-003",
+        "app_ref": null,
+        "type": "earnings_call",
+        "headline": "FIS management highlighted digital, payments, lending, and AI as current investment focus areas",
+        "detail": "FIS’ third-quarter 2025 earnings presentation identified 'Digital, Payments, Lending and AI investments' as areas in focus within bank IT spend, signaling that digital-channel capability remains tied to strategic growth.",
+        "source_name": "FIS Investor Relations",
+        "source_url": "https://www.investor.fisglobal.com/static-files/afa21561-8f1f-4195-b9dc-c62dd12005de",
+        "source_date": "2025-11-05",
+        "speaker_or_author": "Stephanie Ferris and James Kehoe",
+        "speaker_title": "CEO and President; CFO",
+        "monetary_impact": null,
+        "tags": [
+          "earnings",
+          "digital investment",
+          "AI",
+          "payments"
+        ]
+      }
+    ],
+    "digital_reputation_user_sentiment": [
+      {
+        "id": "DR-001",
+        "app_ref": "ebtEDGE",
+        "type": "user_review",
+        "headline": "ebtEDGE App Store reviews show severe login and account-recovery friction",
+        "detail": "A highlighted App Store review described forced logouts, rejected passwords and security answers, and lack of a live support path, indicating frustration in a critical benefit-access journey.",
+        "source_name": "Apple App Store",
+        "source_url": "https://apps.apple.com/us/app/ebtedge/id1398046228",
+        "source_date": "2024-05-17",
+        "speaker_or_author": "Alexis Fite",
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": [
+          "login friction",
+          "support",
+          "consumer complaints",
+          "mobile app"
+        ]
+      },
+      {
+        "id": "DR-002",
+        "app_ref": "ebtEDGE",
+        "type": "user_review",
+        "headline": "Google Play shows low ebtEDGE satisfaction at significant download scale",
+        "detail": "Google Play lists ebtEDGE with a 1.8-star rating, more than 9,000 reviews, and more than 1 million downloads, while the app notes ongoing bug fixes and enhancements.",
+        "source_name": "Google Play",
+        "source_url": "https://play.google.com/store/apps/details?id=com.fis.ebtedge&hl=en-US",
+        "source_date": "2025-08-15",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": [
+          "low rating",
+          "mobile app",
+          "benefits management",
+          "bug fixes"
+        ]
+      },
+      {
+        "id": "DR-003",
+        "app_ref": "FIS Mobile",
+        "type": "user_review",
+        "headline": "FIS Mobile reviews also surface login-loop issues",
+        "detail": "The App Store page for FIS Mobile includes a review noting that the app logs in and then returns the user to login in a constant loop, suggesting client-service friction in a support-oriented app.",
+        "source_name": "Apple App Store",
+        "source_url": "https://apps.apple.com/us/app/fis-mobile/id1233675275",
+        "source_date": "2023-04-03",
+        "speaker_or_author": "Lighthouse417",
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": [
+          "authentication",
+          "client support",
+          "mobile app",
+          "usability"
+        ]
+      },
+      {
+        "id": "DR-004",
+        "app_ref": null,
+        "type": "award",
+        "headline": "FIS publicly highlighted external recognition for its digital and payments solutions",
+        "detail": "On its public website, FIS notes that it won at the 2024 PayTech Awards, including recognition for FIS Integrated Payables and leadership recognition for Seamus Smith.",
+        "source_name": "FIS",
+        "source_url": "https://www.fisglobal.com/",
+        "source_date": null,
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": [
+          "award",
+          "payments",
+          "brand reputation",
+          "industry recognition"
+        ]
+      }
+    ],
+    "financial_earnings_signals": [
+      {
+        "id": "FE-001",
+        "app_ref": null,
+        "type": "SEC_filing",
+        "headline": "FIS closed 2025 with revenue growth and multi-billion-dollar annual revenue",
+        "detail": "Public market data shows FIS reported 2025 annual revenue of $10.68B, up 5.43% year over year.",
+        "source_name": "Stock Analysis",
+        "source_url": "https://stockanalysis.com/stocks/fis/revenue/",
+        "source_date": "2026-04-24",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": "$10.68B annual revenue; 5.43% growth",
+        "tags": [
+          "revenue",
+          "growth",
+          "financial scale"
+        ]
+      },
+      {
+        "id": "FE-002",
+        "app_ref": null,
+        "type": "earnings_call",
+        "headline": "Q4 2025 earnings linked performance to banking momentum and AI-driven innovation",
+        "detail": "Yahoo Finance’s earnings-call transcript summary says FIS reported 7.4% fourth-quarter revenue growth and projected more than $2B in 2026 free cash flow, supported by strong banking momentum and accelerating AI-driven innovation.",
+        "source_name": "Yahoo Finance",
+        "source_url": "https://finance.yahoo.com/quote/FIS/earnings/FIS-Q4-2025-earnings_call-402323.html",
+        "source_date": "2026-02-24",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": "Q4 revenue growth 7.4%; 2026 free cash flow > $2B",
+        "tags": [
+          "earnings",
+          "AI",
+          "banking momentum",
+          "free cash flow"
+        ]
+      },
+      {
+        "id": "FE-003",
+        "app_ref": null,
+        "type": "earnings_call",
+        "headline": "FIS identified digital, payments, lending and AI as bank IT-spend priorities",
+        "detail": "The third-quarter 2025 earnings presentation explicitly described the operating environment as supporting robust IT spending and named digital, payments, lending and AI investments as areas in focus.",
+        "source_name": "FIS Investor Relations",
+        "source_url": "https://www.investor.fisglobal.com/static-files/afa21561-8f1f-4195-b9dc-c62dd12005de",
+        "source_date": "2025-11-05",
+        "speaker_or_author": "FIS management",
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": [
+          "bank IT spend",
+          "digital",
+          "payments",
+          "AI"
+        ]
+      },
+      {
+        "id": "FE-004",
+        "app_ref": null,
+        "type": "earnings_call",
+        "headline": "Commercial digital sales were reported to have nearly tripled year to date in Q3 2025",
+        "detail": "The Motley Fool’s transcript highlights noted that FIS’ sales in commercial digital solutions nearly tripled year to date in Q3 2025.",
+        "source_name": "The Motley Fool",
+        "source_url": "https://www.fool.com/earnings/call-transcripts/2025/11/05/fidelity-national-information-fis-q3-2025-earnings-call-transcript/",
+        "source_date": "2025-11-05",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": "Commercial digital sales nearly tripled year to date",
+        "tags": [
+          "commercial digital",
+          "sales growth",
+          "earnings",
+          "digital demand"
+        ]
+      }
+    ],
+    "technology_talent_investment": [
+      {
+        "id": "TT-001",
+        "app_ref": null,
+        "type": "job_posting",
+        "headline": "FIS is hiring specifically for observability and reliability engineering",
+        "detail": "A LinkedIn job posting for 'SRE Specialist (Core SRE/Observability/ Automation)' says the role designs and maintains monitoring for infrastructure, application performance, and user experience and lists Splunk, SolarWinds, Service View, ServiceNow, Wireshark, WAF, and Akamai ION/GTM among relevant tools.",
+        "source_name": "LinkedIn Jobs",
+        "source_url": "https://in.linkedin.com/jobs/view/sre-specialist-core-sre-observability-automation-at-fis-4377575986",
+        "source_date": null,
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": [
+          "observability",
+          "SRE",
+          "user experience monitoring",
+          "Akamai",
+          "Splunk"
+        ]
+      },
+      {
+        "id": "TT-002",
+        "app_ref": "fisglobal.com",
+        "type": "vendor_announcement",
+        "headline": "BuiltWith detects Dynatrace and Akamai mPulse on fisglobal.com",
+        "detail": "BuiltWith’s technology profile for fisglobal.com lists Dynatrace, Dynatrace RUM, Ruxit, and Akamai mPulse, along with Hotjar, Optimizely, and several marketing and personalization tools.",
+        "source_name": "BuiltWith",
+        "source_url": "https://builtwith.com/fisglobal.com",
+        "source_date": null,
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": [
+          "Dynatrace",
+          "RUM",
+          "Akamai mPulse",
+          "web instrumentation",
+          "performance monitoring"
+        ]
+      },
+      {
+        "id": "TT-003",
+        "app_ref": "FIS Mobile",
+        "type": "vendor_announcement",
+        "headline": "FIS Mobile is positioned as an operational support extension with real-time status and ticket visibility",
+        "detail": "FIS’ resources page says the FIS Mobile app provides real-time status of products, updates on issues, visibility into new, open, and resolved tickets, and access to bulletin communications.",
+        "source_name": "FIS",
+        "source_url": "https://www.fisglobal.com/resources",
+        "source_date": null,
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": [
+          "mobile support",
+          "real-time status",
+          "ticket visibility",
+          "client portal"
+        ]
+      }
+    ],
+    "transformation_strategic_initiatives": [
+      {
+        "id": "TS-001",
+        "app_ref": null,
+        "type": "product_launch",
+        "headline": "FIS launched Digital One Flex Mobile 6.0 to upgrade bank mobile experiences",
+        "detail": "The May 2024 launch of Digital One Flex Mobile 6.0 emphasized improved user experience, stronger authentication, and expanded money-movement capabilities for financial institutions.",
+        "source_name": "Business Wire",
+        "source_url": "https://www.businesswire.com/news/home/20240522283934/en/FIS-Reimagines-the-Banking-Experience-for-the-Digital-Age-with-New-Mobile-Banking-Application/",
+        "source_date": "2024-05-22",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": [
+          "mobile banking",
+          "product launch",
+          "security",
+          "money movement"
+        ]
+      },
+      {
+        "id": "TS-002",
+        "app_ref": null,
+        "type": "product_launch",
+        "headline": "FIS introduced a Bank Modernization Framework centered on modernization beyond the core",
+        "detail": "In September 2025, FIS launched a framework that lets institutions start modernization with digital channels, data and AI, or open banking integrations instead of only core replacement.",
+        "source_name": "FIS",
+        "source_url": "https://www.fisglobal.com/about-us/media-room/press-release/2025/fis-redefines-banking-modernization-with-client-at-the-core",
+        "source_date": "2025-09-17",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": [
+          "modernization",
+          "digital channels",
+          "AI",
+          "open banking"
+        ]
+      },
+      {
+        "id": "TS-003",
+        "app_ref": null,
+        "type": "product_launch",
+        "headline": "Finxact remains a strategic cloud-native platform for FIS’ banking and embedded-finance posture",
+        "detail": "Fiserv’s Finxact article describes the platform as open, API-first, cloud-native, and built for 24/7 digital banking expectations, a market context directly relevant to FIS’ competitive transformation environment because Finxact is a major rival platform in the same category.",
+        "source_name": "Fiserv",
+        "source_url": "https://www.fiserv.com/en/insights/articles-and-blogs/finxact-the-platform-for-banking-fintech-and-embedded-finance.html",
+        "source_date": "2024-05-09",
+        "speaker_or_author": "Tom Lowry",
+        "speaker_title": "Chief Operating Officer, Finxact",
+        "monetary_impact": null,
+        "tags": [
+          "cloud-native",
+          "API-first",
+          "embedded finance",
+          "24/7 digital access"
+        ]
+      },
+      {
+        "id": "TS-004",
+        "app_ref": null,
+        "type": "acquisition",
+        "headline": "FIS tied upcoming and recent acquisitions to growth and product expansion",
+        "detail": "The Motley Fool’s Q3 2025 transcript highlights said the Amount acquisition was expected to contribute to banking growth and that the Credit Issuer Solutions acquisition was expected to close in 2026 and add meaningful free cash flow after integration.",
+        "source_name": "The Motley Fool",
+        "source_url": "https://www.fool.com/earnings/call-transcripts/2025/11/05/fidelity-national-information-fis-q3-2025-earnings-call-transcript/",
+        "source_date": "2025-11-05",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": "Credit Issuer Solutions expected to add $500M free cash flow in 2026 and $700M post-integration",
+        "tags": [
+          "acquisition",
+          "banking growth",
+          "free cash flow",
+          "product expansion"
+        ]
+      }
+    ],
+    "industry_competitive_pressure": [
+      {
+        "id": "IC-001",
+        "app_ref": null,
+        "type": "benchmark",
+        "headline": "Federal Reserve research identifies FIS as one of the 'Big Three' core providers in a concentrated market",
+        "detail": "A Kansas City Fed briefing says FIS, Fiserv, and Jack Henry have large market shares in U.S. core banking services and notes that this concentration may affect institutions’ ability to modernize and switch providers.",
+        "source_name": "Federal Reserve Bank of Kansas City",
+        "source_url": "https://www.kansascityfed.org/research/payments-system-research-briefings/market-structure-of-core-banking-services-providers/",
+        "source_date": "2024-03-27",
+        "speaker_or_author": "Emma Cronenweth and Ken Isaacson",
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": [
+          "core banking",
+          "market structure",
+          "competitive pressure",
+          "modernization"
+        ]
+      },
+      {
+        "id": "IC-002",
+        "app_ref": null,
+        "type": "competitor_dx_investment",
+        "headline": "Fiserv expanded digital banking offerings with XD and continues to push Finxact as a modern platform",
+        "detail": "Public reporting says Fiserv launched Experience Digital (XD) in 2024 to meet growing digital-banking demand, while Fiserv’s Finxact materials emphasize cloud-native, API-first banking for 24/7 digital access and embedded finance.",
+        "source_name": "FinAi News / Fiserv",
+        "source_url": "https://finainews.com/banking/fiserv-expands-digital-banking-offerings-to-meet-growing-demand/",
+        "source_date": "2024-10-22",
+        "speaker_or_author": "Frank Bisignano",
+        "speaker_title": "CEO, Fiserv",
+        "monetary_impact": null,
+        "tags": [
+          "Fiserv",
+          "XD",
+          "Finxact",
+          "digital banking",
+          "competitor investment"
+        ]
+      },
+      {
+        "id": "IC-003",
+        "app_ref": null,
+        "type": "competitor_dx_investment",
+        "headline": "Jack Henry is using its Banno platform as a cloud-native, open-API digital banking growth engine",
+        "detail": "Jack Henry’s 2025 PR says Datos Insights named Banno Business a market leader in digital small-business banking and highlighted the platform’s cloud-native architecture, client base, and open API framework.",
+        "source_name": "PR Newswire",
+        "source_url": "https://www.prnewswire.com/news-releases/datos-insights-recognizes-jack-henry-as-market-leader-in-digital-small-business-banking-302499823.html",
+        "source_date": "2025-07-08",
+        "speaker_or_author": "Erica Pilon",
+        "speaker_title": "Head of Corporate Strategy, Jack Henry",
+        "monetary_impact": null,
+        "tags": [
+          "Jack Henry",
+          "Banno",
+          "digital banking",
+          "open API",
+          "competitor investment"
+        ]
+      },
+      {
+        "id": "IC-004",
+        "app_ref": null,
+        "type": "competitor_dx_investment",
+        "headline": "Global Payments is publicly steering customers toward unified commerce and AI-enabled customer experience",
+        "detail": "Global Payments’ 2025 Commerce and Payment Trends Report says payment technologies increasingly sit at the center of business operations and customer experiences, and that many companies are increasing investment in unified commerce platforms.",
+        "source_name": "Global Payments",
+        "source_url": "https://investors.globalpayments.com/news-events/press-releases/detail/465/global-payments-releases-its-2025-commerce-and-payment",
+        "source_date": "2024-12-02",
+        "speaker_or_author": "Cameron Bready",
+        "speaker_title": "CEO, Global Payments",
+        "monetary_impact": null,
+        "tags": [
+          "Global Payments",
+          "unified commerce",
+          "AI",
+          "customer experience",
+          "competitor investment"
+        ]
+      },
+      {
+        "id": "IC-005",
+        "app_ref": null,
+        "type": "market_trend",
+        "headline": "Banking customers increasingly default to mobile apps and report high expectations for digital channels",
+        "detail": "The American Bankers Association says 55% of bank customers used mobile apps more than any other channel in the past year and that 96% of Americans think highly of their bank’s digital banking experience.",
+        "source_name": "American Bankers Association",
+        "source_url": "https://www.aba.com/about-us/press-room/press-releases/consumer-survey-banking-methods-2024",
+        "source_date": "2024-11-22",
+        "speaker_or_author": "Brooke Ybarra",
+        "speaker_title": "Senior Vice President of Innovation Strategy, ABA",
+        "monetary_impact": "55% mobile-app preference; 96% positive digital experience rating",
+        "tags": [
+          "mobile-first",
+          "customer expectations",
+          "digital banking",
+          "benchmark"
+        ]
+      },
+      {
+        "id": "IC-006",
+        "app_ref": null,
+        "type": "market_trend",
+        "headline": "Forrester says customers increasingly expect banks to complete all financial tasks through mobile apps",
+        "detail": "Forrester wrote that in 2024, 65% of U.S. online adults agreed they should be able to accomplish any financial task through a mobile app, reinforcing mobile experience as a competitive necessity.",
+        "source_name": "Forrester",
+        "source_url": "https://www.forrester.com/blogs/2025-the-digital-banking-landscape-is-poised-for-another-transformative-year/",
+        "source_date": "2025-01-14",
+        "speaker_or_author": "Aurelie L'Hostis",
+        "speaker_title": "Principal Analyst, Forrester",
+        "monetary_impact": "65% of U.S. online adults expected full task completion through mobile apps",
+        "tags": [
+          "mobile expectations",
+          "customer experience",
+          "banking",
+          "benchmark"
+        ]
+      }
+    ]
+  },
+  "financial_signals_table": [
+    {
+      "metric": "2025 annual revenue",
+      "value": "US$10.68B",
+      "source_url": "https://stockanalysis.com/stocks/fis/revenue/",
+      "source_label": "Stock Analysis"
+    },
+    {
+      "metric": "Employees",
+      "value": "44,000",
+      "source_url": "https://stockanalysis.com/stocks/fis/revenue/",
+      "source_label": "Stock Analysis"
+    },
+    {
+      "metric": "Q4 2025 revenue growth",
+      "value": "7.4%",
+      "source_url": "https://finance.yahoo.com/quote/FIS/earnings/FIS-Q4-2025-earnings_call-402323.html",
+      "source_label": "Yahoo Finance earnings call transcript"
+    },
+    {
+      "metric": "2026 free cash flow outlook",
+      "value": "> US$2B",
+      "source_url": "https://finance.yahoo.com/quote/FIS/earnings/FIS-Q4-2025-earnings_call-402323.html",
+      "source_label": "Yahoo Finance earnings call transcript"
+    },
+    {
+      "metric": "Commercial digital sales growth (Q3 2025)",
+      "value": "Nearly tripled year to date",
+      "source_url": "https://www.fool.com/earnings/call-transcripts/2025/11/05/fidelity-national-information-fis-q3-2025-earnings-call-transcript/",
+      "source_label": "The Motley Fool transcript highlights"
+    }
+  ],
+  "observability_footprint_summary": "Public evidence suggests FIS already has a non-trivial observability footprint. BuiltWith detects Dynatrace, Dynatrace RUM, Ruxit, and Akamai mPulse on fisglobal.com, while an active SRE/observability job posting references Splunk, SolarWinds, ServiceNow, Wireshark, WAF, and Akamai ION/GTM. That mix indicates both an appetite for performance visibility and a potentially fragmented tool estate. For Dynatrace DEM, the most credible angle is expansion from public-site instrumentation into end-to-end journey visibility across client support, benefit-management, and mobile experiences, with a secondary consolidation narrative where multiple tools are involved.",
+  "third_party_risk_summary": {
+    "total_scripts_detected": 9,
+    "high_risk_categories": [
+      "marketing",
+      "analytics",
+      "performance"
+    ],
+    "dem_implication": "fisglobal.com shows a meaningful mix of martech, analytics, experimentation, and performance tooling. That increases client-side variability and makes RUM, Session Replay, and Core Web Vitals monitoring useful for isolating third-party latency, rendering regressions, and conversion friction."
+  },
+  "journey_to_dem_mapping": [
+    {
+      "app": "ebtEDGE",
+      "journey": "User logs in to check benefit balance and recent transactions",
+      "dem_capabilities": [
+        "Mobile RUM",
+        "Session Replay",
+        "Error Tracking"
+      ],
+      "business_value": "Improves visibility into login failures and post-login friction in a mission-critical benefits journey that directly affects trust and support volume."
+    },
+    {
+      "app": "ebtedge.com",
+      "journey": "Cardholder checks balances, deposits, and benefit schedules on the web portal",
+      "dem_capabilities": [
+        "RUM",
+        "Synthetics",
+        "Core Web Vitals",
+        "Business Analytics"
+      ],
+      "business_value": "Helps quantify whether experience issues or page delays affect completion of self-service tasks and drive avoidable contact-center load."
+    },
+    {
+      "app": "FIS Mobile",
+      "journey": "Client monitors product status, bulletins, and support tickets",
+      "dem_capabilities": [
+        "Mobile RUM",
+        "Session Replay",
+        "Error Tracking"
+      ],
+      "business_value": "Reduces friction for support-oriented journeys that influence enterprise client confidence and perceived service quality."
+    },
+    {
+      "app": "fisglobal.com",
+      "journey": "Prospect researches solutions and requests a demo or sales contact",
+      "dem_capabilities": [
+        "RUM",
+        "Session Replay",
+        "Business Analytics",
+        "Core Web Vitals"
+      ],
+      "business_value": "Creates visibility into top-of-funnel friction and allows FIS to connect performance and content engagement to demand generation outcomes."
+    },
+    {
+      "app": "fisglobal.com",
+      "journey": "Prospect or client navigates to developer, resource, or portal content",
+      "dem_capabilities": [
+        "RUM",
+        "Synthetics",
+        "API Monitoring"
+      ],
+      "business_value": "Protects important self-service and enablement flows where broken navigation, API issues, or availability problems can block adoption and support."
+    }
+  ],
+  "dem_opportunity_map": [
+    {
+      "finding": "ebtEDGE has repeated public complaints around login, password, and support friction at consumer scale.",
+      "dem_capability": "Mobile RUM",
+      "priority": "high",
+      "finding_refs": [
+        "DR-001",
+        "DR-002"
+      ]
+    },
+    {
+      "finding": "Public evidence shows FIS prioritizes mobile UX and digital-channel modernization in flagship product launches.",
+      "dem_capability": "Session Replay",
+      "priority": "high",
+      "finding_refs": [
+        "LS-001",
+        "TS-001",
+        "TS-002"
+      ]
+    },
+    {
+      "finding": "fisglobal.com already appears instrumented with Dynatrace and Akamai mPulse, and FIS is hiring for observability-focused SRE talent.",
+      "dem_capability": "Unified Platform",
+      "priority": "medium",
+      "finding_refs": [
+        "TT-001",
+        "TT-002"
+      ]
+    },
+    {
+      "finding": "Commercial digital sales nearly tripled year to date, making conversion-quality and journey analytics more strategically valuable.",
+      "dem_capability": "Business Analytics",
+      "priority": "high",
+      "finding_refs": [
+        "FE-004",
+        "LS-003"
+      ]
+    },
+    {
+      "finding": "Competitive pressure is rising as Fiserv, Jack Henry, and Global Payments invest in digital, cloud-native, and unified commerce experiences.",
+      "dem_capability": "RUM",
+      "priority": "medium",
+      "finding_refs": [
+        "IC-002",
+        "IC-003",
+        "IC-004"
+      ]
+    },
+    {
+      "finding": "Industry benchmarks show mobile and digital self-service are now the default channel and a core expectation in banking.",
+      "dem_capability": "Synthetics",
+      "priority": "medium",
+      "finding_refs": [
+        "IC-005",
+        "IC-006"
+      ]
+    }
+  ],
+  "recommended_talk_track": "FIS is already telling the market that digital experience matters — from Digital One Flex Mobile to its broader Bank Modernization Framework — and public hiring plus site instrumentation suggest the company is investing in observability, not ignoring it. At the same time, the ebtEDGE experience shows visible consumer friction around login and support, which is exactly where Mobile RUM, Session Replay, and synthetic coverage can create fast value. Layer in the fact that commercial digital sales have been growing strongly and that competitors like Fiserv and Jack Henry are pushing cloud-native digital platforms, and the DEM conversation becomes less about generic monitoring and more about protecting revenue-bearing journeys, reducing service friction, and strengthening competitive posture.",
+  "competitors": [
+    {
+      "name": "Fiserv",
+      "key_moves": "Launched Experience Digital (XD) to meet growing digital-banking demand and continues to position Finxact as a cloud-native, API-first platform for 24/7 digital access and embedded finance.",
+      "source_url": "https://finainews.com/banking/fiserv-expands-digital-banking-offerings-to-meet-growing-demand/",
+      "source_label": "FinAi News / Fiserv"
+    },
+    {
+      "name": "Jack Henry",
+      "key_moves": "Promotes Banno Business as a cloud-native, open-API digital banking platform and was recognized by Datos Insights as a market leader in digital small-business banking.",
+      "source_url": "https://www.prnewswire.com/news-releases/datos-insights-recognizes-jack-henry-as-market-leader-in-digital-small-business-banking-302499823.html",
+      "source_label": "PR Newswire"
+    },
+    {
+      "name": "Global Payments",
+      "key_moves": "Publicly frames payment technology and unified commerce as central to customer experience and business operations in its 2025 Commerce and Payment Trends Report.",
+      "source_url": "https://investors.globalpayments.com/news-events/press-releases/detail/465/global-payments-releases-its-2025-commerce-and-payment",
+      "source_label": "Global Payments"
+    }
+  ],
+  "industry_benchmarks": [
+    {
+      "benchmark": "Bank customers using mobile apps more than any other method",
+      "value": "55%",
+      "source_url": "https://www.aba.com/about-us/press-room/press-releases/consumer-survey-banking-methods-2024",
+      "source_label": "American Bankers Association"
+    },
+    {
+      "benchmark": "Consumers rating their bank’s online/mobile experience as good or better",
+      "value": "96%",
+      "source_url": "https://www.aba.com/about-us/press-room/press-releases/consumer-survey-banking-methods-2024",
+      "source_label": "American Bankers Association"
+    },
+    {
+      "benchmark": "U.S. online adults who agreed they should be able to accomplish any financial task through a mobile app",
+      "value": "65%",
+      "source_url": "https://www.forrester.com/blogs/2025-the-digital-banking-landscape-is-poised-for-another-transformative-year/",
+      "source_label": "Forrester"
+    },
+    {
+      "benchmark": "Mobile benchmark score threshold for 'Leading' tier in Corporate Insight’s 2025 Bank Experience Benchmarks",
+      "value": "80+",
+      "source_url": "https://corporateinsight.com/corporate-insight-releases-2025-bank-experience-benchmarks-announces-leaders-in-web-and-mobile/",
+      "source_label": "Corporate Insight"
+    }
+  ]
+}

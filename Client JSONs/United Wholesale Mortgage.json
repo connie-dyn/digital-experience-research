@@ -1,0 +1,424 @@
+
+{
+  "client": "United Wholesale Mortgage (UWM)",
+  "dem_revenue_estimate": {
+    "primary_domain": "uwm.com",
+    "estimated_rum_only_annual_revenue": {
+      "low": 44000,
+      "high": 74000,
+      "midpoint": 59000
+    }
+  },
+  "applications": [
+    {
+      "name": "UWM Corporate & Broker Site",
+      "type": "web",
+      "domain_or_identifier": "uwm.com",
+      "annual_rum_consuming_sessions": 19756800,
+      "priority_user_journeys": [
+        "Find a local broker via Mortgage Matchup entry points",
+        "Broker login to EASE/Portal to price or start a loan",
+        "Borrower path to 'Make a Payment' / servicing handoff",
+        "Learn & compare loan options, eligibility and turn times",
+        "Lead capture from Blink+ links embedded on partner sites",
+        "Security & fraud reporting (‘Report Suspicious Activity’) flow",
+        "Account creation / partner onboarding (Join UWM)"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "Breadth of broker tools (EASE, BOLT, Blink+)",
+          "Education and discovery funnels into Mortgage Matchup",
+          "Speed messaging on approvals and closings"
+        ],
+        "top_negative_themes": [
+          "Occasional confusion navigating to the correct servicing login",
+          "Account/EASE login friction reported anecdotally",
+          "Perceived complexity across multiple portals"
+        ]
+      },
+      "competitive_observability_tools": [
+        "Dynatrace"
+      ],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Mortgage Matchup",
+      "type": "web",
+      "domain_or_identifier": "mortgagematchup.com",
+      "annual_rum_consuming_sessions": 257948,
+      "priority_user_journeys": [
+        "Search and filter for local independent mortgage brokers",
+        "Use calculators to estimate monthly payments",
+        "Read educational content (blog, glossary) and click to contact",
+        "Submit lead/contact to broker (Brand 360 sync)",
+        "Navigate from NBA/WNBA partner placements to broker search"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "Helps consumers discover local brokers",
+          "Clear educational resources for first‑time buyers",
+          "Brand trust via national sports partnerships"
+        ],
+        "top_negative_themes": [
+          "Media/industry concerns about neutrality and steering",
+          "Confusion on whether listings are curated by UWM",
+          "Variable broker profile quality"
+        ]
+      },
+      "competitive_observability_tools": [
+        "Dynatrace"
+      ],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    },
+    {
+      "name": "My UWM Loan (Borrower Servicing Portal)",
+      "type": "web",
+      "domain_or_identifier": "myuwmloan.com",
+      "annual_rum_consuming_sessions": 434970,
+      "priority_user_journeys": [
+        "Secure login / 2FA",
+        "Make a one‑time payment",
+        "Enroll / manage AutoPay",
+        "View monthly statements and payment history",
+        "Escrow, taxes and insurance management",
+        "Download IRS 1098",
+        "Update contact information and notifications"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "Convenient self‑service access to payments and statements",
+          "Clear help‑center content for common servicing tasks",
+          "Mobile parity via companion apps"
+        ],
+        "top_negative_themes": [
+          "Navigation friction finding statements and payment entry points",
+          "Account creation / login issues for co‑borrowers",
+          "Customer support hold times and call drops reported"
+        ]
+      },
+      "competitive_observability_tools": [
+        "Dynatrace"
+      ],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [
+          "Cloudflare"
+        ],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    },
+    {
+      "name": "UWM Loan Administration (Servicing Platform)",
+      "type": "web",
+      "domain_or_identifier": "uwm.loanadministration.com",
+      "annual_rum_consuming_sessions": 0,
+      "priority_user_journeys": [
+        "Register account and link existing mortgage",
+        "Make and schedule payments",
+        "Manage escrow and insurance",
+        "Access statements and 1098",
+        "Enroll in paperless and autopay"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "Comprehensive servicing features post‑registration",
+          "Guided information on escrow and paperless enrollment",
+          "Consistent bill‑pay experience"
+        ],
+        "top_negative_themes": [
+          "Occasional site errors reported",
+          "Account registration confusion for some borrowers",
+          "Navigation between UWM and servicer domains"
+        ]
+      },
+      "competitive_observability_tools": [
+        "Dynatrace"
+      ],
+      "third_party_services": {
+        "analytics": [
+          "Google Analytics"
+        ],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": [
+          "Cenlar loan servicing platform"
+        ]
+      }
+    },
+    {
+      "name": "BOLT (Broker self‑service underwriting)",
+      "type": "web",
+      "domain_or_identifier": "bolt.uwm.com",
+      "annual_rum_consuming_sessions": 0,
+      "priority_user_journeys": [
+        "Broker sign‑in and loan file upload",
+        "Document recognition and data extraction",
+        "Income calc and discrepancy alerts",
+        "15‑minute initial approval path",
+        "Hand‑off to EASE for full processing"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "positive",
+        "top_positive_themes": [
+          "Speed to initial approval",
+          "Reduced underwriting touches",
+          "Automation and smarter document handling"
+        ],
+        "top_negative_themes": [
+          "Learning curve across UWM tool suite",
+          "Occasional performance anomalies noted",
+          "Dependency on accurate document quality"
+        ]
+      },
+      "competitive_observability_tools": [
+        "Dynatrace"
+      ],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    },
+    {
+      "name": "EASE / UWM Portal (Broker LOS & pipeline mgmt.)",
+      "type": "web",
+      "domain_or_identifier": "ease.uwm.com / uwmportal.uwm.com",
+      "annual_rum_consuming_sessions": 0,
+      "priority_user_journeys": [
+        "Broker login and MFA",
+        "Price scenarios and run AUS",
+        "Create/import loans and manage pipeline",
+        "Lock/extend locks and manage conditions",
+        "Client requests and change of circumstance"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "positive",
+        "top_positive_themes": [
+          "Fast underwriting cycle time",
+          "Doc‑less submission and e‑sign",
+          "Integrated broker tools (Brand 360, The Source)"
+        ],
+        "top_negative_themes": [
+          "Tooling complexity vs. third‑party POS",
+          "Occasional navigation friction",
+          "Broker preference variance for competing POS"
+        ]
+      },
+      "competitive_observability_tools": [
+        "Dynatrace"
+      ],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    },
+    {
+      "name": "My UWM Loan (Mobile)",
+      "type": "mobile",
+      "domain_or_identifier": "iOS: id1563932432; Android: com.uwm.myuwmloan",
+      "annual_rum_consuming_sessions": 0,
+      "priority_user_journeys": [
+        "Mobile login and MFA",
+        "Make one‑time payment",
+        "Set up and manage AutoPay",
+        "View statements and escrow",
+        "Push notifications for payment reminders",
+        "Update contact preferences"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "negative",
+        "top_positive_themes": [
+          "Ability to pay and view basics on the go",
+          "Simple recurring payment setup when functioning",
+          "Encrypted transport/security posture"
+        ],
+        "top_negative_themes": [
+          "App stability and launch failures",
+          "Login/2FA and password UX friction",
+          "Difficulty finding statements and documents",
+          "Autopay and billing confusion",
+          "Customer support responsiveness"
+        ]
+      },
+      "competitive_observability_tools": [
+        "Dynatrace"
+      ],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    },
+    {
+      "name": "UWM InTouch (Broker Mobile)",
+      "type": "mobile",
+      "domain_or_identifier": "Android: UWM InTouch (Play)",
+      "annual_rum_consuming_sessions": 0,
+      "priority_user_journeys": [
+        "Lock or extend a loan from mobile",
+        "Review pipeline and conditions",
+        "Submit and track client requests",
+        "Receive push alerts on loan milestones",
+        "Check current rates"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "On‑the‑go access to pipeline actions",
+          "Timely push notifications",
+          "Convenient lock/extension flows"
+        ],
+        "top_negative_themes": [
+          "UX polish and performance variances",
+          "Feature parity vs. desktop EASE",
+          "Setup and permissions hurdles"
+        ]
+      },
+      "competitive_observability_tools": [
+        "Dynatrace"
+      ],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    },
+    {
+      "name": "UWM Careers",
+      "type": "web",
+      "annual_rum_consuming_sessions": 610000,
+      "priority_user_journeys": [
+        "Job search and filtering",
+        "Application submission",
+        "Recruiter contact",
+        "Employer branding exploration",
+        "Campus and culture content"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "Strong culture branding",
+          "High-volume opportunities",
+          "Clear application flows"
+        ],
+        "top_negative_themes": [
+          "Work-life balance concerns",
+          "High pressure environment",
+          "Retention concerns"
+        ]
+      },
+      "competitive_observability_tools": [],
+      "third_party_services": {
+        "analytics": ["Google Analytics"],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": ["Cloudflare"],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Underwriting Portal",
+      "type": "web",
+      "domain_or_identifier": "underwriting.unitedshore.com",
+      "annual_rum_consuming_sessions": 4200000,
+      "priority_user_journeys": [
+        "Loan underwriting review",
+        "Document validation",
+        "Condition approval and clearing",
+        "Workflow progression",
+        "Audit and compliance review"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "Comprehensive underwriting workflows",
+          "Strong automation support",
+          "Integrated document handling"
+        ],
+        "top_negative_themes": [
+          "Performance variability",
+          "Complex navigation",
+          "Steep onboarding curve"
+        ]
+      },
+      "competitive_observability_tools": [
+        "Dynatrace"
+      ],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": ["Akamai"],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    }
+  ]
+}

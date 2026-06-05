@@ -1,0 +1,138 @@
+
+{
+  "client": "Intel Corporation",
+  "dem_revenue_estimate": {
+    "primary_domain": "intel.com",
+    "estimated_rum_only_annual_revenue": {
+      "low": 43000,
+      "high": 71000,
+      "midpoint": 57000
+    }
+  },
+  "applications": [
+    {
+      "name": "Intel.com",
+      "type": "web",
+      "annual_rum_consuming_sessions": 143000000,
+      "priority_user_journeys": [
+        "Explore Intel CPU and GPU product pages",
+        "Download drivers and firmware updates",
+        "Navigate support and troubleshooting guides",
+        "Engage with developer tools and documentation",
+        "Browse corporate news and investor information",
+        "Explore business solutions and enterprise offerings"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "High‑quality technical content",
+          "Reliable product documentation",
+          "Modern site design"
+        ],
+        "top_negative_themes": [
+          "Occasional slow load times",
+          "Complex navigation for new users",
+          "Some outdated legacy pages"
+        ]
+      },
+      "competitive_observability_tools": [
+        "New Relic",
+        "Datadog",
+        "Quantum Metric",
+        "Glassbox",
+        "Google Analytics"
+      ],
+      "third_party_services": {
+        "analytics": ["Google Analytics", "Adobe Analytics"],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": ["Akamai", "Cloudflare"],
+        "marketing": ["Meta Pixel", "LinkedIn Insights"],
+        "social": ["YouTube embeds", "Twitter integrations"],
+        "video": ["YouTube"],
+        "performance": ["Akamai", "Cloudflare"],
+        "other": ["Wappalyzer‑detected tracking libraries"]
+      }
+    },
+    {
+      "name": "Intel® Unison™ (iOS)",
+      "type": "mobile",
+      "annual_rum_consuming_sessions": 3900000,
+      "priority_user_journeys": [
+        "Sync phone notifications to PC",
+        "Transfer files between phone and PC",
+        "Send and receive SMS messages",
+        "Make and receive calls via PC",
+        "Pair mobile device to Windows device via QR code"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "Cross‑platform compatibility",
+          "Simple pairing setup",
+          "Useful productivity features"
+        ],
+        "top_negative_themes": [
+          "App reliability issues",
+          "Connectivity instability",
+          "Frustration around discontinuation"
+        ]
+      },
+      "competitive_observability_tools": [
+        "Firebase",
+        "Google Analytics for Firebase"
+      ],
+      "third_party_services": {
+        "analytics": ["Firebase Analytics"],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Intel® Unison™ (Android)",
+      "type": "mobile",
+      "annual_rum_consuming_sessions": 8700000,
+      "priority_user_journeys": [
+        "Pair Android device with Windows PC",
+        "Send texts from PC",
+        "Transfer images and documents",
+        "Manage mobile notifications",
+        "Use PC for calls via Android device"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "Strong cross‑device file transfer",
+          "Easy setup for Evo laptops",
+          "Useful phone‑to‑PC bridging features"
+        ],
+        "top_negative_themes": [
+          "App slowdown and connectivity dropouts",
+          "QR pairing issues",
+          "App ending service in June 2025"
+        ]
+      },
+      "competitive_observability_tools": [
+        "Firebase",
+        "Google Analytics for Firebase"
+      ],
+      "third_party_services": {
+        "analytics": ["Firebase Analytics"],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    }
+  ]
+}

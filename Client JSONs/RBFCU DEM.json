@@ -1,0 +1,316 @@
+{
+  "report_metadata": {
+    "client_name": "Randolph Brooks Federal Credit Union",
+    "date_generated": "2026-05-26",
+    "industry": "Banking / Credit Union",
+    "hq_location": "Live Oak, Texas, United States",
+    "employees": "1000-5000",
+    "annual_revenue": "469400000",
+    "leadership": [
+      {
+        "role": "President & CEO",
+        "name": "Mark Sekula",
+        "linkedin": null
+      },
+      {
+        "role": "Chief Financial Officer",
+        "name": "Zachary Crews",
+        "linkedin": null
+      },
+      {
+        "role": "Chief Operating Officer",
+        "name": "Sonya McDonald",
+        "linkedin": null
+      }
+    ],
+    "ticker": null,
+    "market_cap": null,
+    "key_digital_properties": [
+      "rbfcu.org",
+      "RBFCU Mobile App (iOS)",
+      "RBFCU Mobile App (Android)"
+    ]
+  },
+  "executive_summary": "RBFCU operates a large, digitally enabled banking ecosystem anchored by its website and highly rated mobile app, serving over a million members and emphasizing convenience through online and mobile-first services. The organizationâ€™s scale, combined with strong digital engagement metrics and a robust mobile banking offering, indicates that digital experience is a critical channel for member acquisition, retention, and servicing. However, user sentiment reveals consistent friction around login issues, customer service responsiveness, and payment or fraud-related experiences, highlighting clear opportunities for experience optimization. Leadership transitions and internal promotions signal ongoing strategic investment in organizational growth and operational efficiency. Competitive pressure from other large credit unions and evolving customer expectations for seamless digital banking further elevate the importance of performance, reliability, and observability. Overall, RBFCU presents a strong candidate for expanded DEM coverage, particularly in mobile experience monitoring, user journey optimization, and proactive issue detection.",
+  "dem_revenue_estimate": {
+    "primary_domain": "rbfcu.org",
+    "total_rum_consuming_sessions": 14496000,
+    "estimated_rum_only_annual_revenue": {
+      "low": 33000,
+      "midpoint": 43000,
+      "high": 54000
+    },
+    "pricing_model": {
+      "low_price_per_session": 0.00225,
+      "mid_price_per_session": 0.003,
+      "high_price_per_session": 0.00375
+    }
+  },
+  "applications": [
+    {
+      "name": "RBFCU Website",
+      "type": "web",
+      "domain": "rbfcu.org",
+      "monthly_visits": 1700000,
+      "annual_visits": 20400000,
+      "bounce_rate": 0.3137,
+      "rum_consuming_sessions": 13916100,
+      "priority_user_journeys": [
+        "Login to online banking portal",
+        "Check account balance",
+        "Transfer funds between accounts",
+        "Apply for loans or credit cards",
+        "Pay bills online",
+        "Deposit checks via online banking",
+        "Open new account",
+        "Locate ATM or branch",
+        "Report fraud or card issues"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "Convenient digital banking",
+          "Wide feature set",
+          "Trusted credit union brand"
+        ],
+        "top_negative_themes": [
+          "Slow response times and login issues",
+          "Customer service delays",
+          "Account locks and fraud handling concerns"
+        ]
+      },
+      "competitive_observability_tools": [
+        "Google Analytics"
+      ],
+      "third_party_services": {
+        "analytics": ["Google Analytics"],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": ["Google Tag Manager", "DoubleClick"],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    },
+    {
+      "name": "RBFCU Mobile App",
+      "type": "mobile",
+      "domain": "iOS/Android",
+      "monthly_visits": 500000,
+      "annual_visits": 6000000,
+      "bounce_rate": 0.25,
+      "rum_consuming_sessions": 4500000,
+      "priority_user_journeys": [
+        "Login with credentials",
+        "Check balances and transactions",
+        "Mobile check deposit",
+        "Transfer or send money",
+        "Pay bills",
+        "Manage cards and alerts",
+        "Apply for loans",
+        "Fraud reporting and dispute management"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "High app rating (4.8 stars)",
+          "Convenient banking features",
+          "Ease of use for transactions"
+        ],
+        "top_negative_themes": [
+          "Login reliability issues",
+          "Mobile deposit errors",
+          "Occasional app bugs"
+        ]
+      },
+      "competitive_observability_tools": [],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    }
+  ],
+  "pillars": {
+    "leadership_strategic_signals": [
+      {
+        "id": "LS-001",
+        "app_ref": null,
+        "type": "press_release",
+        "headline": "Mark Sekula appointed CEO to lead growth",
+        "detail": "RBFCU appointed Mark Sekula as President/CEO to continue growth and strengthen leadership continuity.",
+        "source_name": "RBFCU Press Release",
+        "source_url": "https://www.rbfcu.org/news/mark-sekula-named-next-president-chief-executive-officer-at-rbfcu",
+        "source_date": "2023-11-30",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["leadership", "growth"]
+      }
+    ],
+    "digital_reputation_user_sentiment": [
+      {
+        "id": "DR-001",
+        "app_ref": "RBFCU Website",
+        "type": "user_review",
+        "headline": "Customer complaints highlight service and account issues",
+        "detail": "Users report payment issues, account locks, and long wait times for support.",
+        "source_name": "Trustpilot",
+        "source_url": "https://www.trustpilot.com/review/www.rbfcu.org",
+        "source_date": null,
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["customer sentiment"]
+      }
+    ],
+    "financial_earnings_signals": [
+      {
+        "id": "FE-001",
+        "app_ref": null,
+        "type": "financial_report",
+        "headline": "RBFCU manages significant asset base",
+        "detail": "RBFCU has over $17B in assets and more than 1 million members.",
+        "source_name": "NCUSO",
+        "source_url": "https://ncuso.org/credit-union/8111/",
+        "source_date": null,
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": "$17B assets",
+        "tags": ["financial scale"]
+      }
+    ],
+    "technology_talent_investment": [
+      {
+        "id": "TT-001",
+        "app_ref": null,
+        "type": "technology_stack",
+        "headline": "Use of analytics and advertising technologies",
+        "detail": "RBFCU uses Google Analytics and advertising technologies like DoubleClick.",
+        "source_name": "SimilarWeb",
+        "source_url": "https://www.similarweb.com/company/rbfcu.org/",
+        "source_date": null,
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["analytics"]
+      }
+    ],
+    "transformation_strategic_initiatives": [
+      {
+        "id": "TS-001",
+        "app_ref": "RBFCU Mobile App",
+        "type": "product_launch",
+        "headline": "RBFCU mobile app drives digital banking adoption",
+        "detail": "RBFCU promotes mobile banking for convenience including deposits, transfers, and alerts.",
+        "source_name": "RBFCU",
+        "source_url": "https://www.rbfcu.org/banking/online-mobile-banking/banking-apps",
+        "source_date": null,
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["mobile banking"]
+      }
+    ],
+    "industry_competitive_pressure": [
+      {
+        "id": "IC-001",
+        "app_ref": null,
+        "type": "market_trend",
+        "headline": "Digital-first banking expectations rising",
+        "detail": "Consumers demand seamless mobile banking and faster digital experiences across financial institutions.",
+        "source_name": "Industry Trend",
+        "source_url": null,
+        "source_date": null,
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["digital banking"]
+      }
+    ]
+  },
+  "financial_signals_table": [
+    {
+      "metric": "Total Assets",
+      "value": "$18.9B",
+      "source_url": "https://ncuso.org/credit-union/8111/",
+      "source_label": "NCUSO"
+    }
+  ],
+  "observability_footprint_summary": "RBFCU currently demonstrates basic observability through analytics tools such as Google Analytics but limited evidence of advanced APM or DEM platforms. The lack of visible enterprise observability vendors suggests opportunity for Dynatrace to introduce full-stack monitoring, especially across mobile and web journeys.",
+  "third_party_risk_summary": {
+    "total_scripts_detected": 3,
+    "high_risk_categories": ["marketing", "analytics"],
+    "dem_implication": "Marketing tags and analytics scripts can introduce latency and affect digital performance, making RUM visibility critical."
+  },
+  "journey_to_dem_mapping": [
+    {
+      "app": "RBFCU Website",
+      "journey": "Login to online banking portal",
+      "dem_capabilities": ["RUM", "Session Replay"],
+      "business_value": "Ensure reliable access to accounts and reduce login friction impacting customer satisfaction"
+    }
+  ],
+  "dem_opportunity_map": [
+    {
+      "finding": "Customer complaints about login and service delays",
+      "dem_capability": "RUM",
+      "priority": "high",
+      "finding_refs": ["DR-001"]
+    },
+    {
+      "finding": "Heavy reliance on mobile app for banking",
+      "dem_capability": "Mobile RUM",
+      "priority": "high",
+      "finding_refs": ["TS-001"]
+    }
+  ],
+  "recommended_talk_track": "RBFCU is clearly scaling its digital channels, with over a million members and a strong mobile banking presence driving daily engagement. However, customer feedback points to friction in critical journeys like login, payments, and fraud handling. These are exactly the types of high-value user interactions where Dynatrace DEM provides full visibility across web and mobile journeys. By leveraging session replay and real-time RUM, RBFCU could proactively detect and resolve issues before they impact members, strengthening both satisfaction and operational efficiency.",
+  "business_kpi": [
+    {
+      "kpi_name": "Total Members",
+      "kpi_value": "1.1M+",
+      "source_url": "https://www.rbfcu.org/news/mark-sekula-named-next-president-chief-executive-officer-at-rbfcu",
+      "source_label": "RBFCU Press Release",
+      "dem_relevance": "High user base increases the impact of digital experience issues across a large population."
+    },
+    {
+      "kpi_name": "Total Assets",
+      "kpi_value": "$18.9B",
+      "source_url": "https://ncuso.org/credit-union/8111/",
+      "source_label": "NCUSO",
+      "dem_relevance": "Large financial scale increases risk exposure from digital outages or poor performance."
+    },
+    {
+      "kpi_name": "App Store Rating",
+      "kpi_value": "4.8 stars",
+      "source_url": "https://apps.apple.com/us/app/rbfcu/id1445104238",
+      "source_label": "Apple App Store",
+      "dem_relevance": "App ratings reflect user satisfaction and can decline rapidly with performance issues."
+    }
+  ],
+  "competitors": [
+    {
+      "name": "Security Service Federal Credit Union",
+      "key_moves": "Competes in digital banking and offers mobile and online services",
+      "source_url": "https://www.zoominfo.com/c/randolph-brooks-federal-credit-union/70664853",
+      "source_label": "ZoomInfo"
+    }
+  ],
+  "industry_benchmarks": [
+    {
+      "benchmark": "Mobile banking adoption trend",
+      "value": "Majority of banking users prefer mobile-first interactions",
+      "source_url": null,
+      "source_label": "Industry trend"
+    }
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "client": "Rocket Mortgage",
+  "dem_revenue_estimate": {
+    "primary_domain": "rocketmortgage.com",
+    "estimated_rum_only_annual_revenue": {
+      "low": 94000,
+      "high": 157000,
+      "midpoint": 126000
+    }
+  },
+  "applications": [
+    {
+      "name": "Rocket Mortgage (Web)",
+      "type": "web",
+      "annual_rum_consuming_sessions": 41864000,
+      "priority_user_journeys": [
+        "Discover rates, calculators, and product education",
+        "Get a Verified Approval Letter and start an application",
+        "Upload documents and track underwriting status",
+        "Lock rate and manage closing tasks",
+        "Sign in to manage payments, autopay, and statements",
+        "Review escrow analysis, tax forms (1098), and insurance",
+        "Evaluate refinance or cash‑out options",
+        "Navigate to Rocket ecosystem (Homes, Loans, Money) for cross‑sell"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "positive",
+        "top_positive_themes": [
+          "Easy online experience and progress tracking",
+          "Responsive, knowledgeable human support",
+          "Clear task lists and document upload",
+          "Fast approvals when files are complete"
+        ],
+        "top_negative_themes": [
+          "Last‑mile document re‑requests and late changes",
+          "Perceived rate/fee deltas at or near closing",
+          "Closing logistics and remote e‑close hiccups",
+          "Inconsistent communication across multiple agents",
+          "Sales/marketing outreach volume"
+        ]
+      },
+      "competitive_observability_tools": [
+        "Akamai mPulse",
+        "Blue Triangle"
+      ],
+      "third_party_services": {
+        "analytics": [
+          "Adobe Analytics",
+          "Adobe Marketing Cloud",
+          "Omniture SiteCatalyst"
+        ],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": [
+          "Oracle Maxymiser (A/B testing)"
+        ],
+        "social": [],
+        "video": [
+          "Vimeo"
+        ],
+        "performance": [
+          "Akamai mPulse",
+          "Blue Triangle"
+        ],
+        "other": [
+          "Adobe Launch",
+          "Adobe Dynamic Tag Management",
+          "Adobe Experience Platform Identity Service"
+        ]
+      }
+    },
+    {
+      "name": "Rocket Account (Web portal)",
+      "type": "web",
+      "annual_rum_consuming_sessions": 28500000,
+      "priority_user_journeys": [
+        "Secure login/2FA and biometric re‑auth",
+        "View statements, payoff amount, and payment history",
+        "Set/change autopay and make principal‑only payments",
+        "Monitor escrow and property tax disbursements",
+        "Access documents (1098, disclosures) and message support",
+        "Track application and closing tasks post‑login",
+        "Retrieve/refresh Verified Approval Letter",
+        "Link out to Rocket Homes and other sister services"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "Convenient bill pay and autopay setup",
+          "Centralized document access",
+          "Status visibility"
+        ],
+        "top_negative_themes": [
+          "Login/2FA friction and session timeouts",
+          "Escrow clarity and update timing",
+          "Password reset and account recovery issues",
+          "Notification volume and relevance"
+        ]
+      },
+      "competitive_observability_tools": [],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Rocket Mortgage (iOS app)",
+      "type": "mobile",
+      "annual_rum_consuming_sessions": 7200000,
+      "priority_user_journeys": [
+        "Start and resume a mortgage application",
+        "Scan/upload documents and satisfy conditions",
+        "Track loan status with push notifications",
+        "Manage payments and set up autopay",
+        "View escrow analysis and 1098",
+        "Explore refinance or equity options",
+        "In‑app support (call/chat/email) and appointment scheduling"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "positive",
+        "top_positive_themes": [
+          "End‑to‑end mobile application and tracking",
+          "Smooth payments and autopay",
+          "Timely notifications",
+          "Helpful calculators and insights"
+        ],
+        "top_negative_themes": [
+          "Occasional sign‑in/biometric glitches",
+          "Intermittent UI stability issues after updates",
+          "Perceived document duplication or re‑requests",
+          "Servicing transfer/communication expectations"
+        ]
+      },
+      "competitive_observability_tools": [],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Rocket Mortgage (Android app)",
+      "type": "mobile",
+      "annual_rum_consuming_sessions": 7200000,
+      "priority_user_journeys": [
+        "Start and resume a mortgage application",
+        "Scan/upload documents and satisfy conditions",
+        "Track loan status with push notifications",
+        "Manage payments and set up autopay",
+        "View escrow analysis and 1098",
+        "Explore refinance or equity options",
+        "In‑app support (call/chat/email) and appointment scheduling"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "positive",
+        "top_positive_themes": [
+          "Easy payments and account management",
+          "Clear status tracking",
+          "Biometric login convenience",
+          "Responsive client care"
+        ],
+        "top_negative_themes": [
+          "Document re‑submission requests",
+          "Occasional app stability issues",
+          "Notification frequency",
+          "Onboarding friction for non‑vanilla cases"
+        ]
+      },
+      "competitive_observability_tools": [],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Rocket.com (Brand hub)",
+      "type": "web",
+      "annual_rum_consuming_sessions": 1430000,
+      "priority_user_journeys": [
+        "Navigate to Rocket Mortgage, Homes, Loans, and Money",
+        "Learn about unified homeownership experience",
+        "Find rates and mortgage education, then handoff to RM",
+        "Account sign‑in redirect to Rocket Account",
+        "Locate support and FAQs across brands"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "Brand clarity and cross‑navigation",
+          "Centralized discovery across Rocket services"
+        ],
+        "top_negative_themes": [
+          "Shallow content prior to handoff",
+          "Occasional confusion about where to complete tasks"
+        ]
+      },
+      "competitive_observability_tools": [],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Rocket Mortgage (Canada)",
+      "type": "web",
+      "annual_rum_consuming_sessions": 362000,
+      "priority_user_journeys": [
+        "Localized rate discovery and product education",
+        "Start application and connect with advisors",
+        "Document upload and status tracking",
+        "Payment and account servicing (regional)",
+        "Cross‑navigation to Rocket ecosystem"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "Localized content",
+          "Access to application and guidance"
+        ],
+        "top_negative_themes": [
+          "Lower content depth vs. US site",
+          "Redirects to US help content"
+        ]
+      },
+      "competitive_observability_tools": [],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    }
+  ]
+}

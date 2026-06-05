@@ -1,0 +1,901 @@
+{
+  "report_metadata": {
+    "client_name": "American Airlines Group, Inc.",
+    "date_generated": "2026-05-08",
+    "industry": "Airlines / Aviation",
+    "hq_location": "Fort Worth, Texas, USA",
+    "employees": "~132,000",
+    "annual_revenue": "$54.6B (FY2025)",
+    "leadership": [
+      {
+        "role": "Chief Executive Officer & President",
+        "name": "Robert Isom",
+        "linkedin": "https://www.linkedin.com/in/ri30"
+      },
+      {
+        "role": "Chief Financial Officer",
+        "name": "Devon May",
+        "linkedin": "https://www.linkedin.com/in/devonmay"
+      },
+      {
+        "role": "Chief Digital & Information Officer",
+        "name": "Ganesh Jayaram",
+        "linkedin": "https://www.linkedin.com/in/ganesh-jayaram"
+      },
+      {
+        "role": "Vice Chair & Chief Strategy Officer",
+        "name": "Steve Johnson",
+        "linkedin": null
+      },
+      {
+        "role": "Chief Operating Officer",
+        "name": "David Seymour",
+        "linkedin": null
+      },
+      {
+        "role": "Chief Customer Officer",
+        "name": "Heather Garboden",
+        "linkedin": null
+      },
+      {
+        "role": "Chief Commercial Officer",
+        "name": "Nat Pieper",
+        "linkedin": "https://www.linkedin.com/in/nathaniel-pieper-59a69a8"
+      },
+      {
+        "role": "EVP Communications & Marketing / Chief Communications Officer",
+        "name": "Ron DeFeo",
+        "linkedin": null
+      },
+      {
+        "role": "Chief People Officer",
+        "name": "Cole Brown",
+        "linkedin": null
+      }
+    ],
+    "ticker": "AAL",
+    "market_cap": "~$8.5B",
+    "key_digital_properties": [
+      "aa.com",
+      "American Airlines iOS App",
+      "American Airlines Android App",
+      "AAdvantage Loyalty Portal",
+      "Admirals Club Portal"
+    ]
+  },
+  "executive_summary": "American Airlines is one of the world's largest airlines by revenue ($54.6B FY2025) and daily flights, operating a massive digital ecosystem anchored by aa.com (~65M monthly visits) and highly-rated iOS/Android mobile apps (4.7–4.8 stars). The airline has made digital experience a strategic pillar under CDIO Ganesh Jayaram, who is driving technology modernization focused on real-time customer updates, app redesign, self-service capabilities, and cloud migration to Microsoft Azure and Oracle Cloud. CEO Robert Isom created a dedicated Customer Experience organization in February 2025, appointing a Chief Customer Officer and publicly committing to a rededication to the customer experience. Competitive pressure is intense — Delta invested $500M in AWS migration and launched an AI concierge, United achieved record NPS and $59.1B revenue, and Southwest is undergoing its most ambitious transformation ever. American's aa.com homepage ranks 9th of 11 airlines on desktop Visually Complete (5.1–5.3s vs. 4.2s industry average), signaling clear room for DEM-driven performance optimization. The convergence of leadership commitment, competitive urgency, active SRE hiring citing Dynatrace, and a complex multi-SPA architecture creates a strong DEM expansion opportunity.",
+  "dem_revenue_estimate": {
+    "primary_domain": "aa.com",
+    "total_rum_consuming_sessions": 533813112,
+    "estimated_rum_only_annual_revenue": {
+      "low": 1201000,
+      "midpoint": 1601000,
+      "high": 2002000
+    },
+    "pricing_model": {
+      "low_price_per_session": 0.00225,
+      "mid_price_per_session": 0.003,
+      "high_price_per_session": 0.00375
+    }
+  },
+  "applications": [
+    {
+      "name": "aa.com",
+      "type": "web",
+      "domain": "aa.com",
+      "monthly_visits": 64780000,
+      "annual_visits": 777360000,
+      "bounce_rate": 0.3133,
+      "rum_consuming_sessions": 533813112,
+      "priority_user_journeys": [
+        "Flight search and booking (round trip, one-way, multi-city)",
+        "Online check-in and mobile boarding pass retrieval",
+        "Seat selection and upgrade purchase",
+        "AAdvantage loyalty account management and miles redemption",
+        "Bag tracking and baggage fee payment",
+        "Flight status monitoring and disruption rebooking",
+        "Admirals Club access and lounge finder",
+        "Travel credit and voucher redemption",
+        "Ancillary purchase (Wi-Fi, extra legroom, priority boarding)",
+        "Trip management and itinerary modification"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "Comprehensive self-service capabilities (check-in, boarding pass, rebooking)",
+          "AAdvantage loyalty program value and miles earning",
+          "Improved app with Live Activities and real-time flight updates",
+          "Wide route network and hub connectivity"
+        ],
+        "top_negative_themes": [
+          "Frequent website errors and 'Something went wrong' messages during booking",
+          "Periodic site outages preventing login and booking completion",
+          "Slow desktop homepage load times compared to competitors",
+          "Frustrating rebooking experience during irregular operations",
+          "Customer service wait times during disruptions"
+        ]
+      },
+      "competitive_observability_tools": [
+        "Dynatrace (RUM, Synthetics, Session Replay — confirmed customer)",
+        "Quantum Metric (revenue impact and digital analytics)",
+        "Celebrus (data aggregation / session data capture)",
+        "ThousandEyes (network monitoring — cited in job postings)"
+      ],
+      "third_party_services": {
+        "analytics": [
+          "Google Analytics",
+          "Adobe Analytics",
+          "Quantum Metric",
+          "Celebrus"
+        ],
+        "ecommerce": [],
+        "payments": [
+          "Secure payment processing (SSL/TLS)",
+          "Apple Pay integration"
+        ],
+        "security_cdn": [
+          "Akamai (CDN/security)",
+          "SSL/TLS encryption"
+        ],
+        "marketing": [
+          "Google Tag Manager",
+          "Meta Pixel",
+          "Citi AAdvantage co-brand integrations"
+        ],
+        "social": [
+          "Facebook SDK",
+          "Twitter widgets"
+        ],
+        "video": [
+          "YouTube embed"
+        ],
+        "performance": [
+          "Dynatrace RUM",
+          "Dynatrace Synthetics",
+          "ThousandEyes"
+        ],
+        "other": [
+          "ADP (HR systems)",
+          "Anaplan (planning)",
+          "Salesforce"
+        ]
+      }
+    },
+    {
+      "name": "American Airlines iOS App",
+      "type": "mobile",
+      "domain": "com.aa.ios",
+      "monthly_visits": 0,
+      "annual_visits": 0,
+      "bounce_rate": 0,
+      "rum_consuming_sessions": 0,
+      "priority_user_journeys": [
+        "Mobile check-in and boarding pass (Apple Wallet integration)",
+        "Real-time flight tracking via Live Activities and Dynamic Island",
+        "In-app rebooking during irregular operations",
+        "Bag tracking from check-in to carousel",
+        "Seat selection and upgrade standby list",
+        "AAdvantage account dashboard and miles management",
+        "Interactive terminal maps and Admirals Club finder",
+        "In-app chat with customer service agents",
+        "Parking reminder and driving time to airport",
+        "Apple Watch companion — gate and baggage claim info"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "positive",
+        "top_positive_themes": [
+          "High ratings (4.7 stars, 987K ratings on App Store)",
+          "Live Activities feature praised for real-time updates",
+          "Intuitive redesigned interface",
+          "Convenient mobile boarding pass and bag tracking"
+        ],
+        "top_negative_themes": [
+          "Occasional login issues and session timeouts",
+          "Slow performance during high-traffic disruption events",
+          "Some users report difficulty with miles redemption flow"
+        ]
+      },
+      "competitive_observability_tools": [
+        "Dynatrace Mobile RUM (likely)",
+        "Quantum Metric"
+      ],
+      "third_party_services": {
+        "analytics": [
+          "Firebase Analytics",
+          "Quantum Metric"
+        ],
+        "ecommerce": [],
+        "payments": [
+          "Apple Pay"
+        ],
+        "security_cdn": [],
+        "marketing": [
+          "Push notification services"
+        ],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": [
+          "Bluetooth BLE (location assistance)",
+          "Camera (credit card scanning)"
+        ]
+      }
+    },
+    {
+      "name": "American Airlines Android App",
+      "type": "mobile",
+      "domain": "com.aa.android",
+      "monthly_visits": 0,
+      "annual_visits": 0,
+      "bounce_rate": 0,
+      "rum_consuming_sessions": 0,
+      "priority_user_journeys": [
+        "Mobile check-in and boarding pass retrieval",
+        "Flight status and gate change notifications",
+        "In-app rebooking during disruptions",
+        "Bag tracking end-to-end",
+        "Seat selection and upgrade management",
+        "AAdvantage account and miles tracking",
+        "Interactive airport terminal maps",
+        "In-app customer service chat",
+        "Wi-Fi access and inflight entertainment",
+        "Parking reminders"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "positive",
+        "top_positive_themes": [
+          "High ratings (4.8 stars, 176K reviews, 10M+ downloads)",
+          "Dynamic home screen adapts to travel journey stage",
+          "Reliable mobile boarding pass",
+          "Good bag tracking functionality"
+        ],
+        "top_negative_themes": [
+          "Occasional connectivity issues",
+          "Battery consumption concerns",
+          "Some features lag behind iOS version"
+        ]
+      },
+      "competitive_observability_tools": [
+        "Dynatrace Mobile RUM (likely)",
+        "Quantum Metric"
+      ],
+      "third_party_services": {
+        "analytics": [
+          "Google Analytics for Firebase",
+          "Quantum Metric"
+        ],
+        "ecommerce": [],
+        "payments": [
+          "Google Pay"
+        ],
+        "security_cdn": [],
+        "marketing": [
+          "Google Play push notifications"
+        ],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": [
+          "Bluetooth BLE",
+          "Camera (credit card scanning)"
+        ]
+      }
+    }
+  ],
+  "pillars": {
+    "leadership_strategic_signals": [
+      {
+        "id": "LS-001",
+        "app_ref": null,
+        "type": "executive_quote",
+        "headline": "CEO Isom Announces 'Rededication to Customer Experience' and Creates New CX Organization",
+        "detail": "In employee remarks following Q4 2024 earnings, CEO Robert Isom stated the airline will have a 'rededication and a renewal to focus on the customer experience' and announced creation of a new Customer Experience organization led by newly appointed Chief Customer Officer Heather Garboden.",
+        "source_name": "View from the Wing",
+        "source_url": "https://viewfromthewing.com/american-airlines-creates-new-customer-experience-unit-names-chief-customer-officer-to-drive-pivot-to-premium/",
+        "source_date": "2025-02-11",
+        "speaker_or_author": "Robert Isom",
+        "speaker_title": "CEO & President",
+        "monetary_impact": null,
+        "tags": ["customer_experience", "organizational_change", "premium_strategy"]
+      },
+      {
+        "id": "LS-002",
+        "app_ref": null,
+        "type": "executive_quote",
+        "headline": "CEO Isom Reports 7% YoY Improvement in Customer Satisfaction Index",
+        "detail": "Robert Isom posted on LinkedIn that the latest ACSI survey shows a 7% year-over-year gain, 'one of the strongest improvements in the industry.' He cited 'investments across the journey, from fleet and lounges to enhanced digital tools and onboard service.'",
+        "source_name": "LinkedIn",
+        "source_url": "https://www.linkedin.com/posts/ri30_aateam-activity-7455312199130185729-mPEP",
+        "source_date": "2026-04-30",
+        "speaker_or_author": "Robert Isom",
+        "speaker_title": "CEO & President",
+        "monetary_impact": null,
+        "tags": ["customer_satisfaction", "digital_tools", "ACSI"]
+      },
+      {
+        "id": "LS-003",
+        "app_ref": "aa.com",
+        "type": "executive_quote",
+        "headline": "CDIO Jayaram: Modernizing Tech Stack for Resilient, Real-Time Customer Experiences",
+        "detail": "CDIO Ganesh Jayaram stated: 'The core tenant of that modernization is to ensure these modern technologies are much more resilient, and they allow us to drive real-time updates for our customers and also allow us to do real-time analysis so we serve the needs of our customers a whole lot better than what our legacy tools and technology would do.' He highlighted the revamped mobile app, new kiosk hardware, and end-to-end friction reduction.",
+        "source_name": "CIO Dive",
+        "source_url": "https://www.ciodive.com/news/american-airlines-cio-redefine-cx-tech/752066/",
+        "source_date": "2025-07-02",
+        "speaker_or_author": "Ganesh Jayaram",
+        "speaker_title": "Chief Digital & Information Officer",
+        "monetary_impact": null,
+        "tags": ["tech_modernization", "real_time", "self_service", "app_redesign"]
+      },
+      {
+        "id": "LS-004",
+        "app_ref": null,
+        "type": "keynote",
+        "headline": "CEO Isom at SKIFT Aviation Forum: Fleet Investments and Digital Experience Vision",
+        "detail": "At the SKIFT Aviation Forum, Isom discussed the A321XLR as a 'game-changer,' highlighted enhanced Wi-Fi connectivity, improved meal offerings, and stated: 'Passengers should feel that wherever they fly with American, we are focused on their comfort and satisfaction.'",
+        "source_name": "APEX",
+        "source_url": "https://apex.aero/articles/american-airlines-ceo-robert-isom-on-the-future-of-passenger-experience-enhancements-reliability-and-high-demand-readiness/",
+        "source_date": "2024-11-13",
+        "speaker_or_author": "Robert Isom",
+        "speaker_title": "CEO & President",
+        "monetary_impact": null,
+        "tags": ["fleet_investment", "passenger_experience", "connectivity"]
+      },
+      {
+        "id": "LS-005",
+        "app_ref": null,
+        "type": "executive_quote",
+        "headline": "CDIO Jayaram: Cybersecurity and Operational Technology Are Top Priorities",
+        "detail": "In a Dallas Morning News interview, Jayaram described cybersecurity as the challenge that makes him 'sleep with one eye open,' and highlighted AI tools HEAT (Hub Efficiency Analytics Tool) and smart gating for operational optimization. He emphasized consistent investment in technology for quick recovery from disruptions.",
+        "source_name": "Aviation Pros / Dallas Morning News",
+        "source_url": "https://www.aviationpros.com/airport-business/security-safety-compliance/news/55094341/i-always-sleep-with-one-eye-open-american-airlines-it-chief-talks-security-and-change",
+        "source_date": "2024-07-09",
+        "speaker_or_author": "Ganesh Jayaram",
+        "speaker_title": "Chief Digital & Information Officer",
+        "monetary_impact": null,
+        "tags": ["cybersecurity", "AI", "operational_technology", "smart_gating"]
+      }
+    ],
+    "digital_reputation_user_sentiment": [
+      {
+        "id": "DR-001",
+        "app_ref": "aa.com",
+        "type": "outage_report",
+        "headline": "Recurring aa.com Outages Frustrate Users Attempting to Book and Manage Reservations",
+        "detail": "Multiple Reddit threads document aa.com outages lasting 3+ hours, with users unable to log in, complete bookings, or redeem miles. One user reported the site was unusable for over two weeks before web support confirmed a backend issue. Downdetector and other monitoring sites show frequent 'Error Received' and 'Reservation' problem reports throughout 2025-2026.",
+        "source_name": "Reddit r/americanairlines",
+        "source_url": "https://www.reddit.com/r/americanairlines/comments/15ykgge/anyone_else_seeing_a_site_down_page_for_aacom/",
+        "source_date": "2023-08-22",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": "Direct revenue loss during outages — users unable to complete bookings",
+        "tags": ["outage", "website_down", "booking_failure", "user_frustration"]
+      },
+      {
+        "id": "DR-002",
+        "app_ref": "aa.com",
+        "type": "analyst_report",
+        "headline": "aa.com Desktop Homepage Ranks 9th of 11 Airlines in Visually Complete Performance",
+        "detail": "Dynatrace Synthetic Benchmark data for US Airlines (April 2026) shows aa.com desktop homepage Visually Complete at 5.1–5.3 seconds, significantly below the industry average of 4.2 seconds. On mobile, aa.com performs better at 2.9–3.0 seconds (4th place). Competitors JetBlue (1.9s), Alaska (2.0s), and Delta (2.6-2.8s) significantly outperform on desktop.",
+        "source_name": "Dynatrace Performance Benchmarks",
+        "source_url": "https://benchmarks.dynatrace.com",
+        "source_date": "2026-04-26",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["performance_benchmark", "visually_complete", "competitor_comparison", "desktop_speed"]
+      },
+      {
+        "id": "DR-003",
+        "app_ref": "American Airlines iOS App",
+        "type": "user_review",
+        "headline": "iOS App Achieves Strong 4.7-Star Rating with 987K Reviews",
+        "detail": "The American Airlines iOS app maintains a 4.7-star rating across 987K reviews on the App Store, with positive feedback on Live Activities, mobile boarding passes, and the intuitive redesigned interface. The Android app scores even higher at 4.8 stars with 176K reviews and 10M+ downloads.",
+        "source_name": "Apple App Store",
+        "source_url": "https://apps.apple.com/us/app/american-airlines/id382698565",
+        "source_date": "2026-05-07",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["app_rating", "mobile_app", "positive_sentiment", "user_reviews"]
+      },
+      {
+        "id": "DR-004",
+        "app_ref": null,
+        "type": "social_sentiment",
+        "headline": "Operational Delays and Cancellations Drive Negative Sentiment on Social Media",
+        "detail": "Reddit threads and social media posts document widespread frustration with AA delays and cancellations. DOT data shows AA at 24.8% late flights (Jan-Mar 2024), materially worse than Delta (15.5%) and United (18.2%). Users report 80% delay/cancellation rates on personal trips, with cascading disruptions at DFW hub.",
+        "source_name": "Reddit r/americanairlines",
+        "source_url": "https://www.reddit.com/r/americanairlines/comments/1dbc5ye/what_is_going_on_with_american/",
+        "source_date": "2024-06-08",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["operational_reliability", "delays", "cancellations", "social_sentiment"]
+      }
+    ],
+    "financial_earnings_signals": [
+      {
+        "id": "FE-001",
+        "app_ref": null,
+        "type": "earnings_call",
+        "headline": "Q2 2025: Record Revenue of $14.4B with Premium Revenue Outperforming Main Cabin",
+        "detail": "American Airlines reported record Q2 2025 revenue of $14.4B (+0.4% YoY), adjusted pre-tax profit of $869M, and EPS of $0.95. Premium unit revenue outperformed main cabin by 4 points YoY, with 77% of premium revenue from AAdvantage loyalty members. Managed business revenue grew 10% YoY.",
+        "source_name": "The Motley Fool",
+        "source_url": "https://www.fool.com/earnings/call-transcripts/2025/07/24/american-airlines-aal-q2-2025-earnings-transcript/",
+        "source_date": "2025-07-24",
+        "speaker_or_author": "Robert Isom / Devon May",
+        "speaker_title": "CEO / CFO",
+        "monetary_impact": "$14.4B quarterly revenue; $869M adjusted pre-tax profit",
+        "tags": ["record_revenue", "premium_growth", "loyalty", "earnings"]
+      },
+      {
+        "id": "FE-002",
+        "app_ref": null,
+        "type": "SEC_filing",
+        "headline": "FY2025: $54.6B Revenue, $111M Net Income, Strategic Fleet and CX Investments",
+        "detail": "American Airlines reported FY2025 revenue of $54.6B, operating income of $1.5B, and net income of $111M. Total assets stood at $61.8B. The airline is investing in fleet renewal (787-9, A321XLR), Flagship lounges, and digital experience enhancements as part of its premium strategy pivot.",
+        "source_name": "Creately / SEC DEF 14A",
+        "source_url": "https://creately.com/org-chart/fortune-500/american-airlines/",
+        "source_date": "2026-04-28",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": "$54.6B annual revenue; $1.5B operating income",
+        "tags": ["annual_results", "fleet_investment", "premium_strategy"]
+      },
+      {
+        "id": "FE-003",
+        "app_ref": null,
+        "type": "earnings_call",
+        "headline": "Q1 2026: Revenue Up 13.5-16.5% with Premium Seat Growth Accelerating",
+        "detail": "Q1 2026 earnings showed revenue growth of 13.5-16.5%, with the airline targeting full-year EPS of $1.70-$2.70. Premium seat growth accelerated, and the airline continues to invest in customer experience and technology modernization as key differentiators.",
+        "source_name": "Seeking Alpha",
+        "source_url": "https://seekingalpha.com/symbol/AAL/earnings/transcripts",
+        "source_date": "2026-04-23",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": "2026 EPS target $1.70-$2.70",
+        "tags": ["revenue_growth", "premium_seats", "2026_outlook"]
+      },
+      {
+        "id": "FE-004",
+        "app_ref": null,
+        "type": "earnings_call",
+        "headline": "CEO Isom Frames 2026 as 'Solidly Profitable' Year Driven by Maturing CX Investments",
+        "detail": "In a recorded address to employees, CEO Isom characterized 2026 as expected to be 'solidly profitable,' with investments in fleet renewal, customer experience upgrades, and network expansion maturing into meaningful financial gains. Customer experience was identified as a major competitive lever.",
+        "source_name": "Bolt Flight Guide",
+        "source_url": "https://boltflight.com/american-airlines-ceo-robert-isom-faces-mounting-pressure-as-turnaround-strategy-leans-on-existing-playbook/",
+        "source_date": "2026-02-13",
+        "speaker_or_author": "Robert Isom",
+        "speaker_title": "CEO & President",
+        "monetary_impact": null,
+        "tags": ["profitability", "cx_investment", "turnaround_strategy"]
+      }
+    ],
+    "technology_talent_investment": [
+      {
+        "id": "TT-001",
+        "app_ref": null,
+        "type": "job_posting",
+        "headline": "Active SRE Hiring Cites Dynatrace, Mezmo, LogInsight, and ThousandEyes",
+        "detail": "American Airlines posted multiple 'Engineer/Sr Engineer, IT Site Reliability' roles (Fort Worth and Dallas) requiring 4+ years SRE experience, Azure cloud architecture, Terraform, and 'hands-on expertise with monitoring and logging tools such as DynaTrace, Mezmo, LogInsight, ThousandEyes.' The roles focus on SLOs/SLIs, incident management, and reliability of customer-facing systems.",
+        "source_name": "LinkedIn Jobs",
+        "source_url": "https://www.linkedin.com/jobs/view/engineer-sr-engineer-it-site-reliability-at-american-airlines-4406753085",
+        "source_date": "2026-04-30",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["SRE", "Dynatrace", "ThousandEyes", "observability", "hiring"]
+      },
+      {
+        "id": "TT-002",
+        "app_ref": null,
+        "type": "vendor_announcement",
+        "headline": "Microsoft Azure Strategic Partnership Powers Cloud Migration and Real-Time Operations",
+        "detail": "American Airlines partnered with Microsoft Azure in 2022 to transform operations and analytics in the cloud. The partnership includes Azure Communication Services for pilot communications, Azure-based smart gating AI, and the TechOps real-time data hub using MongoDB, Striim, Azure, and Databricks for streaming operational data at global scale.",
+        "source_name": "Microsoft Customer Stories",
+        "source_url": "https://www.microsoft.com/en/customers/story/24392-american-airlines-group-azure-communication-services",
+        "source_date": "2025-06-05",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["Azure", "cloud_migration", "real_time_data", "smart_gating"]
+      },
+      {
+        "id": "TT-003",
+        "app_ref": null,
+        "type": "tech_talk",
+        "headline": "Kubernetes Modernization Journey for Loyalty Platform on Oracle Cloud",
+        "detail": "American Airlines' Loyalty Platform team migrated to Oracle Cloud Infrastructure (OCI) using Kubernetes, starting in late 2018 with proofs of technology and scaling to production. Jason MacZura, Senior Technical Delivery Manager, presented the journey at Oracle CloudWorld 2023, highlighting multi-cloud strategy and containerized workloads.",
+        "source_name": "Oracle Blogs",
+        "source_url": "https://blogs.oracle.com/cloud-infrastructure/five-questions-jason-maczura-american-airlines",
+        "source_date": "2023-08-01",
+        "speaker_or_author": "Jason MacZura",
+        "speaker_title": "Senior Technical Delivery Manager, Loyalty Platform",
+        "monetary_impact": null,
+        "tags": ["Kubernetes", "OCI", "loyalty_platform", "modernization"]
+      },
+      {
+        "id": "TT-004",
+        "app_ref": "aa.com",
+        "type": "tech_blog",
+        "headline": "AI and Machine Learning Deployed Across Operations and Customer Experience",
+        "detail": "American Airlines published a detailed overview of AI initiatives including: ML-powered rebooking options on aa.com and mobile app, forecasting models for load factors and costs, crew optimization, baggage volume prediction, and a centralized GenAI governance framework for future scaling of generative AI in customer self-service.",
+        "source_name": "American Airlines Newsroom",
+        "source_url": "https://news.aa.com/news/news-details/2025/Artificial-intelligence-at-American-CORP-OTH-01/default.aspx",
+        "source_date": "2025-01-15",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["AI", "machine_learning", "GenAI", "self_service", "operations"]
+      },
+      {
+        "id": "TT-005",
+        "app_ref": null,
+        "type": "job_posting",
+        "headline": "SRE Role for Supply Chain Division Requires End-to-End Monitoring Infrastructure",
+        "detail": "A separate SRE role within the Supply Chain Division requires building 'end-to-end monitoring infrastructure (Logging, Metrics, Tracing),' managing physical and virtual infrastructure including autonomous mobile robots (AMRs) and guided vehicles (AGVs), and handling SQL Server, Terraform, Jenkins, and GitHub CI/CD pipelines.",
+        "source_name": "LinkedIn Jobs",
+        "source_url": "https://www.linkedin.com/jobs/view/engineer-sr-engineer-it-site-reliability-at-american-airlines-4340426179",
+        "source_date": "2025-11-13",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["SRE", "monitoring", "supply_chain", "infrastructure", "DevOps"]
+      }
+    ],
+    "transformation_strategic_initiatives": [
+      {
+        "id": "TS-001",
+        "app_ref": null,
+        "type": "org_change",
+        "headline": "New Customer Experience Organization and Chief Customer Officer Appointment",
+        "detail": "In February 2025, American Airlines created a new Customer Experience organization to 'drive the strategy and implementation of the initiatives that define our customers' journeys.' Heather Garboden was appointed Chief Customer Officer, with SVP Inflight Brady Byrnes and VP Customer Experience Kim Cisek reporting to her.",
+        "source_name": "View from the Wing",
+        "source_url": "https://viewfromthewing.com/american-airlines-creates-new-customer-experience-unit-names-chief-customer-officer-to-drive-pivot-to-premium/",
+        "source_date": "2025-02-11",
+        "speaker_or_author": "Robert Isom",
+        "speaker_title": "CEO & President",
+        "monetary_impact": null,
+        "tags": ["org_change", "customer_experience", "CCO", "premium_pivot"]
+      },
+      {
+        "id": "TS-002",
+        "app_ref": "aa.com",
+        "type": "product_launch",
+        "headline": "Revamped Mobile App with Live Activities, Self-Service, and Real-Time Updates",
+        "detail": "CDIO Jayaram highlighted the airline's redesigned mobile app with a more modern, intuitive feel, Live Activities for iOS (real-time flight tracking on lock screen and Dynamic Island), new self-service kiosk hardware at hub airports, and an AI-powered chat feature for customer support.",
+        "source_name": "CIO Dive",
+        "source_url": "https://www.ciodive.com/news/american-airlines-cio-redefine-cx-tech/752066/",
+        "source_date": "2025-07-02",
+        "speaker_or_author": "Ganesh Jayaram",
+        "speaker_title": "Chief Digital & Information Officer",
+        "monetary_impact": null,
+        "tags": ["app_redesign", "Live_Activities", "self_service", "kiosks"]
+      },
+      {
+        "id": "TS-003",
+        "app_ref": null,
+        "type": "cloud_migration",
+        "headline": "Strategic Microsoft Azure Cloud Partnership for Operations and Analytics",
+        "detail": "American Airlines announced a strategic partnership with Microsoft Azure in 2022 to transform operations and analytics. The TechOps team deployed a real-time data hub using MongoDB, Striim, Azure, and Databricks, achieving production cutover at global scale within 12 weeks. The Electronic Communication System (ECS) for pilot communications was also built on Azure Communication Services.",
+        "source_name": "Striim Case Study",
+        "source_url": "https://www.striim.com/case-study/american-airlines/",
+        "source_date": null,
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["Azure", "cloud_migration", "TechOps", "real_time_data"]
+      },
+      {
+        "id": "TS-004",
+        "app_ref": "aa.com",
+        "type": "product_launch",
+        "headline": "Multi-SPA Architecture Migration Expands Digital Footprint",
+        "detail": "AA.com underwent a significant architectural shift from monolithic pages to multiple single-page applications (SPAs), creating new application silos for Home Page, Choose Flights, Search, Seat Map, and Checkout. This migration drove the need for expanded RUM coverage and new monitoring configurations across each SPA.",
+        "source_name": "Internal Dynatrace engagement records",
+        "source_url": null,
+        "source_date": "2024-10-02",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["SPA_migration", "architecture", "RUM_expansion", "application_discovery"]
+      }
+    ],
+    "industry_competitive_pressure": [
+      {
+        "id": "IC-001",
+        "app_ref": null,
+        "type": "competitor_dx_investment",
+        "headline": "Delta Invests $500M in AWS Cloud Migration and Launches AI-Powered Delta Concierge",
+        "detail": "Delta Air Lines completed a $500M+ migration to AWS, launched Fly Delta 7.0 with advanced self-service features, and introduced AI-powered Delta Concierge for personalized travel assistance. Delta CEO Ed Bastian stated at CES 2025: 'New marvels like AI, the digital revolution and sustainable technology are giving us incredible tools to transform the travel experience.' Delta also partnered with YouTube for ad-free in-flight streaming and Uber for loyalty miles earning.",
+        "source_name": "Constellation Research",
+        "source_url": "https://www.constellationr.com/insights/news/delta-air-lines-completes-cloud-migration-focus-ai-and-data-driven-customer",
+        "source_date": "2025-01-20",
+        "speaker_or_author": "Ed Bastian",
+        "speaker_title": "CEO, Delta Air Lines",
+        "monetary_impact": "$500M+ cloud migration investment",
+        "tags": ["Delta", "AWS", "AI_concierge", "cloud_migration", "digital_investment"]
+      },
+      {
+        "id": "IC-002",
+        "app_ref": null,
+        "type": "competitor_dx_investment",
+        "headline": "United Airlines Achieves Record Revenue ($59.1B), Highest NPS, and Plans Starlink Wi-Fi",
+        "detail": "United Airlines reported FY2025 revenue of $59.1B (highest ever), adjusted EPS of $10.62, and its highest-ever Net Promoter Score. The airline launched 'Virtual Gate,' real-time bag tracking, and plans to install Starlink for 'the fastest Wi-Fi in the world.' CEO Scott Kirby stated: 'United has won brand loyal customers, and they are sticky, lifelong customers.'",
+        "source_name": "United Airlines Newsroom",
+        "source_url": "https://www.united.com/en/us/newsroom/announcements/cision-125435",
+        "source_date": "2026-01-20",
+        "speaker_or_author": "Scott Kirby",
+        "speaker_title": "CEO, United Airlines",
+        "monetary_impact": "$59.1B annual revenue; adjusted EPS $10.62",
+        "tags": ["United", "record_revenue", "NPS", "Starlink", "brand_loyalty"]
+      },
+      {
+        "id": "IC-003",
+        "app_ref": null,
+        "type": "competitor_dx_investment",
+        "headline": "Southwest Airlines Undergoes 'Most Ambitious Transformation in Company History'",
+        "detail": "Southwest Airlines implemented sweeping changes including assigned seating, premium seating options, bag fees, basic economy fares, free Wi-Fi for loyalty members, and expanded online distribution. CEO Bob Jordan reported the changes drove 2026 EPS guidance of at least $4.00 (up 300%+ over 2025). Southwest was ranked #1 in The Wall Street Journal's Best U.S. Airlines of 2025.",
+        "source_name": "Southwest Airlines Investor Relations",
+        "source_url": "https://www.southwestairlinesinvestorrelations.com/news-events/press-releases/detail/1914/southwest-airlines-reports-fourth-quarter-and-full-year-2025-results-expects-strong-2026-financial-performance-from-business-transformation",
+        "source_date": "2026-01-28",
+        "speaker_or_author": "Bob Jordan",
+        "speaker_title": "CEO, Southwest Airlines",
+        "monetary_impact": "2026 EPS guidance $4.00+ (300% growth)",
+        "tags": ["Southwest", "transformation", "assigned_seating", "digital_distribution"]
+      },
+      {
+        "id": "IC-004",
+        "app_ref": null,
+        "type": "market_trend",
+        "headline": "BCG: Airlines Must Personalize with AI, Modernize IT, and Strengthen Cybersecurity",
+        "detail": "BCG's first Airlines Tech & Digital Benchmarking Survey (April 2025) identified four technology imperatives: personalize CX with AI to drive revenue, optimize operations to manage costs, modernize IT and spur cloud adoption, and strengthen cybersecurity. 73% of airlines are investing in real-time AI-driven pricing and personalization tools. Ticket yields fell 5.6% in 2024 with further 3.7% decline projected for 2025.",
+        "source_name": "Boston Consulting Group",
+        "source_url": "https://www.bcg.com/publications/2025/digital-strategy-can-take-airlines-to-new-heights",
+        "source_date": "2025-04-16",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["BCG", "AI_personalization", "IT_modernization", "industry_benchmark"]
+      },
+      {
+        "id": "IC-005",
+        "app_ref": null,
+        "type": "benchmark",
+        "headline": "IATA 2025 GPS: Mobile-First Travel and Biometric Adoption Accelerating",
+        "detail": "IATA's 2025 Global Passenger Survey found mobile devices are now central to the passenger journey, with airline app usage trending upward (19% of travelers prefer web apps, up from 16%). Biometric adoption is accelerating for seamless airport processing. Nick Careen (IATA SVP) stated: 'Cybersecurity must be core to the end-to-end digital transformation of how we book, pay, and experience air travel.'",
+        "source_name": "IATA",
+        "source_url": "https://www.iata.org/en/pressroom/2025-releases/2025-11-05-02/",
+        "source_date": "2025-11-05",
+        "speaker_or_author": "Nick Careen",
+        "speaker_title": "SVP Operations, Safety and Security, IATA",
+        "monetary_impact": null,
+        "tags": ["IATA", "mobile_first", "biometrics", "digital_identity", "cybersecurity"]
+      }
+    ]
+  },
+  "financial_signals_table": [
+    {
+      "metric": "FY2025 Total Revenue",
+      "value": "$54.6B",
+      "source_url": "https://creately.com/org-chart/fortune-500/american-airlines/",
+      "source_label": "SEC DEF 14A (FY2025)"
+    },
+    {
+      "metric": "FY2025 Operating Income",
+      "value": "$1.5B",
+      "source_url": "https://creately.com/org-chart/fortune-500/american-airlines/",
+      "source_label": "SEC DEF 14A (FY2025)"
+    },
+    {
+      "metric": "Q2 2025 Revenue (Record)",
+      "value": "$14.4B",
+      "source_url": "https://www.fool.com/earnings/call-transcripts/2025/07/24/american-airlines-aal-q2-2025-earnings-transcript/",
+      "source_label": "Q2 2025 Earnings Call"
+    },
+    {
+      "metric": "Q2 2025 Adjusted Pre-Tax Profit",
+      "value": "$869M",
+      "source_url": "https://www.fool.com/earnings/call-transcripts/2025/07/24/american-airlines-aal-q2-2025-earnings-transcript/",
+      "source_label": "Q2 2025 Earnings Call"
+    },
+    {
+      "metric": "Premium Revenue from Loyalty Members",
+      "value": "77% of premium revenue",
+      "source_url": "https://www.fool.com/earnings/call-transcripts/2025/07/24/american-airlines-aal-q2-2025-earnings-transcript/",
+      "source_label": "Q2 2025 Earnings Call"
+    },
+    {
+      "metric": "Managed Business Revenue Growth",
+      "value": "+10% YoY",
+      "source_url": "https://www.fool.com/earnings/call-transcripts/2025/07/24/american-airlines-aal-q2-2025-earnings-transcript/",
+      "source_label": "Q2 2025 Earnings Call"
+    },
+    {
+      "metric": "2026 EPS Target",
+      "value": "$1.70–$2.70",
+      "source_url": "https://seekingalpha.com/symbol/AAL/earnings/transcripts",
+      "source_label": "Q1 2026 Earnings Guidance"
+    },
+    {
+      "metric": "Total Available Liquidity (Q2 2025)",
+      "value": "$12B",
+      "source_url": "https://www.fool.com/earnings/call-transcripts/2025/07/24/american-airlines-aal-q2-2025-earnings-transcript/",
+      "source_label": "Q2 2025 Earnings Call"
+    }
+  ],
+  "observability_footprint_summary": "American Airlines operates a multi-vendor observability landscape anchored by Dynatrace for RUM, Synthetics, and Session Replay across aa.com and its SPA ecosystem. Quantum Metric is used in parallel for revenue impact and digital analytics, while Celebrus serves as a data aggregation layer capturing session-level user inputs. Recent SRE job postings explicitly cite Dynatrace, Mezmo, LogInsight, and ThousandEyes as core monitoring tools, confirming an expanding observability investment. The airline's architectural shift from monolithic pages to multiple SPAs has driven significant growth in Dynatrace DEM consumption (from ~43M sessions in June 2024 to 160M+ by late 2024). The TechOps division leverages Striim, MongoDB, and Databricks on Azure for real-time operational data streaming. Displacement opportunities exist for Quantum Metric capabilities that overlap with Dynatrace Business Analytics and Session Replay, and for ThousandEyes network monitoring that could be consolidated under Dynatrace Synthetics.",
+  "third_party_risk_summary": {
+    "total_scripts_detected": 18,
+    "high_risk_categories": [
+      "analytics (Google Analytics, Adobe Analytics, Quantum Metric, Celebrus — heavy data collection layer)",
+      "marketing (Google Tag Manager, Meta Pixel — performance-impacting pixels)",
+      "security_cdn (Akamai — critical dependency for availability and performance)"
+    ],
+    "dem_implication": "The dense analytics and marketing tag layer on aa.com contributes to the slower-than-average desktop Visually Complete times (5.1–5.3s vs. 4.2s industry average). Dynatrace RUM can quantify the exact performance impact of each third-party script, enabling data-driven decisions about tag optimization, lazy loading, and script prioritization to improve Core Web Vitals and conversion rates."
+  },
+  "journey_to_dem_mapping": [
+    {
+      "app": "aa.com",
+      "journey": "Flight search and booking (round trip, one-way, multi-city)",
+      "dem_capabilities": ["RUM", "Session Replay", "Business Analytics", "Core Web Vitals", "Error Tracking"],
+      "business_value": "The booking funnel is the primary revenue-generating journey. Tracking error rates (72,000+ weekly 'Something went wrong' messages), conversion drop-offs, and page performance across the multi-SPA architecture directly impacts ticket revenue. Session Replay enables visual triage of booking failures."
+    },
+    {
+      "app": "aa.com",
+      "journey": "Online check-in and mobile boarding pass retrieval",
+      "dem_capabilities": ["RUM", "Synthetics", "Mobile RUM", "API Monitoring"],
+      "business_value": "Check-in is the highest-volume time-sensitive journey, with millions of sessions in the 24-hour pre-departure window. Synthetic monitoring ensures availability during peak periods, while RUM captures real user experience across devices. Failures here drive call center volume and airport queue congestion."
+    },
+    {
+      "app": "American Airlines iOS App",
+      "journey": "Real-time flight tracking via Live Activities and in-app rebooking",
+      "dem_capabilities": ["Mobile RUM", "Session Replay", "Error Tracking", "Business Analytics"],
+      "business_value": "Live Activities is a flagship differentiator for AA's iOS app. Monitoring the reliability and responsiveness of real-time updates, gate change notifications, and instant rebooking during irregular operations is critical to customer satisfaction and NPS improvement."
+    },
+    {
+      "app": "aa.com",
+      "journey": "AAdvantage miles redemption and loyalty account management",
+      "dem_capabilities": ["RUM", "Session Replay", "Business Analytics", "Synthetics"],
+      "business_value": "77% of premium revenue comes from AAdvantage loyalty members. Ensuring frictionless miles redemption, status tracking, and account management drives lifetime customer value and reduces churn to competitors. Outages during redemption directly erode loyalty trust."
+    },
+    {
+      "app": "aa.com",
+      "journey": "Seat selection, upgrade purchase, and ancillary revenue conversion",
+      "dem_capabilities": ["RUM", "Session Replay", "Business Analytics", "Core Web Vitals"],
+      "business_value": "Ancillary revenue (seats, upgrades, bags, Wi-Fi) is a growing margin contributor. Business Analytics can track conversion funnels for each ancillary product, while Session Replay identifies UI friction points that prevent purchase completion."
+    },
+    {
+      "app": "aa.com",
+      "journey": "Disruption rebooking and flight status monitoring",
+      "dem_capabilities": ["Synthetics", "RUM", "Session Replay", "API Monitoring"],
+      "business_value": "During irregular operations, aa.com and the app experience massive traffic surges. Synthetic monitoring provides early warning of availability issues, while RUM captures the real impact on rebooking success rates. Failures during disruptions generate the highest-volume customer complaints."
+    }
+  ],
+  "dem_opportunity_map": [
+    {
+      "finding": "aa.com desktop homepage Visually Complete (5.1–5.3s) ranks 9th of 11 US airlines, significantly below the 4.2s industry average. Dense third-party analytics and marketing scripts contribute to poor load times.",
+      "dem_capability": "RUM",
+      "priority": "high",
+      "finding_refs": ["DR-002", "LS-003", "IC-004"]
+    },
+    {
+      "finding": "Booking funnel errors ('Something went wrong') occur ~72,000 times per week, impacting ~0.6% of sessions with an estimated $3.7M/month revenue impact. Session Replay adoption has already driven DEM consumption from 43M to 160M+.",
+      "dem_capability": "Session Replay",
+      "priority": "high",
+      "finding_refs": ["DR-001", "LS-001", "TS-002"]
+    },
+    {
+      "finding": "Multi-SPA architecture migration created new application silos (Home, Choose Flights, Search, Seat Map, Checkout) requiring expanded RUM coverage and cross-application journey tracking.",
+      "dem_capability": "RUM",
+      "priority": "high",
+      "finding_refs": ["TS-004", "TT-001", "LS-003"]
+    },
+    {
+      "finding": "Quantum Metric is used for revenue impact tracking — Dynatrace Business Analytics and Business Events can provide equivalent or superior capabilities within the existing Dynatrace platform, reducing tool sprawl.",
+      "dem_capability": "Business Analytics",
+      "priority": "medium",
+      "finding_refs": ["TT-001", "FE-001", "LS-002"]
+    },
+    {
+      "finding": "SSBD kiosk deployment across international airports requires vendor-level performance benchmarking and abandonment tracking. Dynatrace OpenPipeline and Business Events are already being used for this use case.",
+      "dem_capability": "Synthetics",
+      "priority": "medium",
+      "finding_refs": ["TS-002", "TT-004"]
+    },
+    {
+      "finding": "Mobile apps (iOS 4.7 stars, Android 4.8 stars) are strategic customer touchpoints with Live Activities, bag tracking, and in-app rebooking. Mobile RUM can quantify real-world performance and crash rates across device types and OS versions.",
+      "dem_capability": "Mobile RUM",
+      "priority": "medium",
+      "finding_refs": ["DR-003", "TS-002", "IC-005"]
+    },
+    {
+      "finding": "Delta's $500M AWS investment and AI Concierge, United's record NPS and Starlink Wi-Fi, and Southwest's sweeping transformation create urgent competitive pressure for AA to demonstrate digital experience leadership through data-driven optimization.",
+      "dem_capability": "Unified Platform",
+      "priority": "high",
+      "finding_refs": ["IC-001", "IC-002", "IC-003", "IC-004"]
+    }
+  ],
+  "recommended_talk_track": "American Airlines has made digital experience a C-suite priority — CEO Isom created a new Customer Experience organization in February 2025 and CDIO Jayaram is driving a technology modernization program focused on real-time, resilient customer interactions. Yet aa.com's desktop homepage ranks 9th of 11 airlines at 5.3 seconds Visually Complete, and booking funnel errors impact over 72,000 sessions per week with an estimated $3.7M monthly revenue impact. Meanwhile, Delta has invested $500M in AWS and launched an AI-powered concierge, United achieved record NPS, and Southwest completed its most ambitious transformation ever. Dynatrace is already deeply embedded at AA — with RUM, Session Replay, and Synthetics driving DEM consumption from 43M to 160M+ sessions — but expanding Business Analytics to displace Quantum Metric, extending Mobile RUM to the 4.8-star apps, and leveraging the SSBD kiosk observability success as a model for broader business event adoption represents the next wave of DEM value creation.",
+  "business_kpi": [
+  {
+    "kpi_name": "ACSI Customer Satisfaction Score",
+    "kpi_value": "78/100 (2026) — up 7% YoY from 73, tied for 2nd among US airlines",
+    "source_url": "https://theacsi.org/industries/travel/airlines/",
+    "source_label": "ACSI Travel Study 2026 (data collected Apr 2025–Mar 2026)",
+    "dem_relevance": "The ACSI survey specifically attributed AA's 7% breakthrough improvement to 'technology-enabled offerings' — mobile app reliability jumped from 81 to 85, in-flight Wi-Fi quality surged from 66 to 79, and usefulness of flight information climbed from 71 to 82. DEM directly underpins the digital components of this score: monitoring app reliability, API response times for flight info delivery, and session quality across aa.com and mobile ensures these gains are sustained and not eroded by regressions."
+  },
+  {
+    "kpi_name": "AAdvantage Loyalty Program Enrollment & Revenue Contribution",
+    "kpi_value": "Record +7% YoY annual enrollments; co-brand credit card spend +8% YoY; 77% of premium revenue from AAdvantage members",
+    "source_url": "https://americanairlines.gcs-web.com/news-releases/news-release-details/american-airlines-reports-fourth-quarter-and-full-year-2025",
+    "source_label": "FY2025 Earnings Release (Jan 27, 2026)",
+    "dem_relevance": "With 77% of premium revenue flowing from AAdvantage members, the loyalty portal and miles redemption experience on aa.com and the mobile app are directly tied to revenue retention. DEM (RUM, Session Replay, Business Analytics) can track enrollment funnel conversion, redemption completion rates, and identify friction that risks loyalty churn — especially critical given the new free Wi-Fi benefit driving deeper member engagement across digital channels."
+  },
+  {
+    "kpi_name": "Mobile App Store Ratings & Engagement",
+    "kpi_value": "iOS: 4.7★ (987K ratings) / Android: 4.8★ (176K reviews, 10M+ downloads) — #6 Top Free Travel App on Google Play",
+    "source_url": "https://apps.apple.com/us/app/american-airlines/id382698565",
+    "source_label": "Apple App Store & Google Play (May 2026)",
+    "dem_relevance": "App ratings are a lagging indicator of digital experience quality — they reflect the cumulative impact of crashes, slow load times, and broken flows. Mobile RUM provides the leading indicators: crash-free session rates, API latency for real-time flight updates (Live Activities), and performance across device/OS segments. Proactively catching regressions before they reach review-impacting volumes protects these 4.7–4.8 star ratings, which are a competitive differentiator against Delta (Fly Delta) and United."
+  }
+  ],
+  "competitors": [
+    {
+      "name": "Delta Air Lines",
+      "key_moves": "Completed $500M+ AWS cloud migration; launched AI-powered Delta Concierge in Fly Delta app; released Fly Delta 7.0 with advanced self-service features; introduced Delta Sync 4K seatback entertainment with YouTube partnership; invested in Joby electric air taxi and Uber loyalty integration; FY2025 earnings $3.46B on $61.6B revenue.",
+      "source_url": "https://www.constellationr.com/insights/news/delta-air-lines-completes-cloud-migration-focus-ai-and-data-driven-customer",
+      "source_label": "Constellation Research (Jan 2025)"
+    },
+    {
+      "name": "United Airlines",
+      "key_moves": "FY2025 revenue $59.1B (record); adjusted EPS $10.62; record NPS scores; launched 'Virtual Gate' and real-time bag tracking; installing Starlink Wi-Fi fleet-wide; invested in Dfinitiv loyalty tech; flew record 181M passengers; highest quarterly RASM in Q4 2025.",
+      "source_url": "https://www.united.com/en/us/newsroom/announcements/cision-125435",
+      "source_label": "United Airlines Newsroom (Jan 2026)"
+    },
+    {
+      "name": "Southwest Airlines",
+      "key_moves": "Implemented 'most ambitious transformation in Company history' — assigned seating, premium seating, bag fees, basic economy, free Wi-Fi for loyalty members, expanded online distribution; ranked #1 in WSJ Best U.S. Airlines 2025; 2026 EPS guidance $4.00+ (300% growth over 2025).",
+      "source_url": "https://www.southwestairlinesinvestorrelations.com/news-events/press-releases/detail/1914/southwest-airlines-reports-fourth-quarter-and-full-year-2025-results-expects-strong-2026-financial-performance-from-business-transformation",
+      "source_label": "Southwest Investor Relations (Jan 2026)"
+    },
+    {
+      "name": "JetBlue Airways",
+      "key_moves": "Top-performing US airline website: desktop Visually Complete 1.9s (1st place), mobile 1.6s (1st place) in Dynatrace benchmarks; strong digital experience execution despite smaller scale.",
+      "source_url": "https://benchmarks.dynatrace.com",
+      "source_label": "Dynatrace Performance Benchmarks (Apr 2026)"
+    }
+  ],
+  "industry_benchmarks": [
+    {
+      "benchmark": "US Airlines Desktop Homepage Visually Complete (Industry Average)",
+      "value": "4.2 seconds",
+      "source_url": "https://benchmarks.dynatrace.com",
+      "source_label": "Dynatrace Performance Benchmarks (Apr 2026)"
+    },
+    {
+      "benchmark": "US Airlines Mobile Homepage Visually Complete (Industry Average)",
+      "value": "4.0 seconds",
+      "source_url": "https://benchmarks.dynatrace.com",
+      "source_label": "Dynatrace Performance Benchmarks (Apr 2026)"
+    },
+    {
+      "benchmark": "IATA: Travelers Preferring Mobile App Booking",
+      "value": "19% (up from 16% in 2024)",
+      "source_url": "https://www.iata.org/en/pressroom/2025-releases/2025-11-05-02/",
+      "source_label": "IATA 2025 Global Passenger Survey"
+    },
+    {
+      "benchmark": "BCG: Airlines Investing in AI-Driven Pricing & Personalization",
+      "value": "73% of airlines",
+      "source_url": "https://www.bcg.com/publications/2025/digital-strategy-can-take-airlines-to-new-heights",
+      "source_label": "BCG Airlines Tech Survey (Apr 2025)"
+    },
+    {
+      "benchmark": "Airline Industry Average NPS (US)",
+      "value": "27",
+      "source_url": "https://customergauge.com/blog/airline-customer-experience-net-promoter-score",
+      "source_label": "CustomerGauge NPS Benchmarks (2025)"
+    }
+  ]
+}

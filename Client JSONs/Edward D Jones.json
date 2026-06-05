@@ -1,0 +1,615 @@
+{
+  "report_metadata": {
+    "client_name": "Edward D. Jones & Co., L.P.",
+    "date_generated": "2026-05-06",
+    "industry": "Financial Services – Wealth Management",
+    "hq_location": "Des Peres, Missouri, USA",
+    "employees": "~55,000",
+    "annual_revenue": "$16.3 billion (2024)",
+    "leadership": [
+      {"role": "Managing Partner (CEO)", "name": "Penny Pennington", "linkedin": "https://www.linkedin.com/in/penny-pennington"},
+      {"role": "CFO & Head of Digital, Data & Emerging Segments", "name": "Andy Miedler", "linkedin": "https://www.linkedin.com/in/andy-miedler"},
+      {"role": "Chief Information Officer (CIO)", "name": "Kevin P. Adams", "linkedin": "https://www.linkedin.com/in/kevinpadams"},
+      {"role": "Chief Operating Officer", "name": "Kristin Johnson", "linkedin": null},
+      {"role": "Chief Experience, Brand & Marketing Officer", "name": "Hema Widhani", "linkedin": null},
+      {"role": "Head of Wealth Management & Field Management", "name": "David Chubak", "linkedin": null},
+      {"role": "Chief Strategy Officer", "name": "Hasan Malik", "linkedin": null},
+      {"role": "Chief Legal Officer", "name": "Keir Gumbs", "linkedin": null},
+      {"role": "Head of EJ Labs (AI, Analytics, Emerging Tech)", "name": "Adrian Crockett", "linkedin": "https://www.linkedin.com/in/adrian-crockett"}
+    ],
+    "ticker": null,
+    "market_cap": null,
+    "key_digital_properties": ["edwardjones.com", "edwardjones.ca", "onlineaccess.edwardjones.com", "Edward Jones iOS App", "Edward Jones Android App", "careers.edwardjones.com"]
+  },
+  "executive_summary": "Edward Jones is executing a once-in-a-generation digital transformation under its 'Enterprise Reimagined' initiative, backed by a $1.5B technology portfolio and a uniquely dual-hatted CFO/Chief Digital Officer. The firm's March 2026 reclamation of the #1 J.D. Power Investor Satisfaction ranking underscores both the value and the fragility of its digital experience. Active SRE and observability hiring, a fragmented Splunk/Grafana/Prometheus monitoring stack, new greenfield platforms (Edward Jones Bank, U.S. Bank partnership), and aggressive cloud/Kubernetes modernization create a near-ideal DEM opportunity. Competitive pressure from Morgan Stanley's OpenAI partnership, Schwab's massive post-merger digital platform, and Fidelity's digital-first leadership adds urgency to the case for unified DEM.",
+  "dem_revenue_estimate": {
+    "primary_domain": "edwardjones.com",
+    "total_rum_consuming_sessions": 134300760,
+    "estimated_rum_only_annual_revenue": {
+      "low": 302000,
+      "midpoint": 403000,
+      "high": 503000
+    },
+    "pricing_model": {
+      "low_price_per_session": 0.00225,
+      "mid_price_per_session": 0.003,
+      "high_price_per_session": 0.00375
+    }
+  },
+  "applications": [
+    {
+      "name": "edwardjones.com",
+      "type": "web",
+      "domain": "edwardjones.com",
+      "monthly_visits": 9200000,
+      "annual_visits": 110400000,
+      "bounce_rate": 0.2706,
+      "rum_consuming_sessions": 80525760,
+      "priority_user_journeys": [
+        "Client login → Portfolio overview → Holdings detail",
+        "Financial advisor search → Advisor profile → Schedule consultation",
+        "Account transfer / rollover initiation flow",
+        "Goal tracking → Scenario planning → Advisor messaging",
+        "Mobile check deposit → Transaction confirmation",
+        "Document center → Tax document retrieval → Download",
+        "Market insights → Research article → Investment decision support",
+        "Online Access enrollment → Identity verification → First login"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": ["Strong advisor relationships", "Goal tracking features", "Trusted brand", "Secure document sharing"],
+        "top_negative_themes": ["Login failures and access issues", "Slow page loads on portfolio view", "Limited self-service capabilities vs. competitors", "App crashes after updates"]
+      },
+      "competitive_observability_tools": ["Splunk", "Grafana", "Prometheus"],
+      "third_party_services": {
+        "analytics": ["Google Analytics", "Adobe Analytics"],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": ["Akamai", "Cloudflare"],
+        "marketing": ["Google Tag Manager", "Meta Pixel", "LinkedIn Insight Tag"],
+        "social": ["Facebook SDK", "LinkedIn widgets"],
+        "video": ["YouTube embed"],
+        "performance": [],
+        "other": ["Salesforce Financial Services Cloud", "Envestnet MoneyGuide", "Greenlight (banking partner)"]
+      }
+    },
+    {
+      "name": "edwardjones.ca",
+      "type": "web",
+      "domain": "edwardjones.ca",
+      "monthly_visits": 335000,
+      "annual_visits": 4020000,
+      "bounce_rate": 0.25,
+      "rum_consuming_sessions": 3015000,
+      "priority_user_journeys": [
+        "Canadian client login → Account summary",
+        "Advisor search by postal code → Branch directions",
+        "Market recap → TSX/DJIA/S&P overview",
+        "Document retrieval → Statement download"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": ["Localized Canadian content", "Advisor accessibility"],
+        "top_negative_themes": ["Limited mobile features vs. US app", "Slower site performance"]
+      },
+      "competitive_observability_tools": ["Splunk", "Grafana"],
+      "third_party_services": {
+        "analytics": ["Google Analytics"],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": ["Akamai"],
+        "marketing": ["Google Tag Manager"],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Edward Jones iOS App",
+      "type": "mobile",
+      "domain": "app.edwardjones.mobile (iOS)",
+      "monthly_visits": 3500000,
+      "annual_visits": 42000000,
+      "bounce_rate": 0.10,
+      "rum_consuming_sessions": 37800000,
+      "priority_user_journeys": [
+        "Biometric login → Portfolio snapshot",
+        "Goal progress check → Scenario adjustment",
+        "Secure message to advisor → Document attachment",
+        "Mobile check deposit → Confirmation",
+        "Push notification → Account alert review",
+        "Fund transfer between accounts"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "positive",
+        "top_positive_themes": ["Intuitive design", "Secure advisor communication", "Goal tracking", "Quick balance checks"],
+        "top_negative_themes": ["Face ID login failures", "Cluttered UI after redesigns", "Missing advanced charting", "Biometric re-setup after updates"]
+      },
+      "competitive_observability_tools": [],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Edward Jones Android App",
+      "type": "mobile",
+      "domain": "app.edwardjones.mobile (Android)",
+      "monthly_visits": 1200000,
+      "annual_visits": 14400000,
+      "bounce_rate": 0.10,
+      "rum_consuming_sessions": 12960000,
+      "priority_user_journeys": [
+        "Biometric login → Portfolio snapshot",
+        "Goal progress check → Scenario adjustment",
+        "Secure message to advisor",
+        "Mobile check deposit",
+        "Fund transfer between accounts"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "positive",
+        "top_positive_themes": ["Reliable performance", "Easy navigation", "Goal tracking"],
+        "top_negative_themes": ["Biometric re-setup after security updates", "Occasional login loops"]
+      },
+      "competitive_observability_tools": [],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    }
+  ],
+  "pillars": {
+    "leadership_strategic_signals": [
+      {
+        "id": "LS-001",
+        "app_ref": null,
+        "type": "executive_quote",
+        "headline": "CFO/CDO Andy Miedler: '$1.5B Technology Portfolio — All In on Transformation'",
+        "detail": "In a May 2026 WSJ Deloitte CIO Journal interview, CFO & Head of Digital Andy Miedler described Edward Jones's $1.5 billion technology portfolio and stated the firm is 'all in on transformation,' emphasizing that technology budgets must be tied to measurable enterprise gains.",
+        "source_name": "Wall Street Journal / Deloitte CIO Journal",
+        "source_url": "https://deloitte.wsj.com/cio/edward-jones-cfo-digital-and-data-leader-all-in-on-transformation-9eed667a",
+        "source_date": "2026-05-01",
+        "speaker_or_author": "Andy Miedler",
+        "speaker_title": "CFO & Head of Digital, Data & Emerging Segments",
+        "monetary_impact": "$1.5 billion technology portfolio",
+        "tags": ["digital_transformation", "technology_investment", "executive_commitment"]
+      },
+      {
+        "id": "LS-002",
+        "app_ref": null,
+        "type": "executive_quote",
+        "headline": "Managing Partner Penny Pennington: 'Evolving Through Experiences, Products, and Technology'",
+        "detail": "Penny Pennington stated: 'We've been readying ourselves for this chapter in our 103-year-old growth story by evolving to attract and serve new and different types of clients through experiences, products and services, and technology that meet their unique needs.'",
+        "source_name": "Edward Jones Press Release",
+        "source_url": "https://www.prnewswire.com/news-releases/edward-jones-accelerates-value-for-clients-through-new-products-services-and-capabilities-302437872.html",
+        "source_date": "2025-04-24",
+        "speaker_or_author": "Penny Pennington",
+        "speaker_title": "Managing Partner",
+        "monetary_impact": null,
+        "tags": ["digital_strategy", "client_experience", "transformation"]
+      },
+      {
+        "id": "LS-003",
+        "app_ref": null,
+        "type": "keynote",
+        "headline": "CIO Kevin Adams: Salesforce Migration & Digital Division of 6,000 People",
+        "detail": "CIO Kevin Adams and Head of Digital Product Management Ryan Robson discussed their digital transformation on the WealthTech Today podcast, revealing they co-lead a digital division of approximately 6,000 people and have migrated to Salesforce Financial Services Cloud.",
+        "source_name": "WealthTech Today Podcast (Ep. 264)",
+        "source_url": "https://wealthtechtoday.com/2024/11/12/ep-264-scaling-salesforce-lessons-from-edward-jones-massive-tech-migration/",
+        "source_date": "2024-11-12",
+        "speaker_or_author": "Kevin Adams",
+        "speaker_title": "Chief Information Officer",
+        "monetary_impact": null,
+        "tags": ["salesforce", "digital_transformation", "technology_leadership"]
+      },
+      {
+        "id": "LS-004",
+        "app_ref": null,
+        "type": "press_release",
+        "headline": "EPAM Partnership: GenAI Reshaping Software Engineering at Edward Jones",
+        "detail": "CIO Kevin Adams described how GenAI-native software engineering solutions from EPAM are enabling engineering teams to modernize legacy mainframe systems, migrate to cloud, and build new digital services. He noted the firm faces 'data latency' challenges in cloud migration requiring careful rearchitecting.",
+        "source_name": "EPAM / Wall Street Journal",
+        "source_url": "https://www.epam.com/about/newsroom/in-the-news/2025/reshaping-software-engineering-at-edward-jones-how-generative-ai-is-driving-efficiency-modernization-and-innovation",
+        "source_date": "2025-09-17",
+        "speaker_or_author": "Kevin Adams",
+        "speaker_title": "Chief Information Officer",
+        "monetary_impact": null,
+        "tags": ["genai", "cloud_migration", "legacy_modernization", "EPAM"]
+      }
+    ],
+    "digital_reputation_user_sentiment": [
+      {
+        "id": "DR-001",
+        "app_ref": null,
+        "type": "award",
+        "headline": "J.D. Power 2026: #1 in Advised Investor Satisfaction (Score: 754/1,000)",
+        "detail": "Edward Jones reclaimed the #1 ranking among 23 advice-based wealth management firms in the J.D. Power 2026 U.S. Investor Satisfaction Study, achieving Best-in-Class performance in Trust, People, Products Meeting Client Needs, and Ease of Doing Business.",
+        "source_name": "J.D. Power",
+        "source_url": "https://www.jdpower.com/business/press-releases/2026-us-investor-satisfaction-study",
+        "source_date": "2026-03-18",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["jd_power", "investor_satisfaction", "award", "digital_experience"]
+      },
+      {
+        "id": "DR-002",
+        "app_ref": "Edward Jones iOS App",
+        "type": "user_review",
+        "headline": "App Store Rating: 4.8★ with 125K+ Ratings — But Mixed Deeper Sentiment",
+        "detail": "The Edward Jones iOS app holds a 4.8/5 rating from 125K+ reviews, with praise for goal tracking and advisor communication. However, deeper analysis reveals recurring complaints about Face ID failures, login loops, and cluttered UI after redesigns.",
+        "source_name": "Apple App Store",
+        "source_url": "https://apps.apple.com/us/app/edward-jones/id457043098",
+        "source_date": "2026-05-02",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["app_store", "mobile", "user_experience", "login_issues"]
+      },
+      {
+        "id": "DR-003",
+        "app_ref": "edwardjones.com",
+        "type": "outage_report",
+        "headline": "Recurring Login and Access Failures Documented on Multiple Platforms",
+        "detail": "User reports on OutageStats, Reddit, and third-party monitoring sites document recurring login failures, 'system unavailable' errors, and portfolio loading issues. One user reported: 'The app does not work most of the time... All I get is the yellow screen of death.'",
+        "source_name": "OutageStats / Reddit",
+        "source_url": "https://outagestats.com/en/is-site-down/edwardjones.com",
+        "source_date": "2026-03-16",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["outage", "login_failure", "client_impact", "reliability"]
+      },
+      {
+        "id": "DR-004",
+        "app_ref": null,
+        "type": "social_sentiment",
+        "headline": "ConsumerAffairs Rating: 1.6/5 Stars (232 Reviews)",
+        "detail": "Despite high app store ratings, Edward Jones holds a 1.6/5 rating on ConsumerAffairs with 232 reviews. Common complaints center on fee transparency, account access difficulties, and digital tool limitations compared to competitors.",
+        "source_name": "ConsumerAffairs",
+        "source_url": "https://www.consumeraffairs.com/finance/edward-jones.html",
+        "source_date": "2026-03-12",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["consumer_reviews", "fee_complaints", "digital_limitations"]
+      }
+    ],
+    "financial_earnings_signals": [
+      {
+        "id": "FE-001",
+        "app_ref": null,
+        "type": "SEC_filing",
+        "headline": "$16.3 Billion Revenue (2024) — Fortune 500 #260",
+        "detail": "Edward Jones reported $16.3 billion in revenue for fiscal year 2024, ranking #260 on the Fortune 500 for the 13th consecutive year. This scale demonstrates massive financial capacity for technology investment.",
+        "source_name": "Fortune 500 / Edward Jones 10-K",
+        "source_url": "https://finance.yahoo.com/news/edward-jones-named-fortune-500-154800815.html",
+        "source_date": "2025-06-03",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": "$16.3 billion revenue",
+        "tags": ["revenue", "fortune_500", "financial_scale"]
+      },
+      {
+        "id": "FE-002",
+        "app_ref": null,
+        "type": "SEC_filing",
+        "headline": "$2.2 Trillion in Assets Under Care — 9 Million Clients",
+        "detail": "As of year-end 2024, Edward Jones manages $2.2 trillion in client assets across 9 million client relationships, creating enormous fiduciary pressure to protect digital experiences that manage this wealth.",
+        "source_name": "Edward Jones Annual Report",
+        "source_url": "https://en.wikipedia.org/wiki/Edward_Jones_Investments",
+        "source_date": "2025-01-01",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": "$2.2 trillion AUM",
+        "tags": ["aum", "client_scale", "fiduciary"]
+      },
+      {
+        "id": "FE-003",
+        "app_ref": null,
+        "type": "press_release",
+        "headline": "$1.5 Billion Technology Portfolio — Explicit Digital Investment Budget",
+        "detail": "CIO Kevin Adams confirmed a $1.5 billion technology portfolio. This dedicated budget for technology modernization provides clear funding runway for DEM solutions.",
+        "source_name": "LinkedIn / Edward Jones",
+        "source_url": "https://www.linkedin.com/in/kevinpadams",
+        "source_date": "2026-04-22",
+        "speaker_or_author": "Kevin P. Adams",
+        "speaker_title": "CIO",
+        "monetary_impact": "$1.5 billion technology portfolio",
+        "tags": ["technology_budget", "digital_investment"]
+      },
+      {
+        "id": "FE-004",
+        "app_ref": null,
+        "type": "press_release",
+        "headline": "Edward Jones Bank Approved by FDIC — New Digital Business Line",
+        "detail": "Edward Jones Bank received FDIC approval in February 2026, representing a net-new digital business line that will require monitoring, performance management, and regulatory compliance tooling from inception.",
+        "source_name": "Edward Jones Press Releases",
+        "source_url": "https://www.edwardjones.com/us-en/why-edward-jones/news-media/press-releases",
+        "source_date": "2026-02-01",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["banking", "new_business", "greenfield", "regulatory"]
+      }
+    ],
+    "technology_talent_investment": [
+      {
+        "id": "TT-001",
+        "app_ref": "edwardjones.com",
+        "type": "job_posting",
+        "headline": "Active SRE Hiring: 'Design Observability, Monitoring, and Alerting Solutions at Firm Level'",
+        "detail": "Edward Jones posted a Site Reliability Engineer role (April 2026, $120K–$204K) with responsibilities including: 'Design observability, monitoring, and alerting solutions at firm level,' 'Define and manage SLIs, SLOs, and error budgets,' and 'Drive adoption of observability and performance across initiatives.' This is a direct buy signal for DEM tooling.",
+        "source_name": "Edward Jones Careers / LinkedIn",
+        "source_url": "https://www.linkedin.com/jobs/view/site-reliability-engineer-client-digital-services-at-edward-jones-4403959821",
+        "source_date": "2026-04-21",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": "$120K–$204K salary range",
+        "tags": ["sre", "observability", "monitoring", "hiring", "buy_signal"]
+      },
+      {
+        "id": "TT-002",
+        "app_ref": null,
+        "type": "job_posting",
+        "headline": "Kubernetes/WebLogic Admin Hiring — Hybrid Legacy + Cloud-Native Stack",
+        "detail": "A Senior Systems Administrator role for WebLogic/Kubernetes indicates a hybrid environment transitioning from legacy app servers to containers. The posting mentions 'observability tools' and 'migration from legacy platforms to containerized environments.'",
+        "source_name": "Edward Jones Careers",
+        "source_url": "https://careers.edwardjones.com/job/22940257/senior-systems-administrator-weblogic-kubernetes-tempe-az/",
+        "source_date": "2026-03-05",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["kubernetes", "weblogic", "legacy_modernization", "containers"]
+      },
+      {
+        "id": "TT-003",
+        "app_ref": "edwardjones.com",
+        "type": "tech_blog",
+        "headline": "Current Stack: Splunk, Grafana, Prometheus — Fragmented Observability",
+        "detail": "LinkedIn profiles of Edward Jones DCX engineers reference Splunk, Grafana, and Prometheus as current monitoring tools. This fragmented, multi-tool observability stack is a classic consolidation opportunity for a unified DEM platform like Dynatrace.",
+        "source_name": "LinkedIn (Padmavathi Bonala profile)",
+        "source_url": "https://www.linkedin.com/in/padmavathi-bonala",
+        "source_date": "2026-03-30",
+        "speaker_or_author": "Padmavathi Bonala",
+        "speaker_title": "Engineering Team Lead, DCX",
+        "monetary_impact": null,
+        "tags": ["splunk", "grafana", "prometheus", "displacement_opportunity"]
+      },
+      {
+        "id": "TT-004",
+        "app_ref": null,
+        "type": "vendor_announcement",
+        "headline": "Nutanix Kubernetes Platform (NKP) Deployment for Container Orchestration",
+        "detail": "Edward Jones has adopted Nutanix Kubernetes Platform for container orchestration, with Kraig Hufstedler (Team Leader, PaaS) discussing the firm's cloud-native transformation journey including compliance requirements and cost transparency.",
+        "source_name": "Nutanix",
+        "source_url": "https://www.nutanix.com/company/customers/edward-jones",
+        "source_date": "2026-03-26",
+        "speaker_or_author": "Kraig Hufstedler",
+        "speaker_title": "Team Leader, Platform as a Service",
+        "monetary_impact": null,
+        "tags": ["kubernetes", "nutanix", "containers", "cloud_native"]
+      },
+      {
+        "id": "TT-005",
+        "app_ref": null,
+        "type": "tech_blog",
+        "headline": "5,000+ Technologists — Engineering at Scale",
+        "detail": "Edward Jones employs over 5,000 technologists, approximately 1 in 10 associates. CIO Kevin Adams confirmed this scale in the WealthTech Today podcast, indicating a mature technology organization capable of operationalizing enterprise DEM.",
+        "source_name": "WealthTech Today Podcast",
+        "source_url": "https://wealthtechtoday.com/2024/11/12/ep-264-scaling-salesforce-lessons-from-edward-jones-massive-tech-migration/",
+        "source_date": "2024-11-12",
+        "speaker_or_author": "Kevin Adams",
+        "speaker_title": "CIO",
+        "monetary_impact": null,
+        "tags": ["engineering_scale", "technology_organization"]
+      }
+    ],
+    "transformation_strategic_initiatives": [
+      {
+        "id": "TS-001",
+        "app_ref": null,
+        "type": "org_change",
+        "headline": "Enterprise Reimagined: Multi-Year Strategic Restructuring",
+        "detail": "Edward Jones undertook a major organizational restructuring, creating new leadership roles (CFO/CDO dual role for Andy Miedler, new COO Kristin Johnson), launching Edward Jones Generations for HNW clients, and investing in AI-driven tools and personalized client services. Home office compensation jumped 20% to $727M in Q2 2025 reflecting transformation investment.",
+        "source_name": "AInvest / Wealth Management",
+        "source_url": "https://www.ainvest.com/news/edward-jones-restructuring-case-study-wealth-management-post-pandemic-evolution-2508/",
+        "source_date": "2025-08-16",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": "$727M home office compensation (Q2 2025)",
+        "tags": ["restructuring", "enterprise_reimagined", "transformation"]
+      },
+      {
+        "id": "TS-002",
+        "app_ref": null,
+        "type": "product_launch",
+        "headline": "Edward Jones Bank — FDIC-Approved Greenfield Digital Platform",
+        "detail": "Edward Jones received FDIC approval in February 2026 for a Utah-chartered industrial bank, representing an entirely new digital business line with new client-facing platforms, regulatory monitoring requirements, and integration complexity.",
+        "source_name": "Edward Jones Press Release",
+        "source_url": "https://www.edwardjones.com/us-en/why-edward-jones/news-media/press-releases",
+        "source_date": "2026-02-01",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["banking", "new_business", "greenfield", "fdic"]
+      },
+      {
+        "id": "TS-003",
+        "app_ref": null,
+        "type": "partnership",
+        "headline": "U.S. Bank Partnership: Everyday Solutions Banking-as-a-Service",
+        "detail": "Edward Jones launched co-branded checking and credit card products with U.S. Bank ('Everyday Solutions'), integrating banking services directly into the Edward Jones digital platform. This adds third-party SLA dependencies requiring DEM monitoring.",
+        "source_name": "U.S. Bank / PR Newswire",
+        "source_url": "https://www.prnewswire.com/news-releases/edward-jones-advances-banking-strategy-to-deepen-client-financial-fulfillment-302601461.html",
+        "source_date": "2025-11-03",
+        "speaker_or_author": "David Chubak",
+        "speaker_title": "Head of Wealth Management & Field Management",
+        "monetary_impact": null,
+        "tags": ["banking", "partnership", "us_bank", "digital_integration"]
+      },
+      {
+        "id": "TS-004",
+        "app_ref": null,
+        "type": "cloud_migration",
+        "headline": "Salesforce Financial Services Cloud Migration",
+        "detail": "Edward Jones migrated its CRM to Salesforce Financial Services Cloud, a massive platform transformation affecting how 20,000+ financial advisors interact with client data. CIO Kevin Adams discussed this journey publicly on podcasts and at conferences.",
+        "source_name": "WealthTech Today / Salesforce",
+        "source_url": "https://wealthtechtoday.com/2024/11/12/ep-264-scaling-salesforce-lessons-from-edward-jones-massive-tech-migration/",
+        "source_date": "2024-11-12",
+        "speaker_or_author": "Kevin Adams",
+        "speaker_title": "CIO",
+        "monetary_impact": null,
+        "tags": ["salesforce", "crm", "cloud_migration"]
+      },
+      {
+        "id": "TS-005",
+        "app_ref": null,
+        "type": "acquisition",
+        "headline": "Natixis IM Overlay Management Acquisition + Moment Partnership",
+        "detail": "Edward Jones acquired Natixis Investment Managers' overlay management services and partnered with Moment (fixed income trading platform), expanding its digital product portfolio and adding integration complexity requiring end-to-end monitoring.",
+        "source_name": "Moment / Edward Jones",
+        "source_url": "https://moment.com/blog/edward-jones-announcement",
+        "source_date": "2026-02-17",
+        "speaker_or_author": "Russ Tipper",
+        "speaker_title": "Head of Products & Solutions",
+        "monetary_impact": null,
+        "tags": ["acquisition", "partnership", "overlay", "moment"]
+      }
+    ],
+    "industry_competitive_pressure": [
+      {
+        "id": "IC-001",
+        "app_ref": null,
+        "type": "competitor_dx_investment",
+        "headline": "Morgan Stanley: OpenAI Partnership Driving AI-Powered Wealth Management",
+        "detail": "Morgan Stanley's exclusive partnership with OpenAI has produced AI @ Morgan Stanley, an AI-powered advisory assistant that significantly reduces advisor administrative burden and drove record net new assets of $342 billion in 2025. This sets an aggressive digital bar for Edward Jones.",
+        "source_name": "InfotechLead",
+        "source_url": "https://infotechlead.com/cio/morgan-stanley-highlights-ai-innovation-and-digital-wealth-integration-driving-record-asset-inflows-and-efficiency-in-2025-93216",
+        "source_date": "2026-01-23",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": "$342 billion net new assets (2025)",
+        "tags": ["morgan_stanley", "openai", "ai", "competitive_threat"]
+      },
+      {
+        "id": "IC-002",
+        "app_ref": null,
+        "type": "competitor_dx_investment",
+        "headline": "Charles Schwab: Post-TD Ameritrade Digital Platform at Massive Scale",
+        "detail": "Schwab's integration of TD Ameritrade created the largest digital brokerage platform with 24/5 trading, AI-powered portfolio tools, and thinkorswim platform enhancements. Schwab exceeded 7 million daily average trades for three consecutive quarters in 2025.",
+        "source_name": "Charles Schwab Press Room",
+        "source_url": "https://pressroom.aboutschwab.com/press-releases/press-release/2025/Schwab-Announces-Latest-Enhancements-to-Trading-Experience/default.aspx",
+        "source_date": "2025-12-15",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": "7M+ daily average trades",
+        "tags": ["schwab", "td_ameritrade", "digital_scale", "competitor"]
+      },
+      {
+        "id": "IC-003",
+        "app_ref": null,
+        "type": "competitor_dx_investment",
+        "headline": "Fidelity: Digital-First Leader with $37.7B Revenue and 43.4M Unique Digital Visitors",
+        "detail": "Fidelity reported $37.7 billion in 2025 revenue with 43.4 million unique digital visitors, investing heavily in digital capabilities. CEO Abigail Johnson stated: 'Our investments in technology fuel our growth and service.'",
+        "source_name": "Fidelity 2025 Annual Report",
+        "source_url": "https://about.fidelity.com/data-and-insights/2025-annual-report",
+        "source_date": "2026-01-01",
+        "speaker_or_author": "Abigail P. Johnson",
+        "speaker_title": "Chairman and CEO",
+        "monetary_impact": "$37.7 billion revenue; $12.7B operating income",
+        "tags": ["fidelity", "digital_first", "technology_investment"]
+      },
+      {
+        "id": "IC-004",
+        "app_ref": null,
+        "type": "market_trend",
+        "headline": "J.D. Power 2026: Fintechs Disrupting DIY Investor Landscape",
+        "detail": "The J.D. Power 2026 study found fintech brands (SoFi, Ally) achieving top-3 rankings in DIY investor satisfaction for the first time, with 19% of affluent DIY investors under 50 'definitely likely' to work with an advisor — creating both opportunity and competitive pressure for Edward Jones.",
+        "source_name": "J.D. Power",
+        "source_url": "https://www.jdpower.com/business/press-releases/2026-us-investor-satisfaction-study",
+        "source_date": "2026-03-18",
+        "speaker_or_author": "Mike Foy",
+        "speaker_title": "Managing Director, Wealth Management Practice, J.D. Power",
+        "monetary_impact": null,
+        "tags": ["fintech", "disruption", "investor_expectations", "competitive_pressure"]
+      },
+      {
+        "id": "IC-005",
+        "app_ref": null,
+        "type": "regulatory",
+        "headline": "ADA/WCAG Digital Accessibility Compliance Pressure in Financial Services",
+        "detail": "Financial services firms face surging ADA/WCAG digital accessibility lawsuits. 59% of financial services organizations have been involved in legal action related to digital accessibility in the past 12 months. DEM tooling can help monitor accessibility compliance.",
+        "source_name": "Level Access / ABA",
+        "source_url": "https://www.levelaccess.com/wp-content/uploads/2025/02/The-State-of-Digital-Accessibility-in-Financial-Services.pdf",
+        "source_date": "2025-02-01",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["ada", "wcag", "accessibility", "compliance", "regulatory"]
+      }
+    ]
+  },
+  "financial_signals_table": [
+    {"metric": "Annual Revenue (2024)", "value": "$16.3 billion", "source_url": "https://finance.yahoo.com/news/edward-jones-named-fortune-500-154800815.html", "source_label": "Yahoo Finance / Fortune 500"},
+    {"metric": "Net Income (2024)", "value": "$1.98 billion", "source_url": "https://en.wikipedia.org/wiki/Edward_Jones_Investments", "source_label": "Wikipedia / SEC Filing"},
+    {"metric": "Assets Under Care", "value": "$2.2 trillion", "source_url": "https://en.wikipedia.org/wiki/Edward_Jones_Investments", "source_label": "Wikipedia"},
+    {"metric": "Technology Portfolio", "value": "$1.5 billion", "source_url": "https://www.linkedin.com/in/kevinpadams", "source_label": "LinkedIn / CIO Profile"},
+    {"metric": "Fortune 500 Ranking", "value": "#260 (13th consecutive year)", "source_url": "https://finance.yahoo.com/news/edward-jones-named-fortune-500-154800815.html", "source_label": "Yahoo Finance"},
+    {"metric": "Financial Advisors", "value": "20,000+", "source_url": "https://www.edwardjones.com/us-en/why-edward-jones/news-media/thought-leadership/firm-leadership", "source_label": "Edward Jones"},
+    {"metric": "Clients", "value": "9 million+", "source_url": "https://www.edwardjones.com/us-en/why-edward-jones/news-media/press-releases", "source_label": "Edward Jones"},
+    {"metric": "Employees", "value": "~55,000", "source_url": "https://en.wikipedia.org/wiki/Edward_Jones_Investments", "source_label": "Wikipedia"}
+  ],
+  "observability_footprint_summary": "Edward Jones currently operates a fragmented observability stack comprising Splunk (log management), Grafana (dashboards/visualization), and Prometheus (metrics collection), as evidenced by LinkedIn profiles of their Digital Client Experience (DCX) engineering team. The firm's April 2026 SRE job posting explicitly calls for designing 'observability, monitoring, and alerting solutions at firm level,' suggesting they are actively seeking to mature and potentially consolidate their monitoring capabilities. The hybrid WebLogic-to-Kubernetes migration further complicates their observability landscape, creating visibility gaps between legacy and cloud-native workloads. This fragmented, multi-tool approach is a classic Dynatrace displacement opportunity — offering unified, AI-powered observability that replaces point tools with a single platform spanning infrastructure, applications, and digital experience.",
+  "third_party_risk_summary": {
+    "total_scripts_detected": 12,
+    "high_risk_categories": ["marketing (Google Tag Manager, Meta Pixel, LinkedIn Insight Tag)", "security_cdn (Akamai, Cloudflare)", "SaaS dependencies (Salesforce FSC, Envestnet MoneyGuide, U.S. Bank integration, Greenlight)"],
+    "dem_implication": "Edward Jones's expanding third-party ecosystem — particularly the U.S. Bank banking integration, Salesforce CRM, and Envestnet MoneyGuide — introduces significant third-party performance risk. Each integration point is a potential bottleneck or failure domain that impacts the end-user experience. RUM with third-party waterfall analysis is essential to isolate whether performance issues originate from Edward Jones infrastructure or from partner services."
+  },
+  "journey_to_dem_mapping": [
+    {"app": "edwardjones.com", "journey": "Client Login → Portfolio Overview → Holdings Detail", "dem_capabilities": ["RUM", "Session Replay", "Error Tracking", "Core Web Vitals"], "business_value": "Portfolio access is the most frequent and critical user journey. Slow load times or errors directly impact client confidence in the firm's ability to manage their wealth. RUM provides real-time visibility into login success rates and portfolio rendering performance."},
+    {"app": "edwardjones.com", "journey": "Financial Advisor Search → Profile → Schedule Consultation", "dem_capabilities": ["RUM", "Synthetics", "Business Analytics"], "business_value": "This journey is the primary client acquisition funnel. Conversion from search to scheduled consultation directly drives AUM growth. Synthetic monitoring ensures 24/7 availability, while Business Analytics tracks conversion rates."},
+    {"app": "Edward Jones iOS App", "journey": "Biometric Login → Portfolio Snapshot → Goal Progress", "dem_capabilities": ["Mobile RUM", "Session Replay", "Error Tracking"], "business_value": "Mobile is the fastest-growing engagement channel. Biometric login failures (documented in app reviews) directly cause client frustration and potential attrition. Mobile RUM catches these issues before they become 1-star reviews."},
+    {"app": "edwardjones.com", "journey": "Online Access Enrollment → Identity Verification → First Login", "dem_capabilities": ["RUM", "Session Replay", "Synthetics", "Business Analytics"], "business_value": "New client onboarding is a one-chance-to-impress moment. Any friction in enrollment directly reduces digital adoption rates, increasing cost-to-serve through branch/phone channels."},
+    {"app": "edwardjones.com", "journey": "Everyday Solutions Banking → Check Deposit → Fund Transfer", "dem_capabilities": ["RUM", "Session Replay", "API Monitoring", "Business Analytics"], "business_value": "The new U.S. Bank integration introduces cross-platform dependencies. DEM provides end-to-end visibility across the Edward Jones → U.S. Bank service chain, ensuring SLA compliance and rapid issue isolation."},
+    {"app": "edwardjones.com", "journey": "Document Center → Tax Document Retrieval → Download", "dem_capabilities": ["RUM", "Synthetics", "Error Tracking"], "business_value": "Tax season creates massive traffic spikes to the document center. Synthetic monitoring validates document availability before peak periods, while RUM detects download failures in real time."}
+  ],
+  "dem_opportunity_map": [
+    {"finding": "Active SRE hiring with explicit observability mandate — firm is actively building/expanding monitoring capabilities", "dem_capability": "Unified Platform", "priority": "high", "finding_refs": ["TT-001", "TT-002"]},
+    {"finding": "Fragmented Splunk/Grafana/Prometheus stack — consolidation opportunity for unified DEM", "dem_capability": "RUM", "priority": "high", "finding_refs": ["TT-003", "TT-005"]},
+    {"finding": "Edward Jones Bank greenfield launch — net-new digital platform requiring monitoring from day one", "dem_capability": "RUM", "priority": "high", "finding_refs": ["TS-002", "FE-004"]},
+    {"finding": "U.S. Bank integration adds third-party dependencies — need end-to-end transaction monitoring", "dem_capability": "Synthetics", "priority": "high", "finding_refs": ["TS-003", "IC-002"]},
+    {"finding": "Mobile app login failures documented in reviews — Mobile RUM to detect and resolve biometric/auth issues", "dem_capability": "Mobile RUM", "priority": "medium", "finding_refs": ["DR-002", "DR-003"]},
+    {"finding": "J.D. Power #1 ranking creates pressure to maintain digital excellence — Session Replay for CX optimization", "dem_capability": "Session Replay", "priority": "medium", "finding_refs": ["DR-001", "IC-004"]},
+    {"finding": "Kubernetes/cloud migration creates new monitoring blind spots — container-aware observability needed", "dem_capability": "Unified Platform", "priority": "medium", "finding_refs": ["TT-004", "TS-004"]}
+  ],
+  "recommended_talk_track": "Edward Jones is executing the most ambitious transformation in its century-long history, with a $1.5 billion technology portfolio and a CFO who publicly declared the firm is 'all in on transformation.' Yet as you migrate from WebLogic to Kubernetes, integrate Salesforce FSC across 20,000 advisors, launch a brand-new bank, and layer in U.S. Bank's banking-as-a-service — your monitoring stack of Splunk, Grafana, and Prometheus is creating blind spots, not eliminating them. Your April 2026 SRE posting says it all: you need 'observability, monitoring, and alerting solutions at firm level.' That's exactly what Dynatrace delivers — a single platform that unifies infrastructure, application, and digital experience monitoring across your hybrid legacy-to-cloud environment. With your J.D. Power #1 ranking on the line and Morgan Stanley deploying OpenAI across their wealth platform, the question isn't whether to invest in DEM — it's whether you can afford not to.",
+  "competitors": [
+    {"name": "Charles Schwab", "key_moves": "Post-TD Ameritrade integration creating largest digital brokerage; 7M+ daily trades; thinkorswim platform enhancements; AI-powered portfolio tools; 40+ new branch locations", "source_url": "https://pressroom.aboutschwab.com/press-releases/press-release/2025/Schwab-Announces-Latest-Enhancements-to-Trading-Experience/default.aspx", "source_label": "Schwab Press Room"},
+    {"name": "Fidelity Investments", "key_moves": "$37.7B revenue (2025); 43.4M unique digital visitors; digital-first investment strategy; #1 in retirement plan digital experience (Corporate Insight); Forge Global acquisition for private markets", "source_url": "https://about.fidelity.com/data-and-insights/2025-annual-report", "source_label": "Fidelity 2025 Annual Report"},
+    {"name": "Morgan Stanley", "key_moves": "OpenAI exclusive partnership; AI @ Morgan Stanley Debrief tool; $342B net new assets (2025); $31.7B revenue; Celent Model Wealth Manager awards; crypto trading launch 2026", "source_url": "https://infotechlead.com/cio/morgan-stanley-highlights-ai-innovation-and-digital-wealth-integration-driving-record-asset-inflows-and-efficiency-in-2025-93216", "source_label": "InfotechLead"},
+    {"name": "Merrill Lynch (Bank of America)", "key_moves": "Integrated digital banking + wealth management platform; BofA mobile app leadership; AI-driven client engagement tools", "source_url": null, "source_label": "Industry knowledge"},
+    {"name": "Vanguard", "key_moves": "Digital advisory expansion; +16 point improvement in Corporate Insight mobile benchmark; low-cost digital-first model attracting mass-affluent clients", "source_url": "https://corporateinsight.com/mobile-app-investments-pay-off-as-fidelity-leads-for-third-consecutive-year-in-retirement-plan-digital-experience/", "source_label": "Corporate Insight"}
+  ],
+  "industry_benchmarks": [
+    {"benchmark": "J.D. Power 2026 Advised Investor Satisfaction — Edward Jones #1", "value": "754 / 1,000 (industry avg: 725)", "source_url": "https://www.jdpower.com/business/press-releases/2026-us-investor-satisfaction-study", "source_label": "J.D. Power"},
+    {"benchmark": "Corporate Insight Mobile Experience Benchmark — Retirement Plan", "value": "No firm achieved 'Leading' tier (80+); Fidelity #1 at 79", "source_url": "https://corporateinsight.com/mobile-app-investments-pay-off-as-fidelity-leads-for-third-consecutive-year-in-retirement-plan-digital-experience/", "source_label": "Corporate Insight"},
+    {"benchmark": "ADA/WCAG Digital Accessibility Lawsuits in Financial Services", "value": "59% of FS firms involved in legal action in past 12 months", "source_url": "https://www.levelaccess.com/wp-content/uploads/2025/02/The-State-of-Digital-Accessibility-in-Financial-Services.pdf", "source_label": "Level Access"},
+    {"benchmark": "Wealth Management Digital Experience — J.D. Power 2024", "value": "Only 18% of full-service apps deliver 'valuable' user experience", "source_url": "https://www.jdpower.com/business/press-releases/2024-us-wealth-management-digital-experience-study", "source_label": "J.D. Power 2024"}
+  ]
+}

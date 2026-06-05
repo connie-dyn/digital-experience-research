@@ -1,0 +1,194 @@
+
+{
+  "client": "Experian Services Corp",
+  "dem_revenue_estimate": {
+    "primary_domain": "experian.com",
+    "estimated_rum_only_annual_revenue": {
+      "low": 10309000,
+      "high": 17181000,
+      "midpoint": 13745000
+    }
+  },
+  "applications": [
+    {
+      "name": "Experian.com (Consumer Services)",
+      "type": "web",
+      "annual_rum_consuming_sessions": 4570700000,
+      "priority_user_journeys": [
+        "Check credit report and score",
+        "Enroll in Experian Boost and connect accounts",
+        "Sign in with multi‑factor identity verification",
+        "View credit alerts and fraud notifications",
+        "Manage subscriptions (IdentityWorks, CreditWorks)",
+        "Initiate disputes for inaccuracies",
+        "Explore personalized credit card and loan offers",
+        "Freeze/lock credit file",
+        "Identity theft support workflows"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "Easy access to free FICO score",
+          "Boost providing noticeable score improvements",
+          "Detailed credit report data and change explanations",
+          "Useful real-time fraud alerts"
+        ],
+        "top_negative_themes": [
+          "Customer support difficulty and automated loops",
+          "Login/identity verification failures",
+          "Subscription confusion and unexpected paid tiers",
+          "Disputes taking longer than expected",
+          "Mobile-to-web continuity issues"
+        ]
+      },
+      "competitive_observability_tools": [
+        "Adobe Launch",
+        "New Relic (detected via JS endpoints in some regions)",
+        "Ensighten (tag management)"
+      ],
+      "third_party_services": {
+        "analytics": ["Adobe Analytics"],
+        "ecommerce": [],
+        "payments": ["Experian internal billing", "Occasional usage of third‑party processors via marketplace"],
+        "security_cdn": ["Akamai", "Cloudflare"],
+        "marketing": ["Adobe Target"],
+        "social": ["Meta Pixel"],
+        "video": [],
+        "performance": ["Akamai", "Akamai mPulse (possible)"],
+        "other": ["Okta (authentication)", "Salesforce (experience cloud in some flows)"]
+      }
+    },
+    {
+      "name": "Experian Mobile App (iOS & Android)",
+      "type": "mobile",
+      "annual_rum_consuming_sessions": 1324500000,
+      "priority_user_journeys": [
+        "View credit score & credit report",
+        "Credit monitoring and alert review",
+        "Experian Boost initiation and account linking",
+        "Credit lock/unlock",
+        "Fraud and dark web alerts",
+        "Personal finance aggregation and budgeting",
+        "Marketplace recommendations (cards, loans, insurance)",
+        "Identity verification for login"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "Convenient access to credit score",
+          "Boost improvements recognized by users",
+          "Real‑time alerts for suspicious activity",
+          "Clean UX and easy navigation"
+        ],
+        "top_negative_themes": [
+          "Login loops and app-session reauthentication failures",
+          "Customer support unresponsive or hard to reach",
+          "Score changes not consistently reflected",
+          "Subscription upsell friction",
+          "Occasional crashes during registration and Boost connection steps"
+        ]
+      },
+      "competitive_observability_tools": [
+        "Firebase Analytics",
+        "Adobe Mobile SDK"
+      ],
+      "third_party_services": {
+        "analytics": ["Firebase", "Adobe Mobile"],
+        "ecommerce": [],
+        "payments": ["Google Play Billing", "Apple App Store Billing"],
+        "security_cdn": ["Akamai"],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": ["Firebase Performance Monitoring"],
+        "other": ["FICO score provider integrations"]
+      }
+    },
+    {
+      "name": "Experian IdentityWorks Portal",
+      "type": "web",
+      "annual_rum_consuming_sessions": 292000000,
+      "priority_user_journeys": [
+        "Identity monitoring dashboard",
+        "Dark web scan results review",
+        "Credit lock/unlock flow",
+        "Fraud resolution support",
+        "Subscription management",
+        "Real‑time alert handling",
+        "Document verification for identity restoration"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "Useful identity theft monitoring tools",
+          "Comprehensive dashboard",
+          "Strong fraud alerting capabilities"
+        ],
+        "top_negative_themes": [
+          "Inconsistent alert explanations",
+          "Customer service difficulty",
+          "Subscription and cancellation friction",
+          "Occasional portal timeouts"
+        ]
+      },
+      "competitive_observability_tools": [
+        "Adobe Analytics",
+        "Akamai mPulse"
+      ],
+      "third_party_services": {
+        "analytics": ["Adobe Analytics"],
+        "ecommerce": [],
+        "payments": ["In‑house subscription billing"],
+        "security_cdn": ["Akamai"],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": ["Akamai"],
+        "other": ["Okta authentication"]
+      }
+    },
+    {
+      "name": "Experian Business Services (B2B Decisioning & Data)",
+      "type": "web",
+      "annual_rum_consuming_sessions": 118000000,
+      "priority_user_journeys": [
+        "Business credit report retrieval",
+        "API documentation exploration (decisioning, identity, fraud)",
+        "Login and MFA for corporate accounts",
+        "Business data lookup and analytics",
+        "Account management",
+        "Integration testing in sandbox",
+        "Credit risk decision workflows"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "positive",
+        "top_positive_themes": [
+          "High data accuracy",
+          "Reliable B2B login and MFA",
+          "Clear API documentation",
+          "Strong reporting for business identity and credit"
+        ],
+        "top_negative_themes": [
+          "Occasional slowdowns at peak hours",
+          "Some complexity in API onboarding",
+          "Challenging dispute workflows for commercial clients"
+        ]
+      },
+      "competitive_observability_tools": [
+        "New Relic (inferred from JS artifacts)",
+        "Adobe Analytics"
+      ],
+      "third_party_services": {
+        "analytics": ["Adobe Analytics"],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": ["Akamai"],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": ["Akamai"],
+        "other": ["Salesforce integrations", "Okta SSO"]
+      }
+    }
+  ]
+}

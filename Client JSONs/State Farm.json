@@ -1,0 +1,822 @@
+{
+  "report_metadata": {
+    "client_name": "State Farm Mutual Automobile Insurance Company",
+    "date_generated": "2026-05-11",
+    "industry": "Property & Casualty Insurance / Financial Services",
+    "hq_location": "Bloomington, Illinois, USA",
+    "employees": "~65,000",
+    "annual_revenue": "$132.3 billion (2025)",
+    "leadership": [
+      {
+        "role": "President & Chief Executive Officer",
+        "name": "Jon Farney",
+        "linkedin": null
+      },
+      {
+        "role": "Senior Vice President, Treasurer & Chief Financial Officer",
+        "name": "Mark Schwamberger",
+        "linkedin": "https://www.linkedin.com/in/mark-schwamberger-9483601b"
+      },
+      {
+        "role": "Executive Vice President & Chief Digital & Information Officer",
+        "name": "Joe Park",
+        "linkedin": "https://www.linkedin.com/in/josephrpark"
+      },
+      {
+        "role": "Executive Vice President & Chief Operating Officer",
+        "name": "Chris Schell",
+        "linkedin": null
+      },
+      {
+        "role": "Executive Vice President & Chief Agency, Sales & Marketing Officer",
+        "name": "Kristyn Cook",
+        "linkedin": "https://www.linkedin.com/in/kristyncookturner"
+      },
+      {
+        "role": "Chief Data & Analytics Officer, Head of Digital Channel Performance",
+        "name": "Jon Francis",
+        "linkedin": null
+      }
+    ],
+    "ticker": null,
+    "market_cap": null,
+    "key_digital_properties": [
+      "statefarm.com",
+      "b2b.statefarm.com",
+      "State Farm iOS App",
+      "State Farm Android App",
+      "Drive Safe & Save App",
+      "Steer Clear App",
+      "Life Enhanced App"
+    ]
+  },
+  "executive_summary": "State Farm is the largest P&C insurer in the United States, serving 96+ million policies with $132.3 billion in 2025 revenue and a net worth of $170 billion. The company is executing an enterprise-wide digital and AI transformation, anchored by the recruitment of Joe Park as Chief Digital & Information Officer and Jon Francis as Chief Data & Analytics Officer — both hires from outside the insurance industry signaling a decisive pivot toward digital-first operations. State Farm has partnered with OpenAI's Frontier platform, is modernizing its mainframe claims systems on AWS, and has deployed Microsoft Copilot Studio and Salesforce Financial Services Cloud to transform customer and agent experiences. Competitive pressure is intensifying from Progressive's AI-driven telematics strategy, GEICO's radical tech overhaul, and Allstate's Transformative Growth plan — all of which are raising the bar for digital CX in insurance. State Farm already leads the Corporate Insight 2024 P&C Digital Experience Benchmark but faces a closing window to extend that advantage as competitors invest heavily in AI-powered customer engagement.",
+  "dem_revenue_estimate": {
+    "primary_domain": "statefarm.com",
+    "total_rum_consuming_sessions": 181243392,
+    "estimated_rum_only_annual_revenue": {
+      "low": 408000,
+      "midpoint": 544000,
+      "high": 680000
+    },
+    "pricing_model": {
+      "low_price_per_session": 0.00225,
+      "mid_price_per_session": 0.003,
+      "high_price_per_session": 0.00375
+    }
+  },
+  "applications": [
+    {
+      "name": "State Farm Website",
+      "type": "web",
+      "domain": "statefarm.com",
+      "monthly_visits": 21760000,
+      "annual_visits": 261120000,
+      "bounce_rate": 0.3059,
+      "rum_consuming_sessions": 181243392,
+      "priority_user_journeys": [
+        "Get an auto insurance quote (new customer acquisition)",
+        "Get a homeowners insurance quote",
+        "Log in and manage existing policy (view coverage, ID cards)",
+        "File an auto or property claim",
+        "Track claim status and upload supporting documents",
+        "Make a premium payment (one-time or autopay enrollment)",
+        "Find and contact a local State Farm agent",
+        "Request roadside assistance",
+        "Bundle auto + home insurance for discount",
+        "Explore financial products (banking, investments, life insurance)"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "Award-winning mobile app experience (4.8 iOS, 4.6 Android)",
+          "Competitive pricing and bundling discounts",
+          "Strong local agent network and personalized service",
+          "Easy digital ID card access and Apple/Google Wallet integration",
+          "Convenient Drive Safe & Save telematics discount program"
+        ],
+        "top_negative_themes": [
+          "Claims processing delays and underpayment disputes (BBB: 4,815 complaints in 3 years)",
+          "Difficulty reaching customer service during high-volume periods",
+          "Rate increases frustrating long-term policyholders",
+          "Website login and technical issues reported on Downdetector",
+          "Homeowners claims handling criticized after catastrophe events"
+        ]
+      },
+      "competitive_observability_tools": [
+        "Dynatrace (primary APM, RUM, Session Replay, Synthetics)",
+        "IBM Tealeaf (legacy digital experience analytics, used alongside Dynatrace)"
+      ],
+      "third_party_services": {
+        "analytics": [
+          "Google Analytics",
+          "Adobe Analytics"
+        ],
+        "ecommerce": [],
+        "payments": [
+          "Stripe"
+        ],
+        "security_cdn": [
+          "Akamai",
+          "Cloudflare"
+        ],
+        "marketing": [
+          "Google Tag Manager",
+          "Meta Pixel",
+          "DoubleClick"
+        ],
+        "social": [
+          "Facebook SDK"
+        ],
+        "video": [
+          "YouTube embed"
+        ],
+        "performance": [],
+        "other": [
+          "Nuxt.js",
+          "Next.js",
+          "React",
+          "Salesforce Financial Services Cloud",
+          "DocuSign",
+          "Hercules Chat Widget (proprietary)"
+        ]
+      }
+    },
+    {
+      "name": "State Farm iOS App",
+      "type": "mobile",
+      "domain": "com.statefarm (App Store ID: 318142137)",
+      "monthly_visits": 0,
+      "annual_visits": 0,
+      "bounce_rate": 0,
+      "rum_consuming_sessions": 0,
+      "priority_user_journeys": [
+        "View and manage insurance policies",
+        "Pay insurance bill (Apple Pay, Google Pay)",
+        "File and track auto/property claims",
+        "Access digital insurance ID card (Apple Wallet)",
+        "Request roadside assistance",
+        "Drive Safe & Save telematics monitoring",
+        "Accident Assistance detection and notification",
+        "Upload photos and documents for claims",
+        "Connect with local agent via messaging",
+        "View financial product details"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "positive",
+        "top_positive_themes": [
+          "Highly rated (4.8 stars, 1.2M ratings on iOS)",
+          "Easy policy management and bill payment",
+          "Digital ID card and Apple Wallet integration",
+          "Intuitive claims filing process",
+          "Drive Safe & Save integration for discounts"
+        ],
+        "top_negative_themes": [
+          "Occasional app glitches and crashes",
+          "Login issues and biometric authentication failures",
+          "Limited customization of the user interface",
+          "Slow claim processing visibility within app",
+          "Concerns about location data collection for Drive Safe & Save"
+        ]
+      },
+      "competitive_observability_tools": [
+        "Dynatrace (Mobile RUM)"
+      ],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": [],
+        "payments": [
+          "Apple Pay"
+        ],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    },
+    {
+      "name": "State Farm Android App",
+      "type": "mobile",
+      "domain": "com.statefarm.pocketagent",
+      "monthly_visits": 0,
+      "annual_visits": 0,
+      "bounce_rate": 0,
+      "rum_consuming_sessions": 0,
+      "priority_user_journeys": [
+        "View and manage insurance policies",
+        "Pay insurance bill (Google Pay)",
+        "File and track auto/property claims",
+        "Access digital insurance ID card (Google Pay)",
+        "Request roadside assistance",
+        "Drive Safe & Save telematics monitoring",
+        "Upload photos and documents for claims",
+        "Connect with local agent",
+        "View financial product details"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "positive",
+        "top_positive_themes": [
+          "Strong rating (4.6 stars, 451K reviews, 10M+ downloads)",
+          "Convenient policy and payment management",
+          "Document Center for declarations pages",
+          "Regular feature enhancements and bug fixes"
+        ],
+        "top_negative_themes": [
+          "Occasional bugs after updates",
+          "Login and session management issues",
+          "Some features lagging behind iOS version"
+        ]
+      },
+      "competitive_observability_tools": [
+        "Dynatrace (Mobile RUM)"
+      ],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": [],
+        "payments": [
+          "Google Pay"
+        ],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    }
+  ],
+  "pillars": {
+    "leadership_strategic_signals": [
+      {
+        "id": "LS-001",
+        "app_ref": null,
+        "type": "executive_quote",
+        "headline": "Joe Park announces OpenAI Frontier partnership to accelerate AI-driven customer service",
+        "detail": "Joe Park, EVP & CDIO, stated: 'Partnering with OpenAI helps us give thousands of State Farm agents and employees better tools to serve our customers. By pairing OpenAI's Frontier platform and deployment expertise with our people, we're accelerating our AI capabilities and finding new ways to help millions plan ahead, protect what matters most, and recover faster when the unexpected happens.'",
+        "source_name": "State Farm Newsroom",
+        "source_url": "https://newsroom.statefarm.com/state-farm-advances-ai-vision-through-collaboration-with-openai/",
+        "source_date": "2026-02-05",
+        "speaker_or_author": "Joe Park",
+        "speaker_title": "EVP & Chief Digital & Information Officer",
+        "monetary_impact": null,
+        "tags": ["AI", "OpenAI", "digital transformation", "customer experience"]
+      },
+      {
+        "id": "LS-002",
+        "app_ref": null,
+        "type": "executive_quote",
+        "headline": "CEO Jon Farney signals digital capabilities as core strategic priority",
+        "detail": "Upon assuming the CEO role, Farney stressed that 'the company's long-held focus on the customer will carry forward, with an eye toward further enhancing digital capabilities and leveraging the unique talents of agents and employees throughout the country.' He also stated: 'State Farm is committed to creating exceptional experiences for customers. Joe [Park] brings a blend of customer focus, technical expertise and strong leadership that will help us deliver great service and competitive prices.'",
+        "source_name": "Insurance Journal / State Farm Newsroom",
+        "source_url": "https://www.insurancejournal.com/news/national/2024/03/15/765011.htm",
+        "source_date": "2024-03-15",
+        "speaker_or_author": "Jon Farney",
+        "speaker_title": "President & CEO",
+        "monetary_impact": null,
+        "tags": ["digital capabilities", "customer experience", "CEO priority"]
+      },
+      {
+        "id": "LS-003",
+        "app_ref": null,
+        "type": "executive_quote",
+        "headline": "Former CSTO Fawad Ahmad outlines crawl-walk-run AI scaling strategy",
+        "detail": "In a Bain & Company interview, Ahmad stated: 'This is not a hype cycle. The real benefits will be realized by those who move from experimentation to scale implementation.' He described State Farm's approach: 'We're intentionally building our capabilities in a crawl, walk, run fashion, ensuring that they can extend across different areas of our business. At the same time, we're setting—and achieving—bold, near-term goals, such as scaling minimum viable product solutions in the first 12 to 18 months.'",
+        "source_name": "Bain & Company",
+        "source_url": "https://www.bain.com/insights/interview-from-ai-experiments-to-ai-at-scale-a-conversation-with-state-farms-fawad-ahmad/",
+        "source_date": "2024-11-01",
+        "speaker_or_author": "Fawad Ahmad",
+        "speaker_title": "Former SVP & Chief Strategy & Transformation Officer",
+        "monetary_impact": null,
+        "tags": ["AI", "generative AI", "digital transformation", "scaling"]
+      },
+      {
+        "id": "LS-004",
+        "app_ref": null,
+        "type": "press_release",
+        "headline": "State Farm recruits Yum Brands digital chief as CDIO — signals digital as top-tier priority",
+        "detail": "State Farm appointed Joe Park as EVP and Chief Digital & Information Officer in September 2025, recruiting him from Yum! Brands where he served as CDTO and President of Byte by Yum!, an AI-driven franchise-management platform. Park's recruitment coincides with an industry-wide AI adoption push. Evident Insights ranked State Farm 15th for AI maturity among 30 of the largest insurers but first in AI patents filed.",
+        "source_name": "CIO Dive",
+        "source_url": "https://www.ciodive.com/news/state-farm-insurance-chief-digital-information-officer-cio-ai/760037/",
+        "source_date": "2025-09-12",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["CDIO hire", "AI", "digital transformation", "leadership"]
+      },
+      {
+        "id": "LS-005",
+        "app_ref": null,
+        "type": "press_release",
+        "headline": "Jon Francis promoted to CDAO and Head of Digital — data veteran from GM and Starbucks",
+        "detail": "State Farm promoted Jon Francis from Senior Executive of Digital Growth and Experiences to Chief Data & Analytics Officer and Head of Digital Channel Performance in March 2026. Francis previously served as CDAO at General Motors and Chief Digital & Analytics Officer at Starbucks. The move places a 30-year data veteran at the top of State Farm's data and digital function.",
+        "source_name": "CDO Magazine",
+        "source_url": "https://www.cdomagazine.tech/leadership-moves/state-farm-promotes-jon-francis-to-cdao-head-of-digital-channel-performance",
+        "source_date": "2026-03-16",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["CDAO hire", "data analytics", "digital transformation"]
+      }
+    ],
+    "digital_reputation_user_sentiment": [
+      {
+        "id": "DR-001",
+        "app_ref": "State Farm iOS App",
+        "type": "award",
+        "headline": "State Farm ranks #1 in Corporate Insight 2024 P&C Digital Experience Benchmark",
+        "detail": "Corporate Insight's 2024 P&C Insurance Experience Benchmark evaluated 20 carriers across 170+ attributes and ranked State Farm first overall, with the top mobile app and excellent design & navigation scores. The report surveyed 1,400 digitally active policyholders. However, no insurer reached the highest 'Leading' tier — all top performers remained in the 'Achieving' tier, indicating room for improvement.",
+        "source_name": "PR Newswire / Corporate Insight",
+        "source_url": "https://www.prnewswire.com/news-releases/state-farm-allstate-and-geico-provide-best-digital-experiences-among-pc-insurers-corporate-insight-research-finds-302255986.html",
+        "source_date": "2024-09-24",
+        "speaker_or_author": "Justin Suter",
+        "speaker_title": "Insurance Research Manager, Corporate Insight",
+        "monetary_impact": null,
+        "tags": ["digital experience", "benchmark", "award", "mobile app"]
+      },
+      {
+        "id": "DR-002",
+        "app_ref": "State Farm iOS App",
+        "type": "user_review",
+        "headline": "State Farm mobile app achieves 4.8-star iOS rating with 1.2M reviews — but Trustpilot tells a different story",
+        "detail": "The State Farm iOS app holds a 4.8-star rating from 1.2 million reviews, and the Android app has 4.6 stars from 451K reviews with 10M+ downloads. However, Trustpilot shows only 1.5 stars from 944 reviews, and the BBB reports 4,815 complaints in the last 3 years (1,298 in the last 12 months), primarily around claims handling, underpayment, and customer service responsiveness.",
+        "source_name": "App Store / Google Play / Trustpilot / BBB",
+        "source_url": "https://apps.apple.com/us/app/state-farm/id318142137",
+        "source_date": "2026-05-09",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["app ratings", "customer sentiment", "claims", "complaints"]
+      },
+      {
+        "id": "DR-003",
+        "app_ref": "State Farm Website",
+        "type": "outage_report",
+        "headline": "Periodic login and app outages reported on Downdetector — 42% of reports cite app issues",
+        "detail": "Downdetector user reports for State Farm show recurring spikes in complaints, with 42% related to app issues, 26% to login problems, and 21% to payments. StatusGator last detected an outage on October 30, 2025, involving login issues lasting 47 minutes. While no major prolonged outages have been detected recently, the pattern of login and app complaints indicates friction in the digital experience.",
+        "source_name": "Downdetector / StatusGator",
+        "source_url": "https://downdetector.com/status/statefarm/",
+        "source_date": "2026-05-10",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["outage", "login issues", "app issues", "digital experience"]
+      },
+      {
+        "id": "DR-004",
+        "app_ref": null,
+        "type": "social_sentiment",
+        "headline": "Reddit and social media reflect mixed sentiment on claims experience — digital channel not a differentiator yet",
+        "detail": "Reddit threads in r/Insurance and consumer complaint sites show recurring frustration with State Farm's claims process, including underpayment of claims, slow response times, and difficulty navigating digital tools for claim submission. While the app itself is well-regarded, the end-to-end digital claims journey receives criticism. WalletHub users rate State Farm 2.9/5, though editorial ratings are higher (3.8/5).",
+        "source_name": "Reddit / WalletHub",
+        "source_url": "https://wallethub.com/profile/ci/statefarm-13017237i",
+        "source_date": "2025-03-26",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["claims", "social sentiment", "customer experience"]
+      }
+    ],
+    "financial_earnings_signals": [
+      {
+        "id": "FE-001",
+        "app_ref": null,
+        "type": "press_release",
+        "headline": "State Farm reports $132.3B revenue and $12.9B net income in 2025 — net worth reaches $170B",
+        "detail": "State Farm's 2025 financial results showed total revenue of $132.3 billion (up $9.3B from 2024) and net income of $12.9 billion (more than doubling from $5.3B in 2024). Net worth reached $170 billion. The auto book swung from a $2.7B underwriting loss to a $4.6B gain. The company announced a record $5 billion customer dividend and reduced auto rates by ~10% in 40+ states ($4.5B in savings).",
+        "source_name": "WGLT / Coverager",
+        "source_url": "https://www.wglt.org/local-news/2026-02-26/state-farm-reports-strong-growth-and-shares-some-of-it-with-policyholders",
+        "source_date": "2026-02-26",
+        "speaker_or_author": "Jon Farney",
+        "speaker_title": "President & CEO",
+        "monetary_impact": "$132.3B revenue; $12.9B net income; $5B customer dividend",
+        "tags": ["financial results", "revenue", "net income", "dividend"]
+      },
+      {
+        "id": "FE-002",
+        "app_ref": null,
+        "type": "press_release",
+        "headline": "CFO Schwamberger highlights financial strength enabling customer promises amid catastrophe events",
+        "detail": "CFO Mark Schwamberger stated: 'After another year of catastrophe events, State Farm was there to help our customers recover from the unexpected. Our customer-centered approach leads us to measure success in the number of promises kept. The financial strength of each affiliate is critical to our ability to keep those promises.' State Farm paid nearly $2.2B in California wildfire claims as of February 2025.",
+        "source_name": "State Farm Newsroom",
+        "source_url": "https://newsroom.statefarm.com/2024-state-farm-financial-results/",
+        "source_date": "2025-02-28",
+        "speaker_or_author": "Mark Schwamberger",
+        "speaker_title": "SVP, Treasurer & CFO",
+        "monetary_impact": "$2.2B paid in California wildfire claims",
+        "tags": ["catastrophe", "financial strength", "claims", "California wildfires"]
+      },
+      {
+        "id": "FE-003",
+        "app_ref": null,
+        "type": "press_release",
+        "headline": "State Farm Fortune 500 ranking reflects massive scale — #36 on 2025 list",
+        "detail": "State Farm is ranked #36 on the 2025 Fortune 500 list. The company serves 96+ million policies and accounts through 19,200+ agent offices and 65,000+ employees. Life insurance in force reached $1.22 trillion at year-end 2025, with a record $130B in new policy volume issued. The P&C earned premium was $110.5B in 2025.",
+        "source_name": "State Farm Newsroom / Fortune",
+        "source_url": "https://content.presspage.com/uploads/1441/cdafb405-7a9b-4cd7-ae64-2b7b8415a5e9/2025statefarmfinancialresults_infographic.pdf",
+        "source_date": "2026-02-26",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": "$170B net worth; 96M+ policies",
+        "tags": ["Fortune 500", "scale", "policies", "financial strength"]
+      }
+    ],
+    "technology_talent_investment": [
+      {
+        "id": "TT-001",
+        "app_ref": null,
+        "type": "tech_blog",
+        "headline": "State Farm Engineering Blog documents AWS cloud migration of 12B-document, 3PB enterprise document storage",
+        "detail": "State Farm's engineering blog details the migration of its enterprise document storage solution to AWS, managing 12 billion documents totaling nearly 3 petabytes of data, growing by 3 million documents (3TB) per day. The architecture uses S3, API Gateway, Lambda, DynamoDB, and SQS in a serverless design. This reveals massive cloud investment and technical sophistication.",
+        "source_name": "State Farm Engineering Blog (Medium)",
+        "source_url": "https://engineering.statefarm.com/breaking-the-limits-leveraging-cloud-architecture-at-massive-scale-0fe994390fde",
+        "source_date": "2022-07-15",
+        "speaker_or_author": "Chad Prentice",
+        "speaker_title": "Staff Technology Engineer",
+        "monetary_impact": null,
+        "tags": ["AWS", "cloud", "serverless", "S3", "engineering blog"]
+      },
+      {
+        "id": "TT-002",
+        "app_ref": null,
+        "type": "vendor_announcement",
+        "headline": "State Farm modernizes mainframe claims system on AWS using Control-M and Blu Age",
+        "detail": "In 2021, State Farm began a multi-year modernization of its core P&C Claims system, migrating applications from mainframe to AWS using the AWS Mainframe Modernization service (Blu Age) and BMC Control-M workflow orchestration. This is a critical infrastructure modernization that directly impacts claims processing speed and digital customer experience.",
+        "source_name": "AWS Partner Network Blog",
+        "source_url": "https://aws.amazon.com/blogs/apn/state-farm-increases-efficiency-and-optimization-by-integrating-control-m-with-aws-mainframe-modernization-service/",
+        "source_date": "2023-10-02",
+        "speaker_or_author": "Drew Jaegle",
+        "speaker_title": "Staff Technology Engineer, State Farm",
+        "monetary_impact": null,
+        "tags": ["AWS", "mainframe modernization", "claims", "Blu Age", "Control-M"]
+      },
+      {
+        "id": "TT-003",
+        "app_ref": null,
+        "type": "tech_talk",
+        "headline": "State Farm using Microsoft Power Platform and Copilot Studio for autonomous AI agents",
+        "detail": "In a February 2026 Microsoft 'AI in Action' episode, State Farm Engineering Manager Azure Dorton described how State Farm is using Microsoft Power Platform and Copilot Studio to empower employees to build autonomous agents, modernize legacy systems, and reshape work. Through community-driven adoption, State Farm is 'unlocking efficiency today while laying the foundation to be a frontier firm of tomorrow.'",
+        "source_name": "YouTube / Microsoft Power Platform",
+        "source_url": "https://www.youtube.com/watch?v=5q1lIsI0DBs",
+        "source_date": "2026-02-09",
+        "speaker_or_author": "Azure Dorton",
+        "speaker_title": "Engineering Manager, State Farm",
+        "monetary_impact": null,
+        "tags": ["Microsoft", "Copilot Studio", "AI agents", "Power Platform"]
+      },
+      {
+        "id": "TT-004",
+        "app_ref": "State Farm Website",
+        "type": "vendor_announcement",
+        "headline": "State Farm deploys Salesforce Financial Services Cloud for unified customer view",
+        "detail": "State Farm adopted Salesforce Financial Services Cloud, CRM Analytics, and MuleSoft as core components of its customer-first digital transformation. Former CDO Fawad Ahmad stated: 'Salesforce provides State Farm agents and employees a holistic view of our customers. From a single screen, we can more efficiently manage a customer's information and interactions, making it simpler to do business with us.'",
+        "source_name": "Salesforce Customer Stories",
+        "source_url": "https://www.salesforce.com/ap/customer-stories/state-farm/",
+        "source_date": null,
+        "speaker_or_author": "Fawad Ahmad",
+        "speaker_title": "Former Chief Digital Officer",
+        "monetary_impact": null,
+        "tags": ["Salesforce", "CRM", "customer experience", "MuleSoft"]
+      },
+      {
+        "id": "TT-005",
+        "app_ref": null,
+        "type": "vendor_announcement",
+        "headline": "Dynatrace is State Farm's primary observability platform — largest Session Replay customer",
+        "detail": "Internal Dynatrace data confirms State Farm as a major Dynatrace customer utilizing RUM, Session Replay, Synthetics, and APM. State Farm is described as 'the largest session replay customer, consuming significant cluster resources.' The account team includes dedicated roles for Customer Success, Sales Engineering, Product Specialist, and Enterprise Solutions Architect. State Farm is actively migrating from Gen2 to Gen3 session replay.",
+        "source_name": "Dynatrace Internal (State Farm Watch List)",
+        "source_url": null,
+        "source_date": "2026-05-10",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["Dynatrace", "observability", "Session Replay", "RUM", "Synthetics"]
+      }
+    ],
+    "transformation_strategic_initiatives": [
+      {
+        "id": "TS-001",
+        "app_ref": null,
+        "type": "partnership",
+        "headline": "State Farm becomes OpenAI Frontier launch partner — among first to deploy enterprise AI agents",
+        "detail": "In February 2026, State Farm announced participation in OpenAI's Frontier platform as a launch partner, exploring the use of OpenAI to power complex AI work including workflow automation and data entry through agentic AI. CDIO Joe Park stated the goal is to 'strengthen the capabilities of State Farm agents and employees so they can provide best-in-class service to our customers.'",
+        "source_name": "State Farm Newsroom",
+        "source_url": "https://newsroom.statefarm.com/state-farm-advances-ai-vision-through-collaboration-with-openai/",
+        "source_date": "2026-02-05",
+        "speaker_or_author": "Joe Park",
+        "speaker_title": "EVP & CDIO",
+        "monetary_impact": null,
+        "tags": ["OpenAI", "AI agents", "Frontier platform", "partnership"]
+      },
+      {
+        "id": "TS-002",
+        "app_ref": null,
+        "type": "org_change",
+        "headline": "Back-to-back C-suite digital hires signal organizational transformation",
+        "detail": "Within six months, State Farm hired Joe Park (EVP/CDIO, from Yum Brands, Sep 2025) and promoted Jon Francis (CDAO/Head of Digital, from GM/Starbucks, Mar 2026). This rapid build-out of a digital leadership team — recruiting from outside insurance — signals a fundamental organizational shift toward digital-first operations.",
+        "source_name": "AIM Media House",
+        "source_url": "https://aimmediahouse.com/leadership-moves/state-farm-promotes-jon-francis-to-chief-data-and-analytics-officer-and-head-of-digital",
+        "source_date": "2026-03-18",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["leadership", "digital transformation", "org change", "CDIO", "CDAO"]
+      },
+      {
+        "id": "TS-003",
+        "app_ref": null,
+        "type": "cloud_migration",
+        "headline": "Multi-year AWS mainframe modernization for core P&C Claims system",
+        "detail": "State Farm initiated a multi-year modernization of its core Property & Casualty Claims system in 2021, migrating applications and datastores from mainframe to AWS. The effort uses AWS Mainframe Modernization service (Blu Age) for application refactoring and BMC Control-M for workflow orchestration. This directly impacts claims processing speed, cost efficiency, and the digital customer experience.",
+        "source_name": "AWS Partner Network Blog",
+        "source_url": "https://aws.amazon.com/blogs/apn/state-farm-increases-efficiency-and-optimization-by-integrating-control-m-with-aws-mainframe-modernization-service/",
+        "source_date": "2023-10-02",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["AWS", "mainframe modernization", "claims", "cloud migration"]
+      },
+      {
+        "id": "TS-004",
+        "app_ref": "State Farm iOS App",
+        "type": "product_launch",
+        "headline": "Drive Safe & Save telematics program consolidating into main State Farm app",
+        "detail": "State Farm is merging its Drive Safe & Save telematics program into the main State Farm app, eliminating the need for a standalone app. This consolidation streamlines the customer experience and increases engagement within the primary mobile app. Drive Safe & Save uses precise location data to offer safe-driving discounts, representing a key digital engagement and data collection touchpoint.",
+        "source_name": "App Store / State Farm",
+        "source_url": "https://apps.apple.com/us/app/state-farm/id318142137",
+        "source_date": "2026-05-09",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["mobile app", "telematics", "Drive Safe & Save", "consolidation"]
+      }
+    ],
+    "industry_competitive_pressure": [
+      {
+        "id": "IC-001",
+        "app_ref": null,
+        "type": "competitor_dx_investment",
+        "headline": "Progressive's AI-driven strategy yields 17% premium growth and 86% combined ratio — telematics moat widens",
+        "detail": "Progressive leverages AI and telematics (Snapshot program, 14B+ miles of driving data) for precision pricing and claims processing. Q1 2025 results showed 17% premium growth, 10% net income rise, and 18% PIF growth. Progressive's generative AI marketing partnership with Claritas produced a 31% increase in quote starts and 197% campaign performance lift. Progressive's policies in force grew 11% YoY vs. GEICO's 2%.",
+        "source_name": "Nasdaq / AInvest",
+        "source_url": "https://www.nasdaq.com/articles/tech-innovations-power-progressives-growth-auto-insurance",
+        "source_date": "2025-08-13",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": "17% premium growth; 86% combined ratio",
+        "tags": ["Progressive", "AI", "telematics", "competitor"]
+      },
+      {
+        "id": "IC-002",
+        "app_ref": null,
+        "type": "competitor_dx_investment",
+        "headline": "GEICO executes radical tech turnaround — $1.9B loss to $6.8B profit via AI and infrastructure overhaul",
+        "detail": "Under former CEO Todd Combs, GEICO underwent a sweeping tech transformation: cutting workforce from 50K to 20K, gutting 600 legacy applications, repatriating cloud workloads to on-premises OpenStack/Kubernetes, and deploying AI for claims assessment. The result was a swing from a $1.9B underwriting loss (2022) to $6.8B profit (2024). GEICO opened a Palo Alto AI office and selected Flutter as its mobile framework for digital experience optimization.",
+        "source_name": "BRK-B.com / Insurance Business America",
+        "source_url": "https://brk-b.com/geicos-ai-revolution-how-todd-combs-rebuilt-berkshires-crown-jewel_260327.html",
+        "source_date": "2026-03-27",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": "$6.8B underwriting profit (2024)",
+        "tags": ["GEICO", "AI", "tech overhaul", "competitor"]
+      },
+      {
+        "id": "IC-003",
+        "app_ref": null,
+        "type": "competitor_dx_investment",
+        "headline": "Allstate executes 'Transformative Growth' plan — building low-cost digital insurer with broad distribution",
+        "detail": "Allstate's multi-year 'Transformative Growth' initiative aims to build a low-cost digital insurer with broad distribution. The company deploys AI, telematics, and predictive analytics to refine underwriting and speed up claims. Allstate's mobile app revamp added features like a gas finder tool and data breach checker, propelling it to #2 in the Corporate Insight benchmark. Q1 2025 earned premium was $14B (up 9% YoY) with revenue of $64.1B in 2024.",
+        "source_name": "Allstate Investors / Corporate Insight",
+        "source_url": "https://www.prnewswire.com/news-releases/state-farm-allstate-and-geico-provide-best-digital-experiences-among-pc-insurers-corporate-insight-research-finds-302255986.html",
+        "source_date": "2024-09-24",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": "$64.1B revenue (2024)",
+        "tags": ["Allstate", "digital transformation", "mobile app", "competitor"]
+      },
+      {
+        "id": "IC-004",
+        "app_ref": null,
+        "type": "regulatory",
+        "headline": "ADA/WCAG digital accessibility compliance becoming legally mandatory — insurance at high risk",
+        "detail": "New ADA rules require businesses to meet WCAG 2.2 AA standards for web and mobile accessibility. The 2025 AudioEye Digital Accessibility Index found an average of 297 accessibility issues per page across 15,000 websites. Financial services firms face heightened litigation risk — 59% reported legal action related to digital accessibility in the past 12 months. Insurance platforms must ensure screen reader compatibility, keyboard navigation, and accessible claims processes.",
+        "source_name": "American Bar Association / AudioEye",
+        "source_url": "https://www.americanbar.org/groups/business_law/resources/business-law-today/2025-august/digital-accessibility-under-title-iii-ada/",
+        "source_date": "2025-08-13",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["ADA", "WCAG", "accessibility", "regulation", "compliance"]
+      },
+      {
+        "id": "IC-005",
+        "app_ref": null,
+        "type": "benchmark",
+        "headline": "No P&C insurer reaches 'Leading' tier in digital experience — industry at table-stakes parity",
+        "detail": "The 2024 Corporate Insight P&C Insurance Experience Benchmark found that 13 of 20 insurers scored in the 'Achieving' tier, with none reaching the 'Leading' tier. Researcher Justin Suter noted: 'While users are generally satisfied with their insurer's digital experience, few view their carrier's digital offerings as extremely modern. The industry still has work to do if it wants to meet the digital expectations of today's users.' This creates both urgency and opportunity for differentiation through DEM.",
+        "source_name": "Digital Insurance / Corporate Insight",
+        "source_url": "https://www.dig-in.com/news/state-farm-allstate-geico-top-digital-performers",
+        "source_date": "2024-09-29",
+        "speaker_or_author": "Justin Suter",
+        "speaker_title": "Insurance Research Manager, Corporate Insight",
+        "monetary_impact": null,
+        "tags": ["benchmark", "digital experience", "P&C insurance", "industry"]
+      }
+    ]
+  },
+  "financial_signals_table": [
+    {
+      "metric": "Total Revenue (2025)",
+      "value": "$132.3 billion",
+      "source_url": "https://www.wglt.org/local-news/2026-02-26/state-farm-reports-strong-growth-and-shares-some-of-it-with-policyholders",
+      "source_label": "WGLT / State Farm 2025 Financial Results"
+    },
+    {
+      "metric": "Net Income (2025)",
+      "value": "$12.9 billion",
+      "source_url": "https://coverager.com/state-farm-reports-2025-results/",
+      "source_label": "Coverager"
+    },
+    {
+      "metric": "Net Worth (YE 2025)",
+      "value": "$170 billion",
+      "source_url": "https://www.wglt.org/local-news/2026-02-26/state-farm-reports-strong-growth-and-shares-some-of-it-with-policyholders",
+      "source_label": "WGLT"
+    },
+    {
+      "metric": "Policies & Accounts",
+      "value": "96+ million",
+      "source_url": "https://expandedramblings.com/index.php/state-farm-statistics-and-facts/",
+      "source_label": "DMR / State Farm"
+    },
+    {
+      "metric": "Auto Customer Dividend (2025)",
+      "value": "$5 billion (record)",
+      "source_url": "https://coverager.com/state-farm-reports-2025-results/",
+      "source_label": "Coverager"
+    },
+    {
+      "metric": "Auto Rate Reductions (2025)",
+      "value": "~10% in 40+ states ($4.5B savings)",
+      "source_url": "https://www.wglt.org/local-news/2026-02-26/state-farm-reports-strong-growth-and-shares-some-of-it-with-policyholders",
+      "source_label": "WGLT"
+    },
+    {
+      "metric": "Fortune 500 Rank (2025)",
+      "value": "#36",
+      "source_url": "https://newsroom.statefarm.com/state-farm-advances-ai-vision-through-collaboration-with-openai/",
+      "source_label": "State Farm Newsroom"
+    }
+  ],
+  "observability_footprint_summary": "State Farm is already a significant Dynatrace customer and is described internally as 'the largest session replay customer' consuming substantial cluster resources. The account uses Dynatrace RUM, Session Replay, Synthetics, and APM across its web and mobile applications. The team includes dedicated Dynatrace resources (CSM, Sales Engineer, Product Specialist, Enterprise Solutions Architect). State Farm is actively migrating from Gen2 to Gen3 Session Replay and exploring Business Events integration. Alongside Dynatrace, State Farm still uses IBM Tealeaf (legacy digital experience analytics) for some use cases. The company has a massive synthetic monitoring footprint migrated from a previous Selenium-based tool. State Farm's observability team — led by Technology Director Michael Johnson and including roles like 'Enterprise APM & Tracing Team Lead' and 'Observability Engineer' — reflects a mature, centralized observability practice. The Dynatrace displacement opportunity is focused on displacing Tealeaf entirely and expanding RUM/Session Replay adoption across more application teams, rather than displacing a competing APM platform. The trajectory is toward deeper Dynatrace adoption as the Gen3 migration unlocks new capabilities like Experience Vitals, Error Inspector, and DQL-based analytics on Grail.",
+  "third_party_risk_summary": {
+    "total_scripts_detected": 14,
+    "high_risk_categories": [
+      "marketing (Meta Pixel, DoubleClick, Google Tag Manager — add page weight and latency)",
+      "other (Nuxt.js/Next.js/React framework — SPA complexity affects Session Replay fidelity)",
+      "analytics (Google Analytics, Adobe Analytics — redundant data collection)"
+    ],
+    "dem_implication": "State Farm's use of multiple analytics platforms (Google Analytics, Adobe Analytics) and marketing tags (Meta Pixel, DoubleClick, GTM) adds significant third-party script weight that can impact page load times and Core Web Vitals. The React/Nuxt.js/Next.js SPA architecture creates known challenges for Session Replay — as evidenced by actual support tickets where State Farm's app redraws the entire DOM on minor UI changes, causing oversized session replay data. Dynatrace RUM can quantify the exact performance impact of each third-party service, while Synthetics can establish baselines and detect regressions caused by tag changes."
+  },
+  "journey_to_dem_mapping": [
+    {
+      "app": "State Farm Website",
+      "journey": "Get an auto insurance quote (new customer acquisition)",
+      "dem_capabilities": ["RUM", "Session Replay", "Synthetics", "Business Analytics", "Core Web Vitals"],
+      "business_value": "Quote completion is the primary digital revenue driver. RUM identifies conversion-killing performance issues, Session Replay reveals UX friction in the multi-step quote flow, and Business Analytics ties completion rates to revenue. Synthetics ensures 24/7 availability of the quoting engine."
+    },
+    {
+      "app": "State Farm Website",
+      "journey": "File and track an insurance claim",
+      "dem_capabilities": ["RUM", "Session Replay", "Business Analytics", "Error Tracking"],
+      "business_value": "Claims filing is the most critical customer-facing journey and the #1 driver of NPS. Session Replay enables fraud investigation (a documented State Farm use case requiring 1-year data retention). Error tracking catches JavaScript failures that prevent document uploads or form submissions."
+    },
+    {
+      "app": "State Farm Website",
+      "journey": "Make a premium payment",
+      "dem_capabilities": ["RUM", "Synthetics", "Business Analytics", "API Monitoring"],
+      "business_value": "Payment processing failures directly impact revenue collection and customer satisfaction. Synthetics provides 24/7 payment gateway monitoring. Business Analytics tracks successful vs. failed payment rates and correlates with performance metrics."
+    },
+    {
+      "app": "State Farm iOS App",
+      "journey": "Access digital ID card and manage policies",
+      "dem_capabilities": ["Mobile RUM", "Session Replay", "Error Tracking"],
+      "business_value": "The mobile app is State Farm's #1 ranked digital property (Corporate Insight 2024). Mobile RUM ensures the flagship experience remains performant. Session Replay identifies usability issues affecting the 1.2M+ active users."
+    },
+    {
+      "app": "State Farm iOS App",
+      "journey": "Request roadside assistance",
+      "dem_capabilities": ["Mobile RUM", "API Monitoring", "Synthetics"],
+      "business_value": "Roadside assistance is a time-critical, high-emotion journey where performance failures have outsized brand impact. API monitoring ensures the geolocation and dispatch services respond within SLAs."
+    },
+    {
+      "app": "State Farm Website",
+      "journey": "Find and contact a local State Farm agent",
+      "dem_capabilities": ["RUM", "Synthetics", "Core Web Vitals"],
+      "business_value": "Agent discovery drives in-person sales conversion for complex products. Performance of the agent locator directly impacts whether a prospect becomes a policyholder. Core Web Vitals monitoring ensures the page ranks well in Google search."
+    }
+  ],
+  "dem_opportunity_map": [
+    {
+      "finding": "State Farm is the largest Dynatrace Session Replay customer but is experiencing technical challenges in Gen2-to-Gen3 migration (missing sessions, cookie issues, DOM repainting causing oversized replays). Expanding Session Replay coverage to more application teams and resolving Gen3 migration friction will unlock new capabilities (Experience Vitals, Error Inspector, DQL analytics).",
+      "dem_capability": "Session Replay",
+      "priority": "high",
+      "finding_refs": ["TT-005", "DR-003"]
+    },
+    {
+      "finding": "State Farm's OpenAI Frontier partnership and Microsoft Copilot Studio adoption signal a massive push toward AI-driven customer interactions. As new AI-powered chatbots, virtual assistants, and agentic workflows go live, RUM and Business Analytics are essential to measure the digital experience quality of these new touchpoints and quantify their business impact.",
+      "dem_capability": "Business Analytics",
+      "priority": "high",
+      "finding_refs": ["LS-001", "TS-001", "TT-003"]
+    },
+    {
+      "finding": "The State Farm mobile app is #1 ranked in P&C insurance (4.8 stars iOS, 10M+ Android downloads) and is consolidating Drive Safe & Save into the main app. Mobile RUM adoption should expand to capture telematics integration performance, Accident Assistance feature reliability, and the full claims-to-resolution journey on mobile.",
+      "dem_capability": "Mobile RUM",
+      "priority": "high",
+      "finding_refs": ["DR-001", "DR-002", "TS-004"]
+    },
+    {
+      "finding": "State Farm migrated a massive synthetic monitoring footprint from a legacy Selenium-based tool to Dynatrace Synthetics. As the company modernizes its claims system on AWS and launches new digital products, Synthetics should expand to cover API endpoints, payment gateways, and the new Gen3 digital experience — ensuring 24/7 operational assurance across the modernized architecture.",
+      "dem_capability": "Synthetics",
+      "priority": "medium",
+      "finding_refs": ["TT-002", "TS-003", "FE-002"]
+    },
+    {
+      "finding": "Progressive's telematics-driven AI strategy (14B+ miles of data, 18% PIF growth) and GEICO's radical tech overhaul ($6.8B profit swing) are closing the gap on State Farm's digital leadership. Dynatrace DEM provides the instrumentation layer to prove that State Farm's digital experience is measurably superior — supporting the competitive narrative with real performance data.",
+      "dem_capability": "Unified Platform",
+      "priority": "medium",
+      "finding_refs": ["IC-001", "IC-002", "IC-003", "IC-005"]
+    },
+    {
+      "finding": "IBM Tealeaf remains in use at State Farm alongside Dynatrace for certain digital experience analytics use cases. There is an opportunity to consolidate onto Dynatrace's Session Replay and Business Analytics capabilities, eliminating a redundant vendor and providing a unified observability-to-experience view.",
+      "dem_capability": "Session Replay",
+      "priority": "medium",
+      "finding_refs": ["TT-005", "DR-001"]
+    }
+  ],
+  "recommended_talk_track": "State Farm is executing one of the most ambitious digital transformations in insurance — hiring Joe Park from Yum Brands as CDIO, partnering with OpenAI as a Frontier launch partner, and modernizing core claims systems on AWS — all while defending the #1 position in the Corporate Insight Digital Experience Benchmark. But competitors are closing fast: Progressive's AI-driven telematics strategy delivered 18% policy growth, GEICO's radical tech overhaul swung a $1.9B loss to $6.8B profit, and Allstate's Transformative Growth plan is building a digital-first insurer from the ground up. As State Farm's Gen3 migration unlocks new DEM capabilities on Grail and AI-powered customer interactions go live, the ability to measure, optimize, and prove the quality of every digital experience — from a first quote to a catastrophe claim — becomes the competitive differentiator that protects State Farm's market leadership and justifies the billions being invested in digital transformation.",
+  "business_kpi": [
+    {
+      "kpi_name": "Policies & Accounts Served",
+      "kpi_value": "96+ million (grew by 1M+ in 2024)",
+      "source_url": "https://expandedramblings.com/index.php/state-farm-statistics-and-facts/",
+      "source_label": "DMR / State Farm Newsroom",
+      "dem_relevance": "Every new policy and account generates digital interactions — quoting, onboarding, payments, claims. DEM ensures each of these journeys is performant and friction-free, directly supporting the growth trajectory from 96M to 100M+ policies."
+    },
+    {
+      "kpi_name": "Mobile App Rating (iOS)",
+      "kpi_value": "4.8 stars (1.2M ratings)",
+      "source_url": "https://apps.apple.com/us/app/state-farm/id318142137",
+      "source_label": "Apple App Store",
+      "dem_relevance": "The #1 ranked P&C insurance app is a core competitive advantage. Mobile RUM and Session Replay protect this asset by identifying performance regressions and UX issues before they impact ratings. A 0.1-star drop at this scale would signal a meaningful experience degradation."
+    },
+    {
+      "kpi_name": "Net Income (2025)",
+      "kpi_value": "$12.9 billion",
+      "source_url": "https://coverager.com/state-farm-reports-2025-results/",
+      "source_label": "Coverager / State Farm 2025 Financial Results",
+      "dem_relevance": "With net income more than doubling YoY, State Farm has unprecedented financial capacity to invest in digital experience. DEM provides the measurement framework to ensure those investments translate into measurable customer experience improvements and operational efficiency gains."
+    }
+  ],
+  "competitors": [
+    {
+      "name": "Progressive Corporation",
+      "key_moves": "AI-driven telematics (Snapshot, 14B+ miles of data), generative AI marketing (31% lift in quote starts via Claritas partnership), 17% premium growth in Q1 2025, 18% PIF growth, 86% combined ratio. Building dedicated innovation function (Innovation Services) and investing in predictive analytics for claims processing and fraud detection.",
+      "source_url": "https://www.nasdaq.com/articles/tech-innovations-power-progressives-growth-auto-insurance",
+      "source_label": "Nasdaq"
+    },
+    {
+      "name": "GEICO",
+      "key_moves": "Radical tech turnaround under Todd Combs — cut workforce from 50K to 20K, gutted 600 legacy apps, repatriated cloud workloads, deployed AI for claims. Swung from $1.9B underwriting loss (2022) to $6.8B profit (2024). Opened Palo Alto AI/ML office. Selected Flutter for mobile app optimization. Engineering blog documents RAG and field-level encryption innovations.",
+      "source_url": "https://brk-b.com/geicos-ai-revolution-how-todd-combs-rebuilt-berkshires-crown-jewel_260327.html",
+      "source_label": "BRK-B.com"
+    },
+    {
+      "name": "Allstate Corporation",
+      "key_moves": "Multi-year 'Transformative Growth' plan to build low-cost digital insurer with broad distribution. Mobile app revamp with gas finder and data breach checker propelled to #2 in Corporate Insight benchmark. AI, telematics, and predictive analytics for underwriting and claims. $64.1B revenue (2024), 9% earned premium growth Q1 2025. Partnering with Google, AWS, Microsoft, BCG on tech initiatives.",
+      "source_url": "https://www.prnewswire.com/news-releases/state-farm-allstate-and-geico-provide-best-digital-experiences-among-pc-insurers-corporate-insight-research-finds-302255986.html",
+      "source_label": "PR Newswire / Corporate Insight"
+    }
+  ],
+  "industry_benchmarks": [
+    {
+      "benchmark": "P&C Insurance Digital Experience Benchmark (2024)",
+      "value": "State Farm ranked #1 out of 20 carriers; no insurer reached 'Leading' tier; 13 of 20 in 'Achieving' tier",
+      "source_url": "https://www.dig-in.com/news/state-farm-allstate-geico-top-digital-performers",
+      "source_label": "Digital Insurance / Corporate Insight"
+    },
+    {
+      "benchmark": "Digital Accessibility Issues per Page (2025)",
+      "value": "Average of 297 accessibility issues per page across 15,000 websites; 59% of financial services firms faced legal action in past 12 months",
+      "source_url": "https://www.audioeye.com/post/audioeye-releases-2025-digital-accessibility-index/",
+      "source_label": "AudioEye 2025 Digital Accessibility Index"
+    },
+    {
+      "benchmark": "Insurance Industry AI Maturity (2025)",
+      "value": "State Farm ranked 15th out of 30 largest insurers for AI maturity but #1 in AI patents filed",
+      "source_url": "https://www.ciodive.com/news/state-farm-insurance-chief-digital-information-officer-cio-ai/760037/",
+      "source_label": "CIO Dive / Evident Insights"
+    }
+  ]
+}

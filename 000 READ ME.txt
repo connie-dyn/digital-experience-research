@@ -1,0 +1,17 @@
+How to gather DEM data on your clients
+
+1) Download this folder.
+
+
+2) Choose an LLM (Copilot Claude Opus worked very well)
+3) Paste the "DEM Superprompt" text into your AI assistant and run it. The AI will now be trained.
+4) Next, run that superprompt by entering in:
+	“Run DEM analysis for [Client Name]”
+5) Save the JSON returned from Copilot as a .json file, then save it into a folder. Call it [Client Name].json, for example.
+
+
+6) Open a browser.
+7) Open a file ( ctrl + o ) the index.html file from your browser to get started.
+
+
+8) Follow the UI from there by selecting a folder

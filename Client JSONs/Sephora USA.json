@@ -1,0 +1,137 @@
+{
+  "client": "Sephora USA",
+  "dem_revenue_estimate": {
+    "primary_domain": "sephora.com",
+    "estimated_rum_only_annual_revenue": {
+      "low": 826000,
+      "high": 1376000,
+      "midpoint": 1101000
+    }
+  },
+  "applications": [
+    {
+      "name": "Sephora Website",
+      "type": "web",
+      "annual_rum_consuming_sessions": 366959000,
+      "priority_user_journeys": [
+        "Discover products via search, category browse, and editorial guides",
+        "Use Virtual Artist/try‑on experiences to preview shades and looks",
+        "Find exact matches with shade‑matching guidance and product comparisons",
+        "Add to cart, apply Beauty Insider rewards, and complete checkout",
+        "Buy Online, Pick Up In Store (BOPIS) or schedule delivery",
+        "Manage Beauty Insider (points, perks, samples, redemptions)",
+        "Track orders, manage returns, and request support",
+        "Find stores and services; view events and in‑store availability",
+        "Read and contribute ratings/reviews and community Q&A",
+        "Engage with clean/ingredient badges and sustainability filters"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "Extensive assortment and exclusive brands",
+          "Helpful loyalty benefits and offers",
+          "Virtual try‑on and shade guidance increase buying confidence",
+          "Smooth in‑site product discovery and content"
+        ],
+        "top_negative_themes": [
+          "Account/login friction for some users",
+          "Post‑purchase service and delivery issues",
+          "Occasional site or flow instability during peak periods",
+          "Stock visibility and availability mismatches"
+        ]
+      },
+      "competitive_observability_tools": [],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Sephora iOS App",
+      "type": "mobile",
+      "annual_rum_consuming_sessions": 0,
+      "priority_user_journeys": [
+        "Shop and reorder with saved preferences and payment",
+        "Access Beauty Insider perks, offers, and point redemptions",
+        "Use virtual try‑on and scan‑in‑store for ratings and details",
+        "Reserve for pickup or choose same‑day/ship‑to‑home",
+        "Chat with beauty advisors and receive personalized recs",
+        "Track orders, manage returns, and receive notifications",
+        "Manage wishlists and favorites",
+        "Find nearby stores and services"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "High app rating and smooth shopping flow",
+          "Loyalty integration and exclusive app offers",
+          "Fast access to product info and reviews"
+        ],
+        "top_negative_themes": [
+          "Intermittent sign‑in/lockout issues",
+          "Occasional freezes or UI regressions after updates",
+          "Feature discoverability for advanced tools"
+        ]
+      },
+      "competitive_observability_tools": [],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Sephora Android App",
+      "type": "mobile",
+      "annual_rum_consuming_sessions": 0,
+      "priority_user_journeys": [
+        "Shop full catalog with personalized offers",
+        "Enable BOPIS/curbside pickup and delivery options",
+        "Use virtual try‑on and barcode scan in store",
+        "Apply Beauty Insider rewards at checkout",
+        "Track orders and receive push notifications",
+        "Start live chat with beauty associates",
+        "Manage profiles, addresses, and payments",
+        "Create and manage lists for future purchases"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "Convenient shopping and rewards management",
+          "Helpful live chat and product discovery",
+          "Reliable order tracking and notifications"
+        ],
+        "top_negative_themes": [
+          "Sign‑in stability and session persistence",
+          "Occasional crashes or performance dips",
+          "Edge‑case bugs after updates"
+        ]
+      },
+      "competitive_observability_tools": [],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    }
+  ]
+}

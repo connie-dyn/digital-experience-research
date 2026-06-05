@@ -1,0 +1,150 @@
+{
+  "client": "Megacable (Telefonía por Cable S.A. de C.V.)",
+  "dem_revenue_estimate": {
+    "primary_domain": "megacable.com.mx",
+    "estimated_rum_only_annual_revenue": {
+      "low": 34000,
+      "high": 56000,
+      "midpoint": 45000
+    }
+  },
+  "applications": [
+    {
+      "name": "Megacable Website (megacable.com.mx)",
+      "type": "web",
+      "annual_rum_consuming_sessions": 14948640,
+      "priority_user_journeys": [
+        "Browse and purchase internet/TV/mobile bundles",
+        "Online bill payment and invoice download",
+        "Account login, profile, and service management",
+        "Upgrade, add‑ons, and contract changes",
+        "Coverage check and address qualification",
+        "Self‑service troubleshooting and speed test access",
+        "Request technical support or schedule visits",
+        "View promotions and limited‑time offers",
+        "Start/track customer service cases",
+        "Access loyalty or partner streaming add‑ons"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "Centralized account management and payments",
+          "Useful notifications and reminders",
+          "Clear package and add‑on catalog",
+          "Convenient online service changes",
+          "Localized Spanish UX for Mexico"
+        ],
+        "top_negative_themes": [
+          "Authentication and login friction",
+          "Occasional site or flow instability at peak times",
+          "Confusion around package changes and fees",
+          "Inconsistent handoff to customer support",
+          "Speed/coverage expectations vs reality"
+        ]
+      },
+      "competitive_observability_tools": [],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Megacable App (Android/iOS)",
+      "type": "mobile",
+      "annual_rum_consuming_sessions": 0,
+      "priority_user_journeys": [
+        "Pay bill with saved card or PayPal",
+        "View balance, due date, and invoices",
+        "Check internet speed and run diagnostics",
+        "Change plan or add services (mobile, streaming)",
+        "Get outage and appointment notifications",
+        "Chat with virtual assistant and open support tickets",
+        "Locate service centers and Wi‑Fi spots",
+        "Manage account profile and contacts",
+        "Review promotions and apply discounts"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "Fast payments and wallet convenience",
+          "Helpful notifications and reminders",
+          "Speed test and quick diagnostics",
+          "Single place to manage services",
+          "Periodic UX improvements"
+        ],
+        "top_negative_themes": [
+          "Frequent login/reset issues",
+          "App stability and crash reports",
+          "Support escalation challenges",
+          "Occasional billing confusion",
+          "Slow issue resolution for some users"
+        ]
+      },
+      "competitive_observability_tools": [],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": [],
+        "payments": ["PayPal"],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Xview / XVIEW+ (Entertainment)",
+      "type": "mobile",
+      "annual_rum_consuming_sessions": 0,
+      "priority_user_journeys": [
+        "Sign‑in and link subscription to streaming app",
+        "Watch live TV channels on mobile",
+        "Time‑shift controls: pause, restart, rewind live TV",
+        "Play on‑demand movies and series",
+        "Set and manage cloud DVR recordings",
+        "Resume playback across devices",
+        "Search and voice control in XVIEW+",
+        "Manage profiles and parental controls",
+        "Cast or mirror to TV (where supported)",
+        "Receive content and outage notifications"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "negative",
+        "top_positive_themes": [
+          "When stable, convenient live/VoD access",
+          "Time‑shift and recording capabilities",
+          "Unified content hub in XVIEW+",
+          "Cross‑device availability",
+          "4K/HD options in newer boxes"
+        ],
+        "top_negative_themes": [
+          "Login failures and frequent re‑authentication",
+          "App crashes/freezes and orientation bugs",
+          "Casting/Smart TV compatibility gaps",
+          "Limited or outdated content perception",
+          "Slow/ineffective support resolutions"
+        ]
+      },
+      "competitive_observability_tools": [],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    }
+  ]
+}

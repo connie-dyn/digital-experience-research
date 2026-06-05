@@ -1,0 +1,494 @@
+
+{
+  "client": "Centene Corporation",
+  "dem_revenue_estimate": {
+    "primary_domain": "centene.com",
+    "estimated_rum_only_annual_revenue": {
+      "low": 9000,
+      "high": 14000,
+      "midpoint": 11000
+    }
+  },
+  "applications": [
+    {
+      "name": "Centene Corporate",
+      "type": "web",
+      "domain_or_identifier": "centene.com",
+      "annual_rum_consuming_sessions": 3827961,
+      "priority_user_journeys": [
+        "Discover Centene brands and plan types by state",
+        "Navigate to member plan portals (Ambetter, Wellcare, Health Net, Fidelis)",
+        "Provider and broker information paths",
+        "Investor relations and corporate policies",
+        "Careers search and application"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "Clear segmentation of products by line of business",
+          "Strong corporate information architecture",
+          "Easy paths to plan sites and local presence"
+        ],
+        "top_negative_themes": [
+          "Occasional confusion due to many brand handoffs",
+          "Video/content errors reported intermittently",
+          "Multiple login surfaces create friction for some users"
+        ]
+      },
+      "competitive_observability_tools": [
+        "Dynatrace"
+      ],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Ambetter Health (Marketplace)",
+      "type": "web",
+      "domain_or_identifier": "ambetterhealth.com",
+      "annual_rum_consuming_sessions": 24389400,
+      "priority_user_journeys": [
+        "Shop plans and determine eligibility",
+        "Create account and enroll",
+        "Find in‑network providers",
+        "Check drug coverage and formularies",
+        "Make premium payments"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "Comprehensive plan education content",
+          "High mobile friendliness and clear calls to action",
+          "Broad state availability and tools"
+        ],
+        "top_negative_themes": [
+          "High seasonality leading to peak‑time slowdowns",
+          "SSO handoffs to identity providers can be confusing",
+          "Billing questions around premium payment timing"
+        ]
+      },
+      "competitive_observability_tools": [
+        "Dynatrace"
+      ],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Wellcare (Medicare)",
+      "type": "web",
+      "domain_or_identifier": "wellcare.com",
+      "annual_rum_consuming_sessions": 12922200,
+      "priority_user_journeys": [
+        "Shop Medicare Advantage and PDP plans",
+        "Search providers and pharmacies",
+        "Check drug coverage and tiers",
+        "Access member portal and ID cards",
+        "Claims and authorizations status"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "Deep plan information and PDP tools",
+          "Efficient provider search",
+          "Clear Medicare benefits explanations"
+        ],
+        "top_negative_themes": [
+          "Navigation depth can require many clicks",
+          "Transitions to external auth (EntryKeyID) add friction",
+          "Seasonal performance variability"
+        ]
+      },
+      "competitive_observability_tools": [
+        "Dynatrace"
+      ],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Health Net (CA)",
+      "type": "web",
+      "domain_or_identifier": "healthnet.com",
+      "annual_rum_consuming_sessions": 1827602,
+      "priority_user_journeys": [
+        "Member login and ID card view",
+        "Find a provider and urgent care",
+        "View benefits and deductibles",
+        "Pay premium and manage billing",
+        "Access plan documents"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "Concise member tools and ID card access",
+          "Useful provider search filters",
+          "Clear contact and support resources"
+        ],
+        "top_negative_themes": [
+          "Higher bounce on some informational pages",
+          "Legacy pages with inconsistent UX",
+          "Occasional redirect loops between subdomains"
+        ]
+      },
+      "competitive_observability_tools": [
+        "Dynatrace"
+      ],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Fidelis Care (NY)",
+      "type": "web",
+      "domain_or_identifier": "fideliscare.org",
+      "annual_rum_consuming_sessions": 6506432,
+      "priority_user_journeys": [
+        "Plan shopping (Medicaid, Essential Plan, QHP, Medicare)",
+        "Find a doctor and pay premium",
+        "Renew coverage",
+        "Access member portal and ID card",
+        "Community resources and events"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "Robust plan education and renewal guidance",
+          "Member portal pathways are prominent",
+          "Useful community resource hub"
+        ],
+        "top_negative_themes": [
+          "Traffic peaks around open enrollment can slow pages",
+          "Multiple external link handoffs (EntryKeyID, PaySpan)",
+          "Occasional login UX friction"
+        ]
+      },
+      "competitive_observability_tools": [
+        "Dynatrace"
+      ],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Sunshine Health (FL)",
+      "type": "web",
+      "domain_or_identifier": "sunshinehealth.com",
+      "annual_rum_consuming_sessions": 1405769,
+      "priority_user_journeys": [
+        "Member login and benefits access",
+        "Find providers and behavioral health resources",
+        "Ambetter (Marketplace) funnel entry",
+        "Children’s Medical Services plan info",
+        "Plan documents and contact channels"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "Clear segmentation of Medicaid, LTC, specialty plans",
+          "Mobile app callouts for on‑the‑go access",
+          "Strong local resources"
+        ],
+        "top_negative_themes": [
+          "Some users report difficulty with login routes",
+          "Multiple plan microsites increase cognitive load",
+          "Peak‑time slowness on eligibility checks"
+        ]
+      },
+      "competitive_observability_tools": [
+        "Dynatrace"
+      ],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Superior HealthPlan (TX)",
+      "type": "web",
+      "domain_or_identifier": "superiorhealthplan.com",
+      "annual_rum_consuming_sessions": 1582010,
+      "priority_user_journeys": [
+        "Member login and ID card retrieval",
+        "Find a provider and pharmacy",
+        "View benefits, claims and authorizations",
+        "Provider portal access and resources",
+        "Community news and alerts"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "Efficient benefits and provider tools",
+          "Clear news/alert center",
+          "Good provider portal engagement"
+        ],
+        "top_negative_themes": [
+          "Some external SSO steps create friction",
+          "Inconsistent experience between member and provider portals",
+          "Occasional content freshness issues"
+        ]
+      },
+      "competitive_observability_tools": [
+        "Dynatrace"
+      ],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Ambetter Member Portal",
+      "type": "web",
+      "domain_or_identifier": "member.ambetterhealth.com",
+      "annual_rum_consuming_sessions": 45404160,
+      "priority_user_journeys": [
+        "Login / MFA",
+        "View ID card and plan details",
+        "Pay premium and view history",
+        "Find care and schedule telehealth",
+        "Check claims and EOBs"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "positive",
+        "top_positive_themes": [
+          "Low bounce and strong engagement",
+          "Payment and ID card workflows are prominent",
+          "Useful care finder and telehealth access"
+        ],
+        "top_negative_themes": [
+          "Occasional session timeouts at peak",
+          "Some device‑specific UI issues",
+          "SSO redirects not always seamless"
+        ]
+      },
+      "competitive_observability_tools": [
+        "Dynatrace"
+      ],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Fidelis Member Portal",
+      "type": "web",
+      "domain_or_identifier": "members.fideliscare.org",
+      "annual_rum_consuming_sessions": 3392700,
+      "priority_user_journeys": [
+        "Member login and MFA",
+        "View ID card and benefits",
+        "Find a provider",
+        "Pay premium",
+        "Check claims status"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "Strong engagement and low bounce",
+          "Clear pathways to core tasks",
+          "Useful integrations (PaySpan, NY State of Health)"
+        ],
+        "top_negative_themes": [
+          "Multi‑system SSO steps add complexity",
+          "Occasional portal maintenance windows",
+          "Document retrieval UX can be improved"
+        ]
+      },
+      "competitive_observability_tools": [
+        "Dynatrace"
+      ],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Ambetter Health (Mobile)",
+      "type": "mobile",
+      "domain_or_identifier": "Android: com.centene.dxe.ambetter; iOS: Ambetter Health",
+      "annual_rum_consuming_sessions": 0,
+      "priority_user_journeys": [
+        "Mobile login and digital ID card",
+        "Find care and telehealth entry",
+        "Pay premium and manage billing",
+        "View benefits, deductible and OOP",
+        "Push notifications for reminders"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "positive",
+        "top_positive_themes": [
+          "Easy to use; clear navigation",
+          "Strong ID card and payments flows",
+          "Helpful notifications"
+        ],
+        "top_negative_themes": [
+          "Rewards/portal links sometimes require re‑auth",
+          "Feature parity lag vs. web for some tasks",
+          "Occasional bugs around updates"
+        ]
+      },
+      "competitive_observability_tools": [
+        "Dynatrace"
+      ],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Wellcare+ (Mobile)",
+      "type": "mobile",
+      "domain_or_identifier": "Android: com.wellcare.pdp; iOS: Wellcare+",
+      "annual_rum_consuming_sessions": 0,
+      "priority_user_journeys": [
+        "Mobile ID card for Medicare/PDP",
+        "Find a provider and pharmacy",
+        "View claims and drug coverage",
+        "Plan documents and benefits",
+        "Notifications and support"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "negative",
+        "top_positive_themes": [
+          "Convenient ID card access",
+          "Simple provider/pharmacy search when available",
+          "Clear positioning for members"
+        ],
+        "top_negative_themes": [
+          "Stability and performance issues",
+          "Login/2FA friction and retirement notice",
+          "Limited features vs. member portal"
+        ]
+      },
+      "competitive_observability_tools": [
+        "Dynatrace"
+      ],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    },
+    {
+      "name": "My Health Net CA (Mobile)",
+      "type": "mobile",
+      "domain_or_identifier": "Android: com.centene.hnet",
+      "annual_rum_consuming_sessions": 0,
+      "priority_user_journeys": [
+        "Login and digital ID card",
+        "Provider contact lookup",
+        "Premium payment",
+        "Benefits and alerts",
+        "Migration path to Ambetter Health app"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "negative",
+        "top_positive_themes": [
+          "Quick ID card access",
+          "Basic payments and contact tools",
+          "Spanish registration enabled"
+        ],
+        "top_negative_themes": [
+          "Low app ratings and UX polish concerns",
+          "Limited functionality vs. web",
+          "Transition messaging adds user confusion"
+        ]
+      },
+      "competitive_observability_tools": [
+        "Dynatrace"
+      ],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,953 @@
+{
+  "report_metadata": {
+    "client_name": "The Church of Jesus Christ of Latter-day Saints",
+    "date_generated": "2026-05-11",
+    "industry": "Religious / Non-Profit",
+    "hq_location": "Salt Lake City, UT, United States",
+    "employees": "10,001+",
+    "annual_revenue": "Non-profit (estimated >$7B annual tithing revenue; total assets estimated >$100B per public reporting)",
+    "leadership": [
+      {
+        "role": "President of the Church (18th)",
+        "name": "Dallin H. Oaks",
+        "linkedin": null
+      },
+      {
+        "role": "First Counselor in the First Presidency",
+        "name": "Henry B. Eyring",
+        "linkedin": null
+      },
+      {
+        "role": "Second Counselor in the First Presidency",
+        "name": "D. Todd Christofferson",
+        "linkedin": null
+      },
+      {
+        "role": "Chief Information Officer & Managing Director",
+        "name": "Jason D. Durrant",
+        "linkedin": null
+      },
+      {
+        "role": "Presiding Bishop",
+        "name": "W. Christopher Waddell",
+        "linkedin": null
+      },
+      {
+        "role": "Apostle — AI & Technology Advocate",
+        "name": "Gerrit W. Gong",
+        "linkedin": null
+      }
+    ],
+    "ticker": null,
+    "market_cap": null,
+    "key_digital_properties": [
+      "churchofjesuschrist.org",
+      "familysearch.org",
+      "justserve.org",
+      "comeuntochrist.org",
+      "Gospel Library (iOS / Android)",
+      "FamilySearch Tree (iOS / Android)",
+      "Member Tools (iOS / Android)",
+      "Gospel Stream (iOS / Android / Apple TV / Roku)",
+      "Gospel Living (iOS / Android)",
+      "Gospel for Kids (iOS / Android)",
+      "The Book of Mormon (iOS / Android)",
+      "Sacred Music (iOS / Android)",
+      "Temple Square (iOS / Android)"
+    ]
+  },
+  "executive_summary": "The Church of Jesus Christ of Latter-day Saints operates one of the most extensive digital ecosystems in the non-profit and religious sector, spanning a primary website drawing ~39M monthly visits, FamilySearch.org at ~29M monthly visits, a volunteer platform (JustServe), and a portfolio of 10+ mobile apps with over 10M combined downloads on Gospel Library alone. The Church's CIO, Jason D. Durrant, has publicly championed technology modernization—unifying operations on Microsoft Dynamics 365, deploying AI-powered search in Gospel Library, and publishing formal AI Guiding Principles. Competitive observability tooling is already in place (Dynatrace is deployed), but significant DEM expansion headroom exists: key user actions, business events, conversion goals, and session replay remain unconfigured on the highest-traffic properties, and FamilySearch Mobile RUM use cases are actively under discussion. With an estimated 543M+ annual RUM-consuming web sessions, the annualized RUM revenue opportunity ranges from $1.2M to $2.0M.",
+  "dem_revenue_estimate": {
+    "primary_domain": "churchofjesuschrist.org",
+    "total_rum_consuming_sessions": 543597687,
+    "estimated_rum_only_annual_revenue": {
+      "low": 1223000,
+      "midpoint": 1631000,
+      "high": 2038000
+    },
+    "pricing_model": {
+      "low_price_per_session": 0.00225,
+      "mid_price_per_session": 0.003,
+      "high_price_per_session": 0.00375
+    }
+  },
+  "applications": [
+    {
+      "name": "ChurchofJesusChrist.org",
+      "type": "web",
+      "domain": "churchofjesuschrist.org",
+      "monthly_visits": 39100000,
+      "annual_visits": 469200000,
+      "bounce_rate": 0.4048,
+      "rum_consuming_sessions": 279267840,
+      "priority_user_journeys": [
+        "Homepage → Learn about the Church → Request missionary visit / free Book of Mormon",
+        "Sign in → Gospel Library online → Scripture study & Come Follow Me lesson access",
+        "General Conference → Live broadcast streaming → Talk search & sharing",
+        "Temple → Find nearest temple → Make a reservation",
+        "Family History → Connect to FamilySearch → Start family tree",
+        "Newsroom → Read latest Church news and press releases",
+        "Callings → Access personalized calling training resources",
+        "Volunteer and Serve → Browse service opportunities",
+        "Donations → Sign in → Submit tithing and offerings online",
+        "Come Follow Me → Access weekly curriculum for personal and class study"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "positive",
+        "top_positive_themes": [
+          "Comprehensive gospel resource library with 100+ languages",
+          "Clean, well-organized navigation for scriptures and conference talks",
+          "Free streaming of General Conference and devotionals",
+          "Useful temple reservation and meetinghouse finder tools"
+        ],
+        "top_negative_themes": [
+          "Occasional login and session management issues",
+          "Complex navigation for new users unfamiliar with Church terminology",
+          "Mobile web experience sometimes slow or unresponsive"
+        ]
+      },
+      "competitive_observability_tools": [
+        "Dynatrace (deployed — RUM enabled at 40% capture, browser monitors active)"
+      ],
+      "third_party_services": {
+        "analytics": ["Google Analytics", "Adobe Analytics"],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": ["Akamai", "Cloudflare"],
+        "marketing": ["Google Tag Manager"],
+        "social": ["Facebook SDK"],
+        "video": ["Brightcove", "YouTube Embed"],
+        "performance": [],
+        "other": ["OneTrust (consent management)", "Qualtrics"]
+      }
+    },
+    {
+      "name": "FamilySearch.org",
+      "type": "web",
+      "domain": "familysearch.org",
+      "monthly_visits": 29100000,
+      "annual_visits": 349200000,
+      "bounce_rate": 0.2465,
+      "rum_consuming_sessions": 263122200,
+      "priority_user_journeys": [
+        "Homepage → Search historical records → View record details → Attach to ancestor",
+        "Sign in → Family Tree → Browse pedigree → Add/edit ancestor details",
+        "Full-Text Search → AI-powered handwriting search → Discover new records",
+        "Memories → Upload photos/stories/audio → Attach to ancestor profiles",
+        "Get Involved → Volunteer indexing → Review/transcribe historical documents",
+        "Discovery experiences → Surnames / Compare-a-Face / Ancestor Search",
+        "Research Wiki → Browse country-specific research guides",
+        "RootsTech → Register → Watch live/on-demand sessions"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "positive",
+        "top_positive_themes": [
+          "World's largest free genealogy database with 22.7B+ searchable names",
+          "Full-Text Search AI feature is a 'game changer' for researchers",
+          "Community collaboration on shared family tree",
+          "Completely free with no ads or paywalls",
+          "Excellent mobile app (4.8 stars, 476K+ ratings on iOS)"
+        ],
+        "top_negative_themes": [
+          "Incorrect user merges on shared tree can frustrate experienced researchers",
+          "Occasional slow load times when searching large record collections",
+          "Some international record collections remain incomplete"
+        ]
+      },
+      "competitive_observability_tools": [
+        "Dynatrace (deployment status under active discussion for RUM expansion)"
+      ],
+      "third_party_services": {
+        "analytics": ["Google Analytics"],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": ["Akamai"],
+        "marketing": ["Google Tag Manager"],
+        "social": [],
+        "video": ["YouTube Embed"],
+        "performance": [],
+        "other": ["Qualtrics"]
+      }
+    },
+    {
+      "name": "JustServe.org",
+      "type": "web",
+      "domain": "justserve.org",
+      "monthly_visits": 181100,
+      "annual_visits": 2173200,
+      "bounce_rate": 0.4443,
+      "rum_consuming_sessions": 1207647,
+      "priority_user_journeys": [
+        "Homepage → Search volunteer opportunities by location → View details → Sign up",
+        "Create account → Set volunteer preferences → Receive notifications",
+        "Organization sign-up → Post volunteer project → Manage volunteers",
+        "Browse remote/virtual volunteer opportunities → Sign up",
+        "Disaster relief page → Find local relief projects → Register"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "Easy way to find local volunteer opportunities",
+          "Connects community organizations with willing volunteers",
+          "Clean interface and geolocation-based search"
+        ],
+        "top_negative_themes": [
+          "Limited number of active postings in some regions",
+          "Notification system could be improved",
+          "Mobile experience needs refinement"
+        ]
+      },
+      "competitive_observability_tools": [
+        "Dynatrace (deployed — RUM enabled at 60% capture, Session Replay at 35%, browser monitors active)"
+      ],
+      "third_party_services": {
+        "analytics": ["Google Analytics"],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": ["Cloudflare"],
+        "marketing": ["Google Tag Manager"],
+        "social": ["Facebook SDK"],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    },
+    {
+      "name": "ComeUntoChrist.org",
+      "type": "web",
+      "domain": "comeuntochrist.org",
+      "monthly_visits": null,
+      "annual_visits": null,
+      "bounce_rate": null,
+      "rum_consuming_sessions": null,
+      "priority_user_journeys": [
+        "Homepage → Learn about beliefs → Chat with a member or missionary",
+        "Find a meetinghouse → View service times → Get directions",
+        "Request a free Book of Mormon → Enter mailing info → Confirmation",
+        "Watch inspirational videos → Share on social media"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "positive",
+        "top_positive_themes": [
+          "Welcoming tone for non-members exploring the faith",
+          "Live chat feature connects users with real members"
+        ],
+        "top_negative_themes": [
+          "Limited depth of content compared to main church site"
+        ]
+      },
+      "competitive_observability_tools": [],
+      "third_party_services": {
+        "analytics": ["Google Analytics"],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": ["Akamai"],
+        "marketing": ["Google Tag Manager", "Meta Pixel"],
+        "social": ["Facebook SDK"],
+        "video": ["YouTube Embed"],
+        "performance": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Gospel Library",
+      "type": "mobile",
+      "domain": "org.lds.ldssa (Android) / id598329798 (iOS)",
+      "monthly_visits": null,
+      "annual_visits": null,
+      "bounce_rate": null,
+      "rum_consuming_sessions": null,
+      "priority_user_journeys": [
+        "Open app → Study scriptures → Highlight & annotate → Sync notes",
+        "Search General Conference talks → Listen to audio → Add to notebook",
+        "Come Follow Me → Access weekly lesson → Study supplemental materials",
+        "AI-powered Handbook search → Ask policy question → Get instant answer",
+        "Music → Browse hymns → Play audio or view sheet music → Accompanist mode",
+        "Download content for offline use → Study in areas with limited connectivity"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "positive",
+        "top_positive_themes": [
+          "Comprehensive scripture and conference talk library",
+          "Excellent highlighting, annotation, and notebook features",
+          "Available in 100+ languages",
+          "AI-powered General Handbook search assistant (new 2025)"
+        ],
+        "top_negative_themes": [
+          "Audio reader glitches reported on some devices",
+          "Sync issues between devices occasionally",
+          "Large download size for offline content"
+        ]
+      },
+      "competitive_observability_tools": [],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    },
+    {
+      "name": "FamilySearch Tree",
+      "type": "mobile",
+      "domain": "org.familysearch.mobile (Android) / id885982973 (iOS)",
+      "monthly_visits": null,
+      "annual_visits": null,
+      "bounce_rate": null,
+      "rum_consuming_sessions": null,
+      "priority_user_journeys": [
+        "Open app → Browse pedigree chart → Discover new ancestors",
+        "Search historical records → Attach to family tree",
+        "Upload family photos and stories → Share with relatives",
+        "View record hints → Confirm or dismiss → Extend tree",
+        "Explore heritage maps → See ancestor life events by location"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "positive",
+        "top_positive_themes": [
+          "World's largest free family tree with 1.8B+ people",
+          "Intuitive mobile experience for genealogy on the go",
+          "Excellent community collaboration features",
+          "Completely free with no ads"
+        ],
+        "top_negative_themes": [
+          "Incorrect merges by other users can overwrite research",
+          "Some features slower on older devices",
+          "Search results sometimes return irrelevant matches"
+        ]
+      },
+      "competitive_observability_tools": [],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Member Tools",
+      "type": "mobile",
+      "domain": "id391093033 (iOS)",
+      "monthly_visits": null,
+      "annual_visits": null,
+      "bounce_rate": null,
+      "rum_consuming_sessions": null,
+      "priority_user_journeys": [
+        "Open app → View ward directory → Contact members",
+        "Access calendar → View upcoming ward events",
+        "Leaders → View reports → Record attendance and ministering interviews",
+        "Temple recommend → Mobile temple recommend (new 2025)",
+        "Finance → Submit payment requests"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "Convenient access to ward directory and contact info",
+          "Mobile temple recommend is a highly requested feature"
+        ],
+        "top_negative_themes": [
+          "Buggy and unreliable sync functionality",
+          "Data does not refresh often enough",
+          "UI is unintuitive for many users (3.1 stars on iOS)"
+        ]
+      },
+      "competitive_observability_tools": [],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Gospel Stream",
+      "type": "mobile",
+      "domain": "id1610585701 (iOS)",
+      "monthly_visits": null,
+      "annual_visits": null,
+      "bounce_rate": null,
+      "rum_consuming_sessions": null,
+      "priority_user_journeys": [
+        "Open app → Watch live General Conference broadcast",
+        "Browse on-demand inspirational videos → Share",
+        "Receive push notification → Join live devotional stream"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "One-stop streaming for Church broadcasts",
+          "Ad-free viewing experience"
+        ],
+        "top_negative_themes": [
+          "Limited content compared to predecessor (Mormon/Saints Channel)",
+          "No personalization or 'continue watching' feature",
+          "Low video quality reported by some users"
+        ]
+      },
+      "competitive_observability_tools": [],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    }
+  ],
+  "pillars": {
+    "leadership_strategic_signals": [
+      {
+        "id": "LS-001",
+        "app_ref": null,
+        "type": "executive_quote",
+        "headline": "CIO Jason Durrant credits Microsoft platform for reducing technical debt and strengthening security",
+        "detail": "In a published Microsoft customer story, CIO Jason D. Durrant stated: 'Leveraging Microsoft platforms to support Church members, leaders, and missionaries has significantly reduced technical debt, strengthened information security, and made us more responsive to our internal partners' evolving global business needs.' The Church unified missionary support, print/apparel manufacturing, and order management on Dynamics 365, processing 60,000–80,000 orders and 6,000–7,000 missionary travel bookings monthly.",
+        "source_name": "Microsoft Customer Stories",
+        "source_url": "https://www.microsoft.com/en/customers/story/26230-the-church-of-jesus-christ-of-latter-day-saints-dynamics-365-finance",
+        "source_date": "2026-03-24",
+        "speaker_or_author": "Jason D. Durrant",
+        "speaker_title": "Chief Information Officer, The Church of Jesus Christ of Latter-day Saints",
+        "monetary_impact": null,
+        "tags": ["digital_transformation", "Microsoft_Dynamics_365", "technical_debt", "security"]
+      },
+      {
+        "id": "LS-002",
+        "app_ref": null,
+        "type": "keynote",
+        "headline": "Apostle Gerrit W. Gong delivers impassioned speech on AI future at Organized Intelligence conference",
+        "detail": "On November 5, 2025, Elder Gerrit W. Gong—one of the Quorum of the Twelve Apostles, a former State Department official and Oxford-trained Rhodes Scholar—delivered a keynote at the Organized Intelligence conference in Salt Lake City, stating: 'Man can create AI, but AI cannot create God.' The conference advanced Latter-day Saint perspectives on responsible AI development, regulation, and ethical guardrails.",
+        "source_name": "POLITICO",
+        "source_url": "https://www.politico.com/news/magazine/2026/03/13/utah-lds-church-ai-big-tech-trump-00823634",
+        "source_date": "2026-03-13",
+        "speaker_or_author": "Gerrit W. Gong",
+        "speaker_title": "Member, Quorum of the Twelve Apostles",
+        "monetary_impact": null,
+        "tags": ["AI", "ethics", "responsible_technology", "keynote"]
+      },
+      {
+        "id": "LS-003",
+        "app_ref": null,
+        "type": "press_release",
+        "headline": "Church publishes formal AI Guiding Principles for responsible use",
+        "detail": "The Church published comprehensive 'Principles for Church Use of Artificial Intelligence' (updated Feb 19, 2026), establishing four pillars: Spiritual Connection (AI supports, not supplants, the relationship between God and His children), Transparency (people will know when they interact with AI), Privacy & Security (safeguarding sacred and personal information), and Accountability (regular testing and review of AI outputs). All public-facing AI use cases are subject to review by an AI working group.",
+        "source_name": "ChurchofJesusChrist.org",
+        "source_url": "https://www.churchofjesuschrist.org/learn/artificial-intelligence?lang=eng",
+        "source_date": "2026-02-19",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["AI", "governance", "policy", "digital_transformation"]
+      },
+      {
+        "id": "LS-004",
+        "app_ref": null,
+        "type": "press_release",
+        "headline": "Church app ecosystem receives AI-powered features and major updates in 2025",
+        "detail": "A Church Newsroom article (Dec 29, 2025) detailed powerful 2025 updates including: AI-powered General Handbook search assistant in Gospel Library, mobile temple recommends in Member Tools, group Family Tree in FamilySearch, predictive search, album-level music playback, and iOS 26 Liquid Glass UI update. These investments demonstrate continuous digital product innovation across the entire app portfolio.",
+        "source_name": "Church Newsroom",
+        "source_url": "https://newsroom.churchofjesuschrist.org/article/popular-church-apps-received-several-highly-requested-features-in-2025",
+        "source_date": "2025-12-29",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["mobile_apps", "AI", "product_innovation", "Gospel_Library"]
+      }
+    ],
+    "digital_reputation_user_sentiment": [
+      {
+        "id": "DR-001",
+        "app_ref": "Gospel Library",
+        "type": "user_review",
+        "headline": "Gospel Library maintains strong ratings across all platforms (4.4–4.7 stars)",
+        "detail": "Gospel Library has 226,553 reviews at 4.66 stars on Google Play (10M+ downloads), 13K ratings at 4.4 stars on the Apple App Store, and 3,559 reviews at 4.74 stars on the Microsoft Store. Users praise the comprehensive scripture library, highlighting/annotation features, and 100+ language support. Negative reviews cite occasional audio reader glitches and sync issues between devices.",
+        "source_name": "Google Play / Apple App Store",
+        "source_url": "https://play.google.com/store/apps/details/Gospel_Library?id=org.lds.ldssa&hl=en_US",
+        "source_date": "2026-05-08",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["app_ratings", "user_sentiment", "mobile"]
+      },
+      {
+        "id": "DR-002",
+        "app_ref": "FamilySearch Tree",
+        "type": "user_review",
+        "headline": "FamilySearch Tree app achieves 4.8 stars with 476K+ ratings on iOS",
+        "detail": "FamilySearch Tree has 476,695 ratings at 4.8 stars on the Apple App Store and 52,543 ratings at 4.43 stars on Google Play. Users describe it as 'the best app I've probably ever used' and praise the free, ad-free experience. Negative feedback centers on incorrect merges by other users in the shared tree and occasional performance issues with large record searches.",
+        "source_name": "Apple App Store",
+        "source_url": "https://apps.apple.com/us/app/familysearch-tree/id885982973",
+        "source_date": "2026-04-25",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["app_ratings", "user_sentiment", "genealogy"]
+      },
+      {
+        "id": "DR-003",
+        "app_ref": "Member Tools",
+        "type": "user_review",
+        "headline": "Member Tools app receives lowest rating in portfolio (3.1 stars) due to sync and UX issues",
+        "detail": "Member Tools has 6,100 ratings at just 3.1 stars on iOS. Users report 'buggy' sync functionality, data not refreshing often enough, and an unintuitive interface. One representative review states: 'The information doesn't sync often enough despite my best efforts to push the sync button, so it often isn't very helpful.' This app represents a clear DEM opportunity for session replay and error analysis.",
+        "source_name": "Apple App Store",
+        "source_url": "https://apps.apple.com/us/app/member-tools/id391093033",
+        "source_date": "2026-05-01",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["app_ratings", "negative_sentiment", "mobile", "UX_issues"]
+      },
+      {
+        "id": "DR-004",
+        "app_ref": "FamilySearch.org",
+        "type": "award",
+        "headline": "FamilySearch ranked #1 Best Genealogy Service for 2026",
+        "detail": "Top Consumer Reviews ranked FamilySearch as the #1 Best Genealogy Service for 2026 with an 'Excellent' 5.0 rating, citing 12.19 billion searchable names, free access, community family trees, and free online consultations with experienced genealogists.",
+        "source_name": "Top Consumer Reviews",
+        "source_url": "https://www.topconsumerreviews.com/best-genealogy-services/reviews/family-search.php",
+        "source_date": "2026-05-10",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["award", "genealogy", "recognition"]
+      }
+    ],
+    "financial_earnings_signals": [
+      {
+        "id": "FE-001",
+        "app_ref": null,
+        "type": "press_release",
+        "headline": "Church membership surpasses 17.88M with convert baptisms up 25% YoY",
+        "detail": "The 2025 annual statistical report shows worldwide membership of 17,887,212 as of Dec. 31, 2025, with 385,490 convert baptisms—an increase of nearly 25% year-over-year. The Church also reported 32,046 congregations (up 370), 3,695 stakes (up 87), 78,596 full-time missionaries (up 4,469), and 204 temples in operation. This accelerating growth directly increases demand on all digital properties.",
+        "source_name": "Deseret News",
+        "source_url": "https://www.deseret.com/faith/2026/04/04/latter-day-saint-membership-passed-1788-million-in-2025-as-churchs-growth-accelerates/",
+        "source_date": "2026-04-04",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": "385,490 convert baptisms (+25% YoY); net membership increase of 377,431",
+        "tags": ["growth", "membership", "digital_demand"]
+      },
+      {
+        "id": "FE-002",
+        "app_ref": "FamilySearch.org",
+        "type": "press_release",
+        "headline": "FamilySearch received 297 million visits in 2025",
+        "detail": "FamilySearch's Year in Review reported 297 million website visits in 2025, with 2.2 billion new searchable names added (totaling 22.7 billion), and the Family Tree growing by 163 million people to 1.8 billion total. RootsTech 2025 saw its highest participation levels ever. The Church continues to invest heavily in digitization, AI-powered full-text search, and mobile app enhancements.",
+        "source_name": "FamilySearch Blog",
+        "source_url": "https://www.familysearch.org/en/blog/familysearch-year-in-review-2025",
+        "source_date": "2026-01-07",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": "297M annual visits; 2.2B new searchable records added",
+        "tags": ["FamilySearch", "traffic", "digital_investment"]
+      },
+      {
+        "id": "FE-003",
+        "app_ref": null,
+        "type": "press_release",
+        "headline": "Church processes 60,000–80,000 orders monthly through Dynamics 365",
+        "detail": "The Microsoft customer story reveals that the Church's Dynamics 365 deployment supports 60,000–80,000 monthly orders and 6,000–7,000 missionary travel bookings, including a peak of 50,000+ checkouts in a single day during global launches. This transaction volume demonstrates the scale of the Church's digital commerce operations.",
+        "source_name": "Microsoft Customer Stories",
+        "source_url": "https://www.microsoft.com/en/customers/story/26230-the-church-of-jesus-christ-of-latter-day-saints-dynamics-365-finance",
+        "source_date": "2026-03-24",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": "60K–80K monthly orders; 50K+ peak daily checkouts",
+        "tags": ["ecommerce", "Dynamics_365", "transaction_volume"]
+      }
+    ],
+    "technology_talent_investment": [
+      {
+        "id": "TT-001",
+        "app_ref": null,
+        "type": "vendor_announcement",
+        "headline": "Church is an existing Dynatrace customer with active RUM, Synthetics, and AppSec deployments",
+        "detail": "The Church has been a Dynatrace customer since at least February 2022 (Master Subscription Agreement). Dynatrace RUM is enabled on churchofjesuschrist.org (40% capture rate) and justserve.org (60% capture rate, with Session Replay at 35%). Browser monitors are active. Active discussions are underway for FamilySearch RUM expansion (both web and mobile). The account team is also working on Logs and AppSec use cases.",
+        "source_name": "Dynatrace Internal",
+        "source_url": null,
+        "source_date": "2026-01-15",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["Dynatrace", "RUM", "observability", "existing_customer"]
+      },
+      {
+        "id": "TT-002",
+        "app_ref": null,
+        "type": "tech_blog",
+        "headline": "Church IT interns using Dynatrace, Azure DevOps, ServiceNow, and Qualys in enterprise DevOps workflows",
+        "detail": "A LinkedIn profile of a Church IT Systems Engineering Intern reveals hands-on use of Dynatrace (dashboards, alerts, workflows), Azure DevOps (YAML pipelines), ServiceNow (ticketing), and Qualys (vulnerability remediation) to support a 'large-scale enterprise education ecosystem' spanning Seminaries & Institutes, BYU campuses, and BYU-Pathway. The intern built internal DevOps tools for pipeline visibility and stale pipeline detection.",
+        "source_name": "LinkedIn",
+        "source_url": "https://www.linkedin.com/in/trevor-lind-85a29636a",
+        "source_date": "2026-05-10",
+        "speaker_or_author": "Trevor Lind",
+        "speaker_title": "IT System Engineering Intern",
+        "monetary_impact": null,
+        "tags": ["Dynatrace", "Azure_DevOps", "ServiceNow", "Qualys", "DevOps"]
+      },
+      {
+        "id": "TT-003",
+        "app_ref": null,
+        "type": "vendor_announcement",
+        "headline": "Church deploys Microsoft Dynamics 365 across Finance, Supply Chain, Commerce, Sales, and Customer Service",
+        "detail": "The Church unified key operational processes on the Microsoft Dynamics 365 platform, encompassing Finance, Supply Chain Management, Commerce, Sales, Retail, and Customer Service. This represents a major enterprise technology investment supporting missionary operations, humanitarian distribution, retail operations, and global launches at scale.",
+        "source_name": "Microsoft Customer Stories",
+        "source_url": "https://www.microsoft.com/en/customers/story/26230-the-church-of-jesus-christ-of-latter-day-saints-dynamics-365-finance",
+        "source_date": "2026-03-24",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["Microsoft", "Dynamics_365", "ERP", "digital_transformation"]
+      },
+      {
+        "id": "TT-004",
+        "app_ref": "Gospel Library",
+        "type": "tech_blog",
+        "headline": "Church deploys AI-powered search assistant in Gospel Library for General Handbook queries",
+        "detail": "In 2025, the Church added an AI-powered search assistant to Gospel Library that provides instant answers to policy and procedural questions from the General Handbook. This is one of the first public-facing AI deployments by the Church and demonstrates willingness to integrate emerging technology into member-facing products. Additional AI features include predictive search and FamilySearch Full-Text Search for handwritten historical documents.",
+        "source_name": "Church Newsroom",
+        "source_url": "https://newsroom.churchofjesuschrist.org/article/popular-church-apps-received-several-highly-requested-features-in-2025",
+        "source_date": "2025-12-29",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["AI", "Gospel_Library", "product_innovation"]
+      }
+    ],
+    "transformation_strategic_initiatives": [
+      {
+        "id": "TS-001",
+        "app_ref": null,
+        "type": "cloud_migration",
+        "headline": "Church leverages AWS for cloud infrastructure (billing previously through AWS Marketplace)",
+        "detail": "Dynatrace order forms show the Church initially billed through Amazon Web Services, Inc. (AWS) before transitioning to direct billing, indicating significant AWS cloud infrastructure usage. The Lambda preview feedback further confirms the Church's use of AWS Lambda for serverless workloads, though memory overhead issues limited initial adoption of Dynatrace Lambda layers.",
+        "source_name": "Dynatrace Internal Order Forms",
+        "source_url": null,
+        "source_date": "2024-10-24",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["AWS", "cloud", "serverless", "Lambda"]
+      },
+      {
+        "id": "TS-002",
+        "app_ref": null,
+        "type": "product_launch",
+        "headline": "FamilySearch launches AI-powered Full-Text Search for handwritten historical documents",
+        "detail": "FamilySearch's Full-Text Search, fully released from FamilySearch Labs in 2025, uses AI to make handwriting in digital images of historical genealogical records searchable as if they had been indexed. This breakthrough tool is described as a 'game-changer' by researchers and represents one of the Church's most significant digital product launches, with plans to add more collections and languages in 2026.",
+        "source_name": "FamilySearch Blog",
+        "source_url": "https://www.familysearch.org/en/blog/familysearch-year-in-review-2025",
+        "source_date": "2026-01-07",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["AI", "FamilySearch", "product_launch", "handwriting_recognition"]
+      },
+      {
+        "id": "TS-003",
+        "app_ref": null,
+        "type": "org_change",
+        "headline": "Dallin H. Oaks becomes 18th Church President; new First Presidency formed",
+        "detail": "Following the passing of President Russell M. Nelson on Sept. 27, 2025, Dallin H. Oaks was ordained as the 18th President of the Church on Oct. 14, 2025, with Henry B. Eyring (First Counselor) and D. Todd Christofferson (Second Counselor). This leadership transition at the top of a 17.9M-member global organization presents an opportunity to align DEM strategy with any new digital priorities.",
+        "source_name": "Church Newsroom",
+        "source_url": "https://newsroom.churchofjesuschrist.org/article/president-oaks-new-first-presidency",
+        "source_date": "2025-10-14",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["leadership_change", "First_Presidency"]
+      },
+      {
+        "id": "TS-004",
+        "app_ref": null,
+        "type": "product_launch",
+        "headline": "Salt Lake Temple renovation nears completion with new Visitors' Center opening May 2026",
+        "detail": "The Salt Lake Temple Celebration is planned for April 2027–October 2027, with a new Temple Square Visitors' Center opening to the public May 18, 2026. This landmark event will drive massive traffic to churchofjesuschrist.org for temple reservations, visitor information, and live broadcasts, creating peak demand for digital experience monitoring.",
+        "source_name": "Church Newsroom",
+        "source_url": "https://newsroom.churchofjesuschrist.org/",
+        "source_date": "2026-05-04",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["Salt_Lake_Temple", "traffic_surge", "event"]
+      }
+    ],
+    "industry_competitive_pressure": [
+      {
+        "id": "IC-001",
+        "app_ref": "FamilySearch.org",
+        "type": "competitor_dx_investment",
+        "headline": "Ancestry.com dominates genealogy market with massive traffic and premium digital experience",
+        "detail": "Ancestry.com, FamilySearch's primary commercial competitor, draws significantly higher traffic and invests heavily in digital experience including AI-powered DNA matching, mobile app enhancements, and premium subscription features. While FamilySearch is free, Ancestry's commercial investment in UX/performance creates a benchmark that Church members and users compare against.",
+        "source_name": "SimilarWeb",
+        "source_url": "https://www.similarweb.com/website/familysearch.org/",
+        "source_date": "2026-04-08",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["competitor", "Ancestry", "genealogy", "digital_experience"]
+      },
+      {
+        "id": "IC-002",
+        "app_ref": null,
+        "type": "competitor_move",
+        "headline": "Competing faith organizations invest in digital-first engagement platforms",
+        "detail": "Major faith organizations including JW.org (Jehovah's Witnesses, 128M monthly visits per SimilarWeb) and Bible.com (YouVersion, 37.2M monthly visits) have invested heavily in mobile-first, AI-powered digital experiences. JW.org in particular exceeds churchofjesuschrist.org traffic by 3x, demonstrating that faith-based organizations can achieve massive digital scale. The competitive pressure to deliver seamless, performant digital experiences is intensifying.",
+        "source_name": "SimilarWeb",
+        "source_url": "https://www.similarweb.com/website/churchofjesuschrist.org/",
+        "source_date": "2025-10-15",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["competitor", "JW.org", "Bible.com", "faith_digital"]
+      },
+      {
+        "id": "IC-003",
+        "app_ref": null,
+        "type": "market_trend",
+        "headline": "AI Overviews and zero-click search threaten organic traffic to faith and reference sites",
+        "detail": "A 2025 analysis shows 60% of Google searches now end without a click (up from 58% in 2024), with AI Overviews appearing for 13%+ of queries and reducing CTR by 47%. This 'Great Decoupling' directly threatens traffic to faith-based and reference websites like churchofjesuschrist.org, making it critical to maximize the value of every session that does reach the site through deep DEM instrumentation.",
+        "source_name": "The Digital Bloom",
+        "source_url": "https://thedigitalbloom.com/learn/2025-organic-traffic-crisis-analysis-report/",
+        "source_date": "2025-10-30",
+        "speaker_or_author": "Vlad Kuriatnyk",
+        "speaker_title": "CMO, The Digital Bloom",
+        "monetary_impact": null,
+        "tags": ["AI_overviews", "zero_click", "organic_traffic", "market_trend"]
+      },
+      {
+        "id": "IC-004",
+        "app_ref": null,
+        "type": "regulatory",
+        "headline": "Utah leads aggressive tech regulation — AI, social media, and data privacy",
+        "detail": "Utah (the Church's home state) has emerged as one of the most aggressive US states in regulating technology companies, with new restrictions on social media, prediction markets, and AI. Governor Spencer Cox and the Utah Legislature have drawn attention from Big Tech and their lawyers. The Church itself is engaging proactively with AI governance through the Organized Intelligence initiative, signaling alignment with responsible technology practices.",
+        "source_name": "POLITICO",
+        "source_url": "https://www.politico.com/news/magazine/2026/03/13/utah-lds-church-ai-big-tech-trump-00823634",
+        "source_date": "2026-03-13",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["regulation", "Utah", "AI_governance", "data_privacy"]
+      }
+    ]
+  },
+  "financial_signals_table": [
+    {
+      "metric": "Worldwide Membership",
+      "value": "17,887,212 (as of Dec. 31, 2025)",
+      "source_url": "https://www.deseret.com/faith/2026/04/04/latter-day-saint-membership-passed-1788-million-in-2025-as-churchs-growth-accelerates/",
+      "source_label": "Deseret News — 2025 Statistical Report"
+    },
+    {
+      "metric": "Convert Baptisms (2025)",
+      "value": "385,490 (+25% YoY)",
+      "source_url": "https://www.deseret.com/faith/2026/04/04/latter-day-saint-membership-passed-1788-million-in-2025-as-churchs-growth-accelerates/",
+      "source_label": "Deseret News — 2025 Statistical Report"
+    },
+    {
+      "metric": "FamilySearch Annual Visits (2025)",
+      "value": "297 million",
+      "source_url": "https://www.familysearch.org/en/blog/familysearch-year-in-review-2025",
+      "source_label": "FamilySearch Year in Review 2025"
+    },
+    {
+      "metric": "Full-Time Missionaries",
+      "value": "78,596 (up 4,469 YoY)",
+      "source_url": "https://www.deseret.com/faith/2026/04/04/latter-day-saint-membership-passed-1788-million-in-2025-as-churchs-growth-accelerates/",
+      "source_label": "Deseret News — 2025 Statistical Report"
+    },
+    {
+      "metric": "Temples in Operation",
+      "value": "204 (up from 194 in 2024; 172 more announced)",
+      "source_url": "https://www.deseret.com/faith/2026/04/04/latter-day-saint-membership-passed-1788-million-in-2025-as-churchs-growth-accelerates/",
+      "source_label": "Deseret News — 2025 Statistical Report"
+    },
+    {
+      "metric": "Monthly Orders (Dynamics 365)",
+      "value": "60,000–80,000",
+      "source_url": "https://www.microsoft.com/en/customers/story/26230-the-church-of-jesus-christ-of-latter-day-saints-dynamics-365-finance",
+      "source_label": "Microsoft Customer Story (Mar 2026)"
+    }
+  ],
+  "observability_footprint_summary": "The Church is an existing Dynatrace customer (Master Subscription Agreement since Feb 2022) with RUM deployed on churchofjesuschrist.org (40% capture) and justserve.org (60% capture, Session Replay at 35%). Browser monitors are active on both properties. However, critical DEM capabilities remain unconfigured: no Key User Actions, no Business Events, no Conversion Goals on either property. FamilySearch.org RUM expansion is actively under discussion, and FamilySearch Mobile RUM use cases are being explored. The account team is also pursuing Logs and AppSec use cases. Internal IT teams use Dynatrace alongside Azure DevOps, ServiceNow, and Qualys, indicating deep platform integration potential. The Church's AWS Lambda serverless workloads encountered memory overhead issues with Dynatrace Lambda layers, which paused further adoption — this represents a technical blocker to address. The overall trajectory points toward deepening Dynatrace adoption across a much larger digital surface area, with significant room for DEM-specific expansion.",
+  "third_party_risk_summary": {
+    "total_scripts_detected": 14,
+    "high_risk_categories": [
+      "analytics (Google Analytics, Adobe Analytics across properties)",
+      "security_cdn (Akamai, Cloudflare)",
+      "marketing (Google Tag Manager, Meta Pixel)",
+      "video (Brightcove, YouTube Embed)"
+    ],
+    "dem_implication": "With 14+ third-party services detected across the Church's web properties, including heavy analytics (Google Analytics + Adobe Analytics), CDN layers (Akamai + Cloudflare), marketing tags (GTM + Meta Pixel), and video embeds (Brightcove + YouTube), there is meaningful third-party script overhead impacting page load times and Core Web Vitals. Dynatrace RUM's third-party impact analysis, waterfall views, and resource-level performance data would help the Church identify which scripts degrade user experience and prioritize optimization — especially critical for the 61% of traffic coming from mobile devices on churchofjesuschrist.org."
+  },
+  "journey_to_dem_mapping": [
+    {
+      "app": "ChurchofJesusChrist.org",
+      "journey": "Homepage → Learn about the Church → Request missionary visit / free Book of Mormon",
+      "dem_capabilities": ["RUM", "Session Replay", "Business Analytics", "Synthetics", "Core Web Vitals"],
+      "business_value": "This is the Church's primary conversion funnel for new member acquisition. Tracking conversion rates, drop-off points, and session quality directly impacts the Church's core mission of sharing the gospel. Business Analytics can quantify missionary referral volume and Book of Mormon requests."
+    },
+    {
+      "app": "ChurchofJesusChrist.org",
+      "journey": "General Conference → Live broadcast streaming → Talk search & sharing",
+      "dem_capabilities": ["RUM", "Synthetics", "Error Tracking", "Core Web Vitals"],
+      "business_value": "General Conference drives the highest traffic spikes of the year (bi-annual, ~17M+ members). Ensuring zero-downtime streaming, fast page loads, and error-free search during these events is mission-critical. Synthetics can proactively test before the event; RUM captures real-time experience during it."
+    },
+    {
+      "app": "FamilySearch.org",
+      "journey": "Full-Text Search → AI-powered handwriting search → Discover new records → Attach to ancestor",
+      "dem_capabilities": ["RUM", "Session Replay", "Business Analytics", "API Monitoring"],
+      "business_value": "FamilySearch's AI-powered Full-Text Search is a flagship feature driving engagement and differentiation against Ancestry.com. Monitoring search latency, AI response times, and user success rates is critical to validating the ROI of the Church's AI investment and ensuring researchers have a seamless experience."
+    },
+    {
+      "app": "FamilySearch.org",
+      "journey": "Sign in → Family Tree → Browse pedigree → Add/edit ancestor details",
+      "dem_capabilities": ["RUM", "Session Replay", "Mobile RUM", "Error Tracking"],
+      "business_value": "The shared Family Tree (1.8B people) is the heart of FamilySearch. With 297M annual visits and deep session durations (11+ minutes), ensuring smooth navigation, fast rendering of complex pedigree charts, and reliable data saves is essential. Session Replay can diagnose merge conflicts and data quality issues."
+    },
+    {
+      "app": "JustServe.org",
+      "journey": "Search volunteer opportunities → View details → Sign up",
+      "dem_capabilities": ["RUM", "Session Replay", "Business Analytics", "Synthetics"],
+      "business_value": "JustServe is central to the Church's community service mission. Tracking volunteer sign-up conversion rates, geographic engagement patterns, and search-to-signup funnels with Business Analytics directly measures the platform's real-world impact."
+    },
+    {
+      "app": "Gospel Library",
+      "journey": "Open app → Study scriptures → Highlight & annotate → Sync notes",
+      "dem_capabilities": ["Mobile RUM", "Session Replay", "Error Tracking"],
+      "business_value": "Gospel Library is the most-used Church app (10M+ downloads). Mobile RUM can detect performance issues across the diverse device landscape of a global membership, while Session Replay helps diagnose sync failures that frustrate daily users."
+    },
+    {
+      "app": "Member Tools",
+      "journey": "Open app → View ward directory → Contact members → Mobile temple recommend",
+      "dem_capabilities": ["Mobile RUM", "Session Replay", "Error Tracking"],
+      "business_value": "Member Tools has the lowest rating in the portfolio (3.1 stars) due to sync bugs and UX issues. Mobile RUM and Session Replay would provide immediate diagnostic value, helping the development team identify and fix the issues driving negative sentiment."
+    }
+  ],
+  "dem_opportunity_map": [
+    {
+      "finding": "Key User Actions, Business Events, and Conversion Goals are not configured on churchofjesuschrist.org despite RUM being active — the Church cannot quantify digital mission impact (missionary referrals, Book of Mormon requests, General Conference engagement)",
+      "dem_capability": "Business Analytics",
+      "priority": "high",
+      "finding_refs": ["LS-001", "FE-001", "TT-001"]
+    },
+    {
+      "finding": "FamilySearch.org (29M+ monthly visits, 297M annual visits) does not yet have full Dynatrace RUM deployed — discussions are actively underway for both web and mobile RUM expansion",
+      "dem_capability": "RUM",
+      "priority": "high",
+      "finding_refs": ["FE-002", "TT-001", "TS-002"]
+    },
+    {
+      "finding": "FamilySearch mobile apps (4.8 stars iOS, 52K+ reviews Android) represent massive untapped Mobile RUM opportunity — discussions for FamilySearch Mobile RUM are in progress",
+      "dem_capability": "Mobile RUM",
+      "priority": "high",
+      "finding_refs": ["DR-002", "TT-001", "IC-001"]
+    },
+    {
+      "finding": "Member Tools app has the lowest rating (3.1 stars) in the portfolio due to sync bugs — Session Replay and Error Tracking would provide immediate diagnostic value",
+      "dem_capability": "Session Replay",
+      "priority": "high",
+      "finding_refs": ["DR-003", "LS-004"]
+    },
+    {
+      "finding": "Salt Lake Temple Celebration (Apr–Oct 2027) will drive massive traffic surges to churchofjesuschrist.org — proactive Synthetics monitoring and load testing needed",
+      "dem_capability": "Synthetics",
+      "priority": "medium",
+      "finding_refs": ["TS-004", "FE-001"]
+    },
+    {
+      "finding": "General Conference broadcasts are the Church's highest-traffic events (~17M+ members), requiring zero-downtime streaming — Synthetics and RUM can ensure reliability",
+      "dem_capability": "Synthetics",
+      "priority": "medium",
+      "finding_refs": ["FE-001", "IC-002"]
+    },
+    {
+      "finding": "14+ third-party scripts detected across web properties (analytics, CDN, marketing, video) create performance risk, especially for 61% mobile traffic — RUM waterfall analysis needed",
+      "dem_capability": "RUM",
+      "priority": "medium",
+      "finding_refs": ["IC-003", "DR-001"]
+    }
+  ],
+  "recommended_talk_track": "Your CIO Jason Durrant has publicly stated that reducing technical debt and strengthening security are top priorities, and you've already demonstrated commitment to digital innovation by deploying AI-powered search in Gospel Library and FamilySearch's Full-Text Search. With 39M monthly visits on churchofjesuschrist.org and 297M annual visits on FamilySearch, your digital properties are among the most-trafficked in the entire non-profit sector — yet today, you have no Business Events, Key User Actions, or Conversion Goals configured, which means you can't quantify how many missionary referrals, Book of Mormon requests, or volunteer sign-ups your digital experience actually drives. Meanwhile, your Member Tools app is sitting at 3.1 stars due to sync bugs that Session Replay could diagnose in minutes. As the Salt Lake Temple Celebration approaches in 2027, ensuring your digital experience can handle peak traffic without degradation will be critical — and with competitors like JW.org already drawing 128M monthly visits, the bar for faith-based digital experiences is rising fast.",
+  "business_kpi": [
+    {
+      "kpi_name": "Convert Baptisms (Annual)",
+      "kpi_value": "385,490 (2025, +25% YoY)",
+      "source_url": "https://www.deseret.com/faith/2026/04/04/latter-day-saint-membership-passed-1788-million-in-2025-as-churchs-growth-accelerates/",
+      "source_label": "Deseret News — 2025 Statistical Report",
+      "dem_relevance": "Convert baptisms are the Church's primary growth metric and are directly influenced by the digital missionary referral funnel on churchofjesuschrist.org and comeuntochrist.org. Dynatrace Business Analytics can track and optimize the digital journey from first visit to missionary request, directly tying DEM to mission outcomes."
+    },
+    {
+      "kpi_name": "FamilySearch Annual Website Visits",
+      "kpi_value": "297 million (2025)",
+      "source_url": "https://www.familysearch.org/en/blog/familysearch-year-in-review-2025",
+      "source_label": "FamilySearch Year in Review 2025",
+      "dem_relevance": "FamilySearch is the world's largest free genealogy platform and a flagship digital property. With 297M annual visits and deep engagement (11+ min avg session), ensuring fast page loads, reliable search, and smooth pedigree rendering directly impacts user satisfaction and the Church's genealogical mission. Full RUM deployment would provide visibility into the experience of every one of these visits."
+    },
+    {
+      "kpi_name": "Gospel Library App Rating (Google Play)",
+      "kpi_value": "4.66 stars (226,553 reviews, 10M+ downloads)",
+      "source_url": "https://play.google.com/store/apps/details/Gospel_Library?id=org.lds.ldssa&hl=en_US",
+      "source_label": "Google Play Store",
+      "dem_relevance": "Gospel Library is the Church's most-downloaded app and primary daily touchpoint for members worldwide. Maintaining and improving this rating requires proactive detection of crashes, performance regressions, and UX issues — all of which Mobile RUM and Error Tracking can deliver. A drop in rating directly impacts the Church's ability to engage its 17.9M global membership digitally."
+    }
+  ],
+  "competitors": [
+    {
+      "name": "JW.org (Jehovah's Witnesses)",
+      "key_moves": "JW.org draws 128M monthly visits (3x churchofjesuschrist.org), demonstrating massive digital-first engagement in the faith sector. The platform offers multi-language content, live streaming, and a highly optimized mobile experience.",
+      "source_url": "https://www.similarweb.com/website/churchofjesuschrist.org/",
+      "source_label": "SimilarWeb — Sept 2025"
+    },
+    {
+      "name": "Ancestry.com",
+      "key_moves": "Ancestry.com is FamilySearch's primary commercial competitor in genealogy, investing heavily in AI-powered DNA matching, premium digital experiences, and mobile app enhancements. As the market leader by revenue, Ancestry sets the benchmark for genealogy platform performance and UX.",
+      "source_url": "https://www.similarweb.com/website/familysearch.org/",
+      "source_label": "SimilarWeb — Mar 2026"
+    },
+    {
+      "name": "Bible.com (YouVersion)",
+      "key_moves": "Bible.com draws 37.2M monthly visits and offers a highly rated mobile Bible app with AI-powered devotionals, reading plans, and social sharing features — competing directly with Gospel Library for faith-based mobile engagement.",
+      "source_url": "https://www.similarweb.com/website/churchofjesuschrist.org/",
+      "source_label": "SimilarWeb — Sept 2025"
+    }
+  ],
+  "industry_benchmarks": [
+    {
+      "benchmark": "Average website bounce rate (top 10 sites globally)",
+      "value": "45.28%",
+      "source_url": "https://www.rebootonline.com/website-statistics/",
+      "source_label": "Reboot Online — Website Statistics 2026"
+    },
+    {
+      "benchmark": "Average session duration (top 100 sites)",
+      "value": "11 min 12 sec",
+      "source_url": "https://www.rebootonline.com/website-statistics/",
+      "source_label": "Reboot Online — Website Statistics 2026"
+    },
+    {
+      "benchmark": "AI Overview CTR reduction vs. traditional search",
+      "value": "47% drop in CTR when AI summary appears",
+      "source_url": "https://thedigitalbloom.com/learn/2025-organic-traffic-crisis-analysis-report/",
+      "source_label": "The Digital Bloom — 2025 Organic Traffic Report"
+    }
+  ]
+}

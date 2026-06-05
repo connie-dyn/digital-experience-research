@@ -1,0 +1,108 @@
+{
+  "client": "LATAM Group Airlines",
+  "dem_revenue_estimate": {
+    "primary_domain": "latamairlines.com",
+    "estimated_rum_only_annual_revenue": {
+      "low": 483000,
+      "high": 806000,
+      "midpoint": 644000
+    }
+  },
+  "applications": [
+    {
+      "name": "LATAM Airlines Web",
+      "type": "web",
+      "domain": "latamairlines.com",
+      "annual_rum_consuming_sessions": 214870000,
+      "priority_user_journeys": [
+        "Search and book flights",
+        "Manage booking and trip details",
+        "Online check‑in and boarding pass retrieval",
+        "Purchase baggage and seat upgrades",
+        "Redeem or earn LATAM Pass miles",
+        "View flight status and travel alerts",
+        "Access customer service and support cases",
+        "Browse destinations and travel offers",
+        "Manage loyalty profile",
+        "Modify or refund tickets"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "Convenience of mobile and web features",
+          "Clear pricing and flight options",
+          "Useful loyalty program benefits",
+          "Good user flow for booking",
+          "Fast access to boarding passes"
+        ],
+        "top_negative_themes": [
+          "Check‑in difficulties and system errors",
+          "Inconsistent customer service experiences",
+          "Confusion around baggage and boarding policies",
+          "Website reliability during peak demand",
+          "Seat assignment and upgrade frustrations"
+        ]
+      },
+      "competitive_observability_tools": [
+        "Grafana Cloud",
+        "SLO-driven monitoring systems"
+      ],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    },
+    {
+      "name": "LATAM Airlines App",
+      "type": "mobile",
+      "identifier": "LATAM: Flights, Hotels, Cars",
+      "annual_rum_consuming_sessions": 0,
+      "priority_user_journeys": [
+        "Mobile booking and fare search",
+        "Trip management and notifications",
+        "Mobile boarding pass storage",
+        "Purchase seats and baggage",
+        "Real‑time gate and schedule updates",
+        "LATAM Pass tracking and redemptions",
+        "Child travel tracking for unaccompanied minors",
+        "Customer service via virtual assistant"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "Fast and easy booking",
+          "Convenient mobile boarding passes",
+          "Helpful notifications",
+          "Improved user interface",
+          "Integrated LATAM Pass experience"
+        ],
+        "top_negative_themes": [
+          "Customer service escalation issues",
+          "Airport check‑in inefficiencies",
+          "Baggage system frustrations",
+          "App reliability inconsistencies",
+          "Policy clarity concerns"
+        ]
+      },
+      "competitive_observability_tools": [],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    }
+  ]
+}

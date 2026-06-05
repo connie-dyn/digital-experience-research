@@ -1,0 +1,883 @@
+{
+  "report_metadata": {
+    "client_name": "Cummins Inc.",
+    "date_generated": "2026-05-08",
+    "industry": "Industrial Manufacturing / Power Solutions",
+    "hq_location": "Columbus, Indiana, USA",
+    "employees": "~75,500",
+    "annual_revenue": "$33.7B (FY2025)",
+    "leadership": [
+      {
+        "role": "Chair and Chief Executive Officer",
+        "name": "Jennifer Rumsey",
+        "linkedin": "https://www.linkedin.com/in/jennifer-rumsey"
+      },
+      {
+        "role": "Chief Financial Officer",
+        "name": "Mark Smith",
+        "linkedin": "https://www.linkedin.com/in/mark-smith-99959514"
+      },
+      {
+        "role": "Chief Technical Officer",
+        "name": "Jonathan Wood",
+        "linkedin": "https://uk.linkedin.com/in/jonathan-wood-9926466"
+      },
+      {
+        "role": "Chief Information Officer",
+        "name": "Earl Newsome",
+        "linkedin": "https://www.linkedin.com/in/earlnewsome"
+      },
+      {
+        "role": "EVP and President, Operations",
+        "name": "Bonnie Fetch",
+        "linkedin": null
+      },
+      {
+        "role": "Chief Administrative Officer",
+        "name": "Nicole Lamb-Hale",
+        "linkedin": null
+      },
+      {
+        "role": "Chief Human Resources Officer",
+        "name": "Marvin Boakye",
+        "linkedin": null
+      }
+    ],
+    "ticker": "CMI",
+    "market_cap": "$94.2B",
+    "key_digital_properties": [
+      "cummins.com",
+      "quickserve.cummins.com",
+      "commerce.cummins.com",
+      "Cummins Care App (iOS/Android)",
+      "Cummins Connect Cloud (iOS/Android)",
+      "Cummins Guidanz (iOS/Android)",
+      "Cummins Power App (iOS/Android)",
+      "PrevenTech Platform"
+    ]
+  },
+  "executive_summary": "Cummins Inc. is a $33.7B industrial power leader whose digital ecosystem spans customer-facing portals (QuickServe Online serving 15M+ engines), e-commerce, IoT-connected telematics (1M+ connected engines via Connected Solutions), and mobile service applications. The company is in a critical digital expansion phase — investing heavily in the PrevenTech predictive analytics platform, Acumen IoT hardware, and a partnership with Microsoft on an open telematics framework. Internally, Cummins operates ~750 applications across 500+ hosts with active RUM and 100+ synthetics, while planning a Splunk replacement for log monitoring that positions Dynatrace for consolidation. Competitors including Caterpillar (VisionLink, $15M/day e-commerce) and Volvo Trucks (Volvo Connect) are aggressively building digital fleet management ecosystems, creating competitive urgency. CEO Jennifer Rumsey has publicly emphasized data center and digital infrastructure demand as primary growth drivers, with Power Systems achieving record margins in Q1 2026.",
+  "dem_revenue_estimate": {
+    "primary_domain": "cummins.com",
+    "total_rum_consuming_sessions": 13153469,
+    "estimated_rum_only_annual_revenue": {
+      "low": 30000,
+      "midpoint": 39000,
+      "high": 49000
+    },
+    "pricing_model": {
+      "low_price_per_session": 0.00225,
+      "mid_price_per_session": 0.003,
+      "high_price_per_session": 0.00375
+    },
+    "note": "This estimate is based solely on public-facing cummins.com traffic. QuickServe Online (15M+ engines), commerce.cummins.com, and mobile apps are behind authentication and excluded from this calculation. The true DEM opportunity at Cummins is substantially larger when internal applications (~750 apps), IoT telemetry, and authenticated portals are included."
+  },
+  "applications": [
+    {
+      "name": "Cummins.com",
+      "type": "web",
+      "domain": "cummins.com",
+      "monthly_visits": 1484000,
+      "annual_visits": 17808000,
+      "bounce_rate": 0.2614,
+      "rum_consuming_sessions": 13153469,
+      "priority_user_journeys": [
+        "Product/Engine Lookup and Configuration",
+        "Service Locator (3,700+ global locations)",
+        "Parts Catalog Browsing and Cross-Reference",
+        "Warranty Registration and Claims Submission",
+        "Technical Documentation and Spec Sheet Access",
+        "Dealer Portal Login and Navigation",
+        "Careers and Job Application Flow",
+        "Digital Products Discovery (Acumen, Connected Solutions)",
+        "Investor Relations and Earnings Access",
+        "Contact Cummins Care Support Flow"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "Comprehensive product information and engine specifications",
+          "Extensive global service locator network",
+          "Strong brand trust and reliability reputation"
+        ],
+        "top_negative_themes": [
+          "Portal login complexity across multiple subdomains",
+          "Navigation challenges between regional sites",
+          "Slow load times reported for parts catalog pages"
+        ]
+      },
+      "competitive_observability_tools": [
+        "Fullstory",
+        "Pendo",
+        "Glassbox",
+        "ContentSquare",
+        "New Relic",
+        "Datadog"
+      ],
+      "third_party_services": {
+        "analytics": ["Google Analytics", "Adobe Analytics", "Fullstory", "Pendo", "ContentSquare"],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": ["Akamai"],
+        "marketing": ["Google Tag Manager", "Meta Pixel", "LinkedIn Insight Tag"],
+        "social": ["LinkedIn", "YouTube embed"],
+        "video": ["YouTube"],
+        "performance": [],
+        "other": ["Salesforce", "OneTrust"]
+      }
+    },
+    {
+      "name": "QuickServe Online",
+      "type": "web",
+      "domain": "quickserve.cummins.com",
+      "monthly_visits": null,
+      "annual_visits": null,
+      "bounce_rate": null,
+      "rum_consuming_sessions": null,
+      "priority_user_journeys": [
+        "Engine Serial Number Lookup and Parts Catalog",
+        "Service Manual and Wiring Diagram Access",
+        "Fault Code Lookup and Troubleshooting",
+        "Parts Ordering and Cross-Reference",
+        "Product Update Notifications and Downloads",
+        "Customer Registration and Account Management"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "Comprehensive parts database covering 15M+ engines",
+          "Critical tool for service technicians worldwide",
+          "Reliable fault code and service documentation"
+        ],
+        "top_negative_themes": [
+          "Login and authentication friction across domains",
+          "Occasional slowness during peak service hours",
+          "Complex navigation for new users"
+        ]
+      },
+      "competitive_observability_tools": [
+        "Fullstory",
+        "New Relic",
+        "Datadog"
+      ],
+      "third_party_services": {
+        "analytics": ["Google Analytics"],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": ["Akamai"],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": ["Salesforce"]
+      }
+    },
+    {
+      "name": "Cummins Commerce Portal",
+      "type": "web",
+      "domain": "commerce.cummins.com",
+      "monthly_visits": null,
+      "annual_visits": null,
+      "bounce_rate": null,
+      "rum_consuming_sessions": null,
+      "priority_user_journeys": [
+        "Parts Search and Add to Cart",
+        "Order Placement and Checkout",
+        "Order Tracking and History",
+        "Account Management and Preferences",
+        "Invoice and Payment Processing"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "Convenient online ordering for repeat parts",
+          "Integration with dealer network"
+        ],
+        "top_negative_themes": [
+          "Login complexity (CUMPAS 2.0 system)",
+          "Limited search functionality compared to consumer e-commerce"
+        ]
+      },
+      "competitive_observability_tools": [],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": ["SAP Commerce"],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Cummins Care App",
+      "type": "mobile",
+      "domain": "com.cumminsdemo",
+      "monthly_visits": null,
+      "annual_visits": null,
+      "bounce_rate": null,
+      "rum_consuming_sessions": null,
+      "priority_user_journeys": [
+        "Service Request Submission",
+        "Service Request Status Tracking",
+        "Product Catalogue Browsing",
+        "Express Interest in Products",
+        "Service Network Locator"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "Seamless service request submission",
+          "Professional customer experience"
+        ],
+        "top_negative_themes": [
+          "Limited downloads (100+) suggest low adoption",
+          "Privacy consent flow complexity"
+        ]
+      },
+      "competitive_observability_tools": [],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Cummins Guidanz",
+      "type": "mobile",
+      "domain": "com.cummins.guidanz",
+      "monthly_visits": null,
+      "annual_visits": null,
+      "bounce_rate": null,
+      "rum_consuming_sessions": null,
+      "priority_user_journeys": [
+        "Fault Code Scanning via INLINE Adapter",
+        "Immediate Assessment and Root Cause Analysis",
+        "Job Order Creation and Tracking",
+        "Route Parameter Manager Diagnosis",
+        "Equipment Dataplate Information Retrieval"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "negative",
+        "top_positive_themes": [
+          "Helpful in emergency service situations",
+          "Speeds up repair process with prioritized faults",
+          "Good Bluetooth integration with INLINE adapters"
+        ],
+        "top_negative_themes": [
+          "Frequent crashes and app instability (2.6 stars on Google Play)",
+          "Login/date mismatch errors requiring reinstalls",
+          "App stops working after periods of inactivity",
+          "Service regeneration crashes",
+          "Poor cross-device compatibility"
+        ]
+      },
+      "competitive_observability_tools": [],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Cummins Connect Cloud",
+      "type": "mobile",
+      "domain": "com.cumminsconnectcloudprod",
+      "monthly_visits": null,
+      "annual_visits": null,
+      "bounce_rate": null,
+      "rum_consuming_sessions": null,
+      "priority_user_journeys": [
+        "Generator Status Monitoring",
+        "Real-Time Notification Management",
+        "Remote Generator Start/Stop",
+        "Automatic Exercise Schedule Configuration",
+        "Generator Health Dashboard Review"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "negative",
+        "top_positive_themes": [
+          "Remote generator monitoring convenience",
+          "Real-time notifications for generator events"
+        ],
+        "top_negative_themes": [
+          "Low rating (2.2 stars Google Play)",
+          "Bug-prone with connectivity issues",
+          "Limited feature set compared to competitors"
+        ]
+      },
+      "competitive_observability_tools": [],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    }
+  ],
+  "pillars": {
+    "leadership_strategic_signals": [
+      {
+        "id": "LS-001",
+        "app_ref": null,
+        "type": "earnings_call",
+        "headline": "CEO Rumsey highlights data center and digital infrastructure demand as primary growth driver",
+        "detail": "In the Q1 2026 earnings call, Jennifer Rumsey stated: 'Demand for reliable power continues to grow, especially as data centers expand to support AI and digital infrastructure. We're seeing that translate into strong performance in our Power Systems and Distribution business segments.' Power Systems achieved a record 29.5% EBITDA margin driven by data center backup power demand.",
+        "source_name": "Bloomberg / LinkedIn",
+        "source_url": "https://www.linkedin.com/posts/jennifer-rumsey_watch-cummins-ups-guidance-on-data-center-activity-7458289797091143680-zzC8",
+        "source_date": "2026-05-06",
+        "speaker_or_author": "Jennifer Rumsey",
+        "speaker_title": "Chair and CEO",
+        "monetary_impact": "Power Systems Q1 2026 revenue up 19% to $2B with record 29.5% EBITDA margin",
+        "tags": ["digital_infrastructure", "data_center", "AI", "power_generation"]
+      },
+      {
+        "id": "LS-002",
+        "app_ref": null,
+        "type": "earnings_call",
+        "headline": "Cummins raises 2026 guidance on digital infrastructure and truck recovery momentum",
+        "detail": "Cummins raised full-year 2026 revenue guidance to 8%-11% growth (from 3%-8%) and EBITDA to 17.75%-18.50%, driven by power generation demand for data centers and recovering North American truck markets. Rumsey noted: 'We've been investing ahead of demand — expanding capacity, advancing our technologies.'",
+        "source_name": "Cummins Investor Relations",
+        "source_url": "https://investor.cummins.com/news/detail/694/cummins-delivered-strong-operating-results-and-returned",
+        "source_date": "2026-05-05",
+        "speaker_or_author": "Jennifer Rumsey",
+        "speaker_title": "Chair and CEO",
+        "monetary_impact": "Q1 2026 revenue $8.4B (+3% YoY); full-year guidance raised to +8%-11%",
+        "tags": ["revenue_growth", "guidance_raise", "data_center", "technology_investment"]
+      },
+      {
+        "id": "LS-003",
+        "app_ref": null,
+        "type": "press_release",
+        "headline": "Cummins partners with Microsoft and Eclipse Foundation on open telematics framework",
+        "detail": "Cummins, Microsoft, and the Eclipse Foundation partnered to build a shared software framework for telematics, aiming to accelerate development, increase innovation, and lower costs for connected engine solutions. This signals a deep commitment to digital platform development.",
+        "source_name": "Cummins Connected Solutions",
+        "source_url": "https://www.cummins.com/en-na/parts-and-service/digital-products-and-services/connected-solutions",
+        "source_date": null,
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": "1M+ connected engines on the Connected Solutions platform",
+        "tags": ["telematics", "IoT", "Microsoft_partnership", "digital_platform"]
+      },
+      {
+        "id": "LS-004",
+        "app_ref": null,
+        "type": "keynote",
+        "headline": "CEO Rumsey emphasizes innovation and technology at ACT Expo 2025",
+        "detail": "At ACT Expo 2025, Jennifer Rumsey delivered the opening keynote discussing Cummins' 'Many Paths Strategy' — advancing internal combustion engines with bridge technologies like the HELM fuel-agnostic platform while investing in zero-emissions through Accelera. The strategy underscores digital and technological innovation as central pillars.",
+        "source_name": "LinkedIn / Cummins",
+        "source_url": "https://www.linkedin.com/in/jennifer-rumsey",
+        "source_date": "2025-04-30",
+        "speaker_or_author": "Jennifer Rumsey",
+        "speaker_title": "Chair and CEO",
+        "monetary_impact": null,
+        "tags": ["innovation", "HELM_platform", "energy_transition", "technology_strategy"]
+      }
+    ],
+    "digital_reputation_user_sentiment": [
+      {
+        "id": "DR-001",
+        "app_ref": "Cummins Guidanz",
+        "type": "user_review",
+        "headline": "Cummins Guidanz app rated 2.6 stars on Google Play with persistent crash and login complaints",
+        "detail": "The Cummins Guidanz mobile app has a 2.6-star rating on Google Play (763 reviews) and 3.1 stars on iOS (45 ratings). Users report frequent crashes during service regeneration, date mismatch errors, and the need to constantly uninstall/reinstall. One reviewer noted: 'I work with this app daily. Hardly ever works.' The app serves as a critical service tool for technicians worldwide.",
+        "source_name": "Google Play Store",
+        "source_url": "https://play.google.com/store/apps/details?id=com.cummins.guidanz&hl=en-US",
+        "source_date": "2026-04-27",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["app_instability", "user_frustration", "mobile_experience", "service_tool"]
+      },
+      {
+        "id": "DR-002",
+        "app_ref": "Cummins Connect Cloud",
+        "type": "user_review",
+        "headline": "Cummins Connect Cloud app rated 2.2 stars on Google Play",
+        "detail": "The Cummins Connect Cloud app for home standby generator monitoring has only a 2.2-star rating on Google Play (53 reviews, 5K+ downloads). Users report connectivity issues and bugs. This app is a direct touchpoint for residential generator customers and its poor ratings impact brand perception.",
+        "source_name": "Google Play Store",
+        "source_url": "https://play.google.com/store/apps/details?id=com.cumminsconnectcloudprod&hl=en-CA",
+        "source_date": "2025-08-08",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["low_rating", "mobile_experience", "generator_monitoring", "brand_risk"]
+      },
+      {
+        "id": "DR-003",
+        "app_ref": "Cummins.com",
+        "type": "analyst_report",
+        "headline": "Cummins web traffic declined 11% month-over-month in November 2025",
+        "detail": "SimilarWeb data for November 2025 shows cummins.com web traffic decreased 11.22% compared to the prior month. The site ranks #58 in the Automotive Industry category in the US with a bounce rate of 26.14% and average visit duration of 4:10. The site is predominantly used by males (71%) aged 25-34.",
+        "source_name": "SimilarWeb",
+        "source_url": "https://www.similarweb.com/website/cummins.com/",
+        "source_date": "2025-11-30",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["traffic_decline", "web_analytics", "engagement_metrics"]
+      },
+      {
+        "id": "DR-004",
+        "app_ref": null,
+        "type": "social_sentiment",
+        "headline": "PrevenTech platform receives strong industry recognition at Bauma 2025",
+        "detail": "Cummins' enhanced PrevenTech platform launched at Bauma 2025 received positive industry coverage. In 2024, across two mine sites with 340 PrevenTech-equipped engines, the platform prevented an average of 45+ hours of downtime and $70,000 in maintenance costs per engine — nearly $24M in annual operational savings.",
+        "source_name": "International Mining",
+        "source_url": "https://im-mining.com/2025/04/07/cummins-releases-enhanced-preventech-platform-at-bauma-2025/",
+        "source_date": "2025-04-07",
+        "speaker_or_author": "Suchitha Subramanian",
+        "speaker_title": "Power Systems Digital Solutions Program Director",
+        "monetary_impact": "$24M annual operational savings across 340 engines",
+        "tags": ["PrevenTech", "predictive_analytics", "mining", "digital_solutions"]
+      }
+    ],
+    "financial_earnings_signals": [
+      {
+        "id": "FE-001",
+        "app_ref": null,
+        "type": "earnings_call",
+        "headline": "Q1 2026: Revenue $8.4B, Power Systems record margins on data center demand",
+        "detail": "Cummins Q1 2026 revenue was $8.4B (+3% YoY), with adjusted EPS of $6.15 beating consensus of $5.63. Power Systems achieved record revenue of $2B (+19%) and record EBITDA margin of 29.5%. Power generation revenues in North America rose 23%, and in China surged 84%, driven by data center demand.",
+        "source_name": "The Motley Fool",
+        "source_url": "https://www.fool.com/earnings/call-transcripts/2026/05/05/cummins-cmi-q1-2026-earnings-call-transcript/",
+        "source_date": "2026-05-05",
+        "speaker_or_author": "Jennifer Rumsey",
+        "speaker_title": "Chair and CEO",
+        "monetary_impact": "Q1 2026 revenue $8.4B; Power Systems $2B (+19%); adjusted EPS $6.15",
+        "tags": ["earnings_beat", "data_center", "power_systems", "record_margins"]
+      },
+      {
+        "id": "FE-002",
+        "app_ref": null,
+        "type": "earnings_call",
+        "headline": "Full-year 2025: Record underlying EBITDA of $5.8B on $33.7B revenue",
+        "detail": "FY2025 revenue was $33.7B with underlying EBITDA of $5.8B (17.4% margin) — a record. Distribution achieved record revenue of $12.4B (+9%) and Power Systems hit record $7.5B (+16%). CEO Rumsey noted Q4 had 'record order intake for power generation, taking orders well into 2028.'",
+        "source_name": "The Motley Fool",
+        "source_url": "https://www.fool.com/earnings/call-transcripts/2026/02/05/cummins-cmi-q4-2025-earnings-call-transcript/",
+        "source_date": "2026-02-05",
+        "speaker_or_author": "Jennifer Rumsey",
+        "speaker_title": "Chair and CEO",
+        "monetary_impact": "FY2025 revenue $33.7B; underlying EBITDA record $5.8B (17.4%)",
+        "tags": ["record_profitability", "power_generation", "data_center_orders"]
+      },
+      {
+        "id": "FE-003",
+        "app_ref": null,
+        "type": "earnings_call",
+        "headline": "2026 guidance raised: Revenue up 8-11%, EBITDA 17.75-18.50%",
+        "detail": "Cummins raised 2026 guidance from the initial 3-8% revenue growth to 8-11%, and EBITDA from 17-18% to 17.75-18.50%. Power Systems guided to 14-19% revenue growth with 25-26% EBITDA. Distribution guided to 9-14% growth. The raise reflects stronger data center demand and NA truck recovery.",
+        "source_name": "Business Wire / Cummins",
+        "source_url": "https://www.businesswire.com/news/home/20260505033681/en/Cummins-Delivered-Strong-Operating-Results-and-Returned-%24519-Million-to-Shareholders-in-the-First-Quarter-of-2026-Raises-Full-year-Outlook",
+        "source_date": "2026-05-05",
+        "speaker_or_author": "Jennifer Rumsey",
+        "speaker_title": "Chair and CEO",
+        "monetary_impact": "2026 revenue guidance ~$36.4-$37.4B; EBITDA 17.75-18.50%",
+        "tags": ["guidance_raise", "strong_outlook", "data_center", "truck_recovery"]
+      },
+      {
+        "id": "FE-004",
+        "app_ref": null,
+        "type": "earnings_call",
+        "headline": "China revenue surged 19% to $2.1B in Q1 2026 on data center and export demand",
+        "detail": "China-related revenue including JVs grew 19% to $2.1B in Q1 2026. Power generation sales in China surged 84% driven by data center demand. Truck sales rose 14% to 55,000 units and excavator sales up 25% to 14,000 units. International growth is a key digital expansion vector.",
+        "source_name": "The Motley Fool",
+        "source_url": "https://www.fool.com/earnings/call-transcripts/2026/05/05/cummins-cmi-q1-2026-earnings-call-transcript/",
+        "source_date": "2026-05-05",
+        "speaker_or_author": "Mark Smith",
+        "speaker_title": "CFO",
+        "monetary_impact": "China revenue $2.1B (+19%); power gen +84%",
+        "tags": ["China_growth", "international_expansion", "data_center"]
+      }
+    ],
+    "technology_talent_investment": [
+      {
+        "id": "TT-001",
+        "app_ref": null,
+        "type": "vendor_announcement",
+        "headline": "Cummins planning Splunk replacement for log monitoring — Dynatrace displacement opportunity",
+        "detail": "Internal account intelligence indicates Cummins is actively planning a Splunk replacement for log monitoring. The account notes: 'planning Splunk replacement for log monitoring. Should see substantial growth coming in next 90 days.' This represents a significant displacement opportunity for Dynatrace's log management capabilities.",
+        "source_name": "Internal Account Intelligence (NORAM Target Info)",
+        "source_url": null,
+        "source_date": "2026-02-12",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["Splunk_replacement", "log_monitoring", "displacement_opportunity", "observability"]
+      },
+      {
+        "id": "TT-002",
+        "app_ref": null,
+        "type": "vendor_announcement",
+        "headline": "Cummins uses multiple DEM competitors: Fullstory, Pendo, Glassbox, ContentSquare, New Relic, Datadog",
+        "detail": "Internal account data confirms Cummins currently uses Fullstory, Pendo, Glassbox, ContentSquare, New Relic, and Datadog across their observability stack. This tool sprawl creates consolidation opportunities for Dynatrace's unified platform approach.",
+        "source_name": "Internal Account Intelligence (Cummins Handoff)",
+        "source_url": null,
+        "source_date": "2025-08-11",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["tool_sprawl", "competitive_landscape", "consolidation_opportunity"]
+      },
+      {
+        "id": "TT-003",
+        "app_ref": null,
+        "type": "tech_blog",
+        "headline": "Cummins CIO Earl Newsome holds Applied Agentic AI certification from MIT",
+        "detail": "Earl Newsome, Cummins CIO, earned the 'Applied Agentic AI for Organizational Transformation' certification from MIT Professional Education in February 2026 and the 'Technology Management Series' from CTO Forum in October 2025. Previously won the 2019 New York CIO of the Year ORBIE Award. This signals executive-level commitment to AI-driven technology transformation.",
+        "source_name": "LinkedIn",
+        "source_url": "https://www.linkedin.com/in/earlnewsome",
+        "source_date": "2026-02-01",
+        "speaker_or_author": "Earl Newsome",
+        "speaker_title": "Chief Information Officer",
+        "monetary_impact": null,
+        "tags": ["AI_transformation", "CIO_leadership", "technology_investment", "agentic_AI"]
+      },
+      {
+        "id": "TT-004",
+        "app_ref": null,
+        "type": "vendor_announcement",
+        "headline": "Cummins operates ~500 hosts and ~750 applications with active Dynatrace monitoring",
+        "detail": "Internal intelligence confirms Cummins has approximately 500 hosts, 750 different applications, 2 mobile apps with RUM data, 100+ active synthetics, and telemetry in IoT devices across 7 regions. They are adding Oracle EBS and manufacturing applications (Apriso) into full-stack monitoring, with consumption growth trending upward.",
+        "source_name": "Internal Account Intelligence (Cummins Handoff)",
+        "source_url": null,
+        "source_date": "2025-08-11",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": "DPS contract value $2.9M; consumption trending upward",
+        "tags": ["existing_customer", "expansion_opportunity", "full_stack_monitoring", "IoT"]
+      }
+    ],
+    "transformation_strategic_initiatives": [
+      {
+        "id": "TS-001",
+        "app_ref": null,
+        "type": "product_launch",
+        "headline": "Cummins launches enhanced PrevenTech predictive analytics platform at Bauma 2025",
+        "detail": "Cummins globally released its updated PrevenTech platform at Bauma 2025, built for advanced analytics, accelerated onboarding, enhanced user experience, and streamlined alert management. The platform combines real-time remote monitoring, predictive analytics, and 24/7 expert support. It analyzes billions of data points from thousands of connected engines.",
+        "source_name": "International Mining",
+        "source_url": "https://im-mining.com/2025/04/07/cummins-releases-enhanced-preventech-platform-at-bauma-2025/",
+        "source_date": "2025-04-07",
+        "speaker_or_author": "Suchitha Subramanian",
+        "speaker_title": "Power Systems Digital Solutions Program Director",
+        "monetary_impact": "$24M annual savings demonstrated across 340 engines at 2 mine sites",
+        "tags": ["PrevenTech", "predictive_analytics", "IoT", "digital_platform_launch"]
+      },
+      {
+        "id": "TS-002",
+        "app_ref": null,
+        "type": "product_launch",
+        "headline": "Cummins Acumen IoT hardware enables Connected Solutions platform with 1M+ engines",
+        "detail": "Cummins Acumen is an advanced computing hardware device using machine learning and advanced analytics that connects directly to the Connected Solutions platform. It supports remote diagnostics, over-the-air programming, and predictive technology. Cummins now has over 1 million connected engines on the platform.",
+        "source_name": "Cummins Inc.",
+        "source_url": "https://www.cummins.com/en-na/parts-and-service/digital-products-and-services/acumen",
+        "source_date": null,
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": "1M+ connected engines",
+        "tags": ["Acumen", "IoT", "connected_engines", "machine_learning", "telematics"]
+      },
+      {
+        "id": "TS-003",
+        "app_ref": null,
+        "type": "product_launch",
+        "headline": "HELM fuel-agnostic engine platform and EPA 2027 preparation driving technology investment",
+        "detail": "Cummins is developing the HELM fuel-agnostic engine platform and preparing for EPA 2027 regulatory changes. The X15 and X10 engine launches remain on track for 2027, while the B-series platform has been delayed to January 2028. These launches require significant digital infrastructure for configuration, diagnostics, and service support.",
+        "source_name": "Yahoo Finance / Moby Intelligence",
+        "source_url": "https://finance.yahoo.com/markets/stocks/articles/cummins-inc-q1-2026-earnings-205237707.html",
+        "source_date": "2026-05-05",
+        "speaker_or_author": "Jennifer Rumsey",
+        "speaker_title": "Chair and CEO",
+        "monetary_impact": null,
+        "tags": ["HELM_platform", "EPA_2027", "product_launch", "technology_investment"]
+      },
+      {
+        "id": "TS-004",
+        "app_ref": null,
+        "type": "partnership",
+        "headline": "Cummins deploys world's first commercial hybrid electric ultra-class mining truck",
+        "detail": "In February 2026, Cummins deployed the world's first Commercial Hybrid Electric Ultra-class Mining Truck at the Caserones mine in Chile — a 300-ton Komatsu haul truck retrofitted using First Mode hybrid technology. This represents a significant milestone in the company's Destination Zero sustainability strategy.",
+        "source_name": "Cummins Investor Relations",
+        "source_url": "https://investor.cummins.com/news/detail/694/cummins-delivered-strong-operating-results-and-returned",
+        "source_date": "2026-05-05",
+        "speaker_or_author": "Jennifer Rumsey",
+        "speaker_title": "Chair and CEO",
+        "monetary_impact": null,
+        "tags": ["hybrid_electric", "mining", "Destination_Zero", "sustainability"]
+      }
+    ],
+    "industry_competitive_pressure": [
+      {
+        "id": "IC-001",
+        "app_ref": null,
+        "type": "competitor_dx_investment",
+        "headline": "Caterpillar targeting $28B in services revenue by 2026, e-commerce processing $15M/day",
+        "detail": "Caterpillar is aggressively investing in digital: its Helios cloud platform connects 1.5M+ machines/engines, processes 50B+ data points/month, and its e-commerce platform processes $15M+ in parts sales daily. Caterpillar's digital tools (VisionLink, Cat Inspect, Cat Central) drive 33% higher aftermarket spending from customers who use them. Services revenue reached $24B in 2024, targeting $28B by 2026.",
+        "source_name": "Digital Commerce 360",
+        "source_url": "https://www.digitalcommerce360.com/2025/07/18/caterpillar-digital-28-billion-services-revenue/",
+        "source_date": "2025-07-18",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": "$24B services revenue (2024), targeting $28B by 2026; $15M/day e-commerce",
+        "tags": ["Caterpillar", "digital_commerce", "VisionLink", "competitive_pressure"]
+      },
+      {
+        "id": "IC-002",
+        "app_ref": null,
+        "type": "competitor_dx_investment",
+        "headline": "Volvo Trucks launches Volvo Connect fleet management portal with comprehensive digital services",
+        "detail": "Volvo Trucks launched Volvo Connect, a comprehensive fleet management portal providing near real-time data on truck health, performance, fuel consumption, driver behavior, and remote diagnostics. The platform includes a marketplace for digital services, mobile app, and developer portal. Volvo's new truck platform prioritizes driver experience with up to 10% fuel efficiency improvement.",
+        "source_name": "Volvo Group",
+        "source_url": "https://www.volvogroup.com/en/news-and-media/news/2023/oct/volvo-trucks-launches-volvo-connect-all-in-one-fleet-management-portal.html",
+        "source_date": "2023-10-16",
+        "speaker_or_author": "Peter Voorhoeve",
+        "speaker_title": "President, Volvo Trucks North America",
+        "monetary_impact": null,
+        "tags": ["Volvo_Trucks", "fleet_management", "digital_services", "telematics"]
+      },
+      {
+        "id": "IC-003",
+        "app_ref": null,
+        "type": "competitor_dx_investment",
+        "headline": "PACCAR pursuing digital transformation with advanced technology at CES and battery JV with Accelera",
+        "detail": "PACCAR is investing in digital transformation including advanced telematics and connected truck technologies. At CES 2024, PACCAR showcased its most advanced technologies. PACCAR also completed a battery cell joint venture (Amplify Cell Technologies) with Accelera by Cummins and Daimler Truck in 2024, signaling cross-industry digital and electrification convergence.",
+        "source_name": "DAF Trucks / PACCAR",
+        "source_url": "https://www.daf.com/en/news-and-media/news-articles/global/2024/09-01-2024-paccar-at-technology-exhibition-ces-2024-in-las-vegas",
+        "source_date": "2024-01-09",
+        "speaker_or_author": "John Rich",
+        "speaker_title": "PACCAR SVP and CTO",
+        "monetary_impact": null,
+        "tags": ["PACCAR", "digital_transformation", "CES", "battery_JV"]
+      },
+      {
+        "id": "IC-004",
+        "app_ref": null,
+        "type": "market_trend",
+        "headline": "AI-driven data center demand reshaping industrial power and digital infrastructure requirements",
+        "detail": "The data center industry is experiencing unprecedented growth driven by AI, with rack densities moving beyond 30 kW and AI potentially accounting for nearly half of all data center workloads by end of decade. Cummins published a detailed analysis of these trends, noting power availability, infrastructure readiness, and supply chain limitations as key constraints. This creates demand for monitoring both physical power infrastructure and digital service delivery.",
+        "source_name": "Cummins Inc.",
+        "source_url": "https://www.cummins.com/en-na/news/2026/05/06/market-trends-shaping-data-center-strategy-age-ai",
+        "source_date": "2026-05-06",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["data_center", "AI", "digital_infrastructure", "market_trend"]
+      }
+    ]
+  },
+  "financial_signals_table": [
+    {
+      "metric": "Q1 2026 Revenue",
+      "value": "$8.4B (+3% YoY)",
+      "source_url": "https://investor.cummins.com/news/detail/694/cummins-delivered-strong-operating-results-and-returned",
+      "source_label": "Cummins Q1 2026 Press Release"
+    },
+    {
+      "metric": "FY2025 Revenue",
+      "value": "$33.7B",
+      "source_url": "https://www.cummins.com/en-na/news/releases/2026/02/05/cummins-reports-strong-fourth-quarter-and-full-year-2025-results-records",
+      "source_label": "Cummins FY2025 Press Release"
+    },
+    {
+      "metric": "FY2025 Underlying EBITDA",
+      "value": "$5.8B (17.4% margin) — record",
+      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/02/05/cummins-cmi-q4-2025-earnings-call-transcript/",
+      "source_label": "Q4 2025 Earnings Call Transcript"
+    },
+    {
+      "metric": "Power Systems Q1 2026 Revenue",
+      "value": "$2.0B (+19% YoY); EBITDA 29.5% (record)",
+      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/05/05/cummins-cmi-q1-2026-earnings-call-transcript/",
+      "source_label": "Q1 2026 Earnings Call Transcript"
+    },
+    {
+      "metric": "2026 Full-Year Revenue Guidance",
+      "value": "+8% to +11% (~$36.4B-$37.4B)",
+      "source_url": "https://www.businesswire.com/news/home/20260505033681/en/Cummins-Delivered-Strong-Operating-Results-and-Returned-%24519-Million-to-Shareholders-in-the-First-Quarter-of-2026-Raises-Full-year-Outlook",
+      "source_label": "Q1 2026 Business Wire Release"
+    },
+    {
+      "metric": "Market Capitalization",
+      "value": "$94.2B (May 2026)",
+      "source_url": "https://companiesmarketcap.com/cummins/marketcap/",
+      "source_label": "CompaniesMarketCap"
+    },
+    {
+      "metric": "Connected Engines (IoT)",
+      "value": "1M+ engines on Connected Solutions platform",
+      "source_url": "https://www.cummins.com/en-na/parts-and-service/digital-products-and-services/connected-solutions",
+      "source_label": "Cummins Connected Solutions"
+    }
+  ],
+  "observability_footprint_summary": "Cummins operates a fragmented observability landscape with at least six competitive DEM/analytics tools in use — Fullstory, Pendo, Glassbox, ContentSquare, New Relic, and Datadog — alongside Dynatrace for full-stack monitoring. The company is actively planning a Splunk replacement for log monitoring, creating a significant displacement and consolidation opportunity. With ~500 hosts, ~750 applications, 100+ active synthetics, 2 mobile apps with RUM, and IoT telemetry across 7 regions, Cummins is heavily instrumented but fragmented. Oracle EBS and Apriso manufacturing applications are being added to full-stack monitoring, with consumption growth trending upward. The CIO (Earl Newsome) holds recent MIT AI certifications, signaling executive commitment to AI-driven observability. The trajectory points toward platform consolidation — Dynatrace is well-positioned to absorb Splunk log workloads and reduce the 6+ tool DEM sprawl into a unified platform.",
+  "third_party_risk_summary": {
+    "total_scripts_detected": 14,
+    "high_risk_categories": ["analytics (5 tools including Fullstory, Pendo, ContentSquare)", "marketing (3 pixels/tags)"],
+    "dem_implication": "The presence of 5 analytics/session replay tools (Fullstory, Pendo, ContentSquare, Adobe Analytics, Google Analytics) creates significant JavaScript payload overhead on cummins.com, potentially impacting page load times and Core Web Vitals. This tool sprawl also means user experience data is siloed across platforms, preventing unified analysis. Dynatrace RUM and Session Replay can consolidate these capabilities while reducing third-party script overhead."
+  },
+  "journey_to_dem_mapping": [
+    {
+      "app": "QuickServe Online",
+      "journey": "Engine Serial Number Lookup and Parts Catalog",
+      "dem_capabilities": ["RUM", "Session Replay", "Synthetics", "Business Analytics"],
+      "business_value": "QuickServe serves 15M+ engine serial numbers for service providers worldwide. Slow page loads or errors during parts lookup directly delay service repairs, increasing customer downtime and reducing parts revenue."
+    },
+    {
+      "app": "Cummins Guidanz",
+      "journey": "Fault Code Scanning and Immediate Assessment",
+      "dem_capabilities": ["Mobile RUM", "Error Tracking", "Session Replay"],
+      "business_value": "The Guidanz app is rated 2.6 stars due to crashes and instability. Each crash during a service event means lost technician productivity and delayed repairs. Mobile RUM and error tracking can identify root causes of the persistent instability."
+    },
+    {
+      "app": "Cummins.com",
+      "journey": "Service Locator (3,700+ locations)",
+      "dem_capabilities": ["RUM", "Synthetics", "Core Web Vitals", "Business Analytics"],
+      "business_value": "Customers seeking emergency service must quickly find the nearest location. Poor performance on this journey directly impacts customer satisfaction and service revenue across 3,700+ global locations."
+    },
+    {
+      "app": "Cummins Commerce Portal",
+      "journey": "Parts Search, Cart, and Checkout",
+      "dem_capabilities": ["RUM", "Session Replay", "Business Analytics", "Synthetics"],
+      "business_value": "E-commerce conversion optimization is critical as Cummins competes with Caterpillar's $15M/day digital parts platform. Session Replay and Business Analytics can identify cart abandonment causes and optimize the purchase funnel."
+    },
+    {
+      "app": "Cummins Connect Cloud",
+      "journey": "Remote Generator Status Monitoring",
+      "dem_capabilities": ["Mobile RUM", "Synthetics", "API Monitoring", "Error Tracking"],
+      "business_value": "Home standby generator monitoring is a direct consumer touchpoint. The 2.2-star app rating impacts brand perception. API monitoring ensures the IoT data pipeline from generators to the app is reliable."
+    },
+    {
+      "app": "PrevenTech Platform",
+      "journey": "Real-Time Engine Health Monitoring and Predictive Analytics",
+      "dem_capabilities": ["Synthetics", "API Monitoring", "Business Analytics", "RUM"],
+      "business_value": "PrevenTech's predictive analytics prevented $24M in operational savings across 340 engines. Monitoring the platform's digital experience ensures data pipelines, dashboards, and alerts function reliably — protecting the $70K/engine annual savings value proposition."
+    }
+  ],
+  "dem_opportunity_map": [
+    {
+      "finding": "Cummins Guidanz app has 2.6-star rating with persistent crash and instability complaints — a critical service tool used by technicians worldwide",
+      "dem_capability": "Mobile RUM",
+      "priority": "high",
+      "finding_refs": ["DR-001", "TT-004"]
+    },
+    {
+      "finding": "Cummins planning Splunk replacement for log monitoring — direct displacement and consolidation opportunity for Dynatrace log management",
+      "dem_capability": "Unified Platform",
+      "priority": "high",
+      "finding_refs": ["TT-001", "TT-002"]
+    },
+    {
+      "finding": "Six competing DEM/analytics tools (Fullstory, Pendo, Glassbox, ContentSquare, New Relic, Datadog) create tool sprawl and consolidation opportunity",
+      "dem_capability": "RUM",
+      "priority": "high",
+      "finding_refs": ["TT-002", "DR-003"]
+    },
+    {
+      "finding": "QuickServe Online serves 15M+ engines globally but lacks public performance monitoring — session quality is critical for service revenue",
+      "dem_capability": "Session Replay",
+      "priority": "high",
+      "finding_refs": ["DR-003", "LS-002"]
+    },
+    {
+      "finding": "PrevenTech and Connected Solutions IoT platforms (1M+ engines) require API and synthetic monitoring to protect $24M+ annual customer savings",
+      "dem_capability": "Synthetics",
+      "priority": "medium",
+      "finding_refs": ["TS-001", "TS-002", "DR-004"]
+    },
+    {
+      "finding": "Cummins Connect Cloud app rated 2.2 stars — poor consumer-facing digital experience for generator monitoring",
+      "dem_capability": "Mobile RUM",
+      "priority": "medium",
+      "finding_refs": ["DR-002"]
+    },
+    {
+      "finding": "Caterpillar's $15M/day e-commerce and VisionLink platform create competitive urgency for Cummins to optimize its own commerce.cummins.com and service portals",
+      "dem_capability": "Business Analytics",
+      "priority": "medium",
+      "finding_refs": ["IC-001", "IC-002"]
+    }
+  ],
+  "recommended_talk_track": "Cummins is at an inflection point where digital experience directly impacts competitive positioning — Caterpillar is already driving $15M/day through its e-commerce platform and using VisionLink to increase aftermarket spending by 33%, while your Guidanz app sits at 2.6 stars and Connect Cloud at 2.2 stars. With 750 applications, a planned Splunk replacement, and six competing DEM tools creating data silos, there's a clear path to consolidate onto Dynatrace's unified platform. Your PrevenTech platform just proved $24M in annual savings at two mine sites — imagine the ROI when you can guarantee the same level of reliability and performance visibility across QuickServe Online, your commerce portal, and all customer-facing mobile apps. As Jennifer Rumsey invests ahead of demand in data center infrastructure and digital services, ensuring those digital touchpoints deliver flawless experiences is what separates leaders from laggards in the industrial digital race.",
+  "business_kpi": [
+    {
+      "kpi_name": "Connected Engines on Platform",
+      "kpi_value": "1,000,000+ engines",
+      "source_url": "https://www.cummins.com/en-na/parts-and-service/digital-products-and-services/connected-solutions",
+      "source_label": "Cummins Connected Solutions Page",
+      "dem_relevance": "Each connected engine generates real-time telemetry data flowing through digital platforms (PrevenTech, Connected Solutions). Monitoring the reliability and performance of these data pipelines is critical — any degradation impacts predictive analytics accuracy and customer trust in Cummins' digital services."
+    },
+    {
+      "kpi_name": "Power Systems Revenue Growth",
+      "kpi_value": "+19% YoY to $2.0B (Q1 2026); record 29.5% EBITDA margin",
+      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/05/05/cummins-cmi-q1-2026-earnings-call-transcript/",
+      "source_label": "Q1 2026 Earnings Call Transcript",
+      "dem_relevance": "Power Systems' record growth is driven by data center demand — customers ordering power generation equipment through digital channels. The ordering, configuration, and service experience on Cummins' digital platforms directly influences conversion and customer retention in this fastest-growing segment."
+    },
+    {
+      "kpi_name": "Cummins Guidanz App Store Rating",
+      "kpi_value": "2.6 stars (Google Play, 763 reviews); 3.1 stars (iOS, 45 ratings)",
+      "source_url": "https://play.google.com/store/apps/details?id=com.cummins.guidanz&hl=en-US",
+      "source_label": "Google Play Store",
+      "dem_relevance": "The Guidanz app is a mission-critical service tool used by technicians to diagnose engines in the field. Its 2.6-star rating reflects persistent crashes and instability that directly delay service repairs, increase technician frustration, and risk customer defection to competitors with better digital tools. Mobile RUM is essential to improving this KPI."
+    }
+  ],
+  "competitors": [
+    {
+      "name": "Caterpillar Inc.",
+      "key_moves": "Helios cloud platform connects 1.5M+ assets, processes 50B+ data points/month. E-commerce processes $15M/day in parts. VisionLink, Cat Inspect, and Cat Central drive 33% higher aftermarket spending. Services revenue $24B (2024), targeting $28B by 2026. Exceeded $2B in e-commerce sales in 2022.",
+      "source_url": "https://www.digitalcommerce360.com/2025/07/18/caterpillar-digital-28-billion-services-revenue/",
+      "source_label": "Digital Commerce 360 (July 2025)"
+    },
+    {
+      "name": "Volvo Trucks",
+      "key_moves": "Launched Volvo Connect fleet management portal (2023) with real-time telematics, remote diagnostics, remote programming, and digital services marketplace. New truck platform with multi-billion-dollar investment prioritizing driver experience and up to 10% fuel efficiency improvement. Mobile app and developer portal ecosystem.",
+      "source_url": "https://www.volvogroup.com/en/news-and-media/news/2023/oct/volvo-trucks-launches-volvo-connect-all-in-one-fleet-management-portal.html",
+      "source_label": "Volvo Group Press Release (Oct 2023)"
+    },
+    {
+      "name": "PACCAR Inc.",
+      "key_moves": "Digital transformation strategy with advanced telematics and connected truck technologies showcased at CES 2024. Formed Amplify Cell Technologies battery JV with Accelera by Cummins and Daimler Truck. Investing in hydrogen fuel cell and battery electric vehicle technologies with digital integration.",
+      "source_url": "https://www.daf.com/en/news-and-media/news-articles/global/2024/09-01-2024-paccar-at-technology-exhibition-ces-2024-in-las-vegas",
+      "source_label": "DAF Trucks / PACCAR CES 2024"
+    }
+  ],
+  "industry_benchmarks": [
+    {
+      "benchmark": "Industrial B2B website bounce rate",
+      "value": "25-35% typical; Cummins at 26.14%",
+      "source_url": "https://www.similarweb.com/website/cummins.com/",
+      "source_label": "SimilarWeb (Nov 2025)"
+    },
+    {
+      "benchmark": "Connected assets in industrial fleet management",
+      "value": "Caterpillar: 1.5M+ assets; Cummins: 1M+ engines; Volvo: factory-installed 4G telematics",
+      "source_url": "https://www.digitalcommerce360.com/2025/07/18/caterpillar-digital-28-billion-services-revenue/",
+      "source_label": "Digital Commerce 360"
+    },
+    {
+      "benchmark": "Industrial e-commerce daily transaction volume",
+      "value": "Caterpillar benchmark: $15M+/day in parts sales through digital channels",
+      "source_url": "https://www.digitalcommerce360.com/2025/07/18/caterpillar-digital-28-billion-services-revenue/",
+      "source_label": "Digital Commerce 360 (July 2025)"
+    }
+  ]
+}

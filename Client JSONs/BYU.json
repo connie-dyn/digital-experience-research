@@ -1,0 +1,136 @@
+{
+  "client": "Brigham Young University",
+  "dem_revenue_estimate": {
+    "primary_domain": "byu.edu",
+    "estimated_rum_only_annual_revenue": {
+      "low": 27000,
+      "high": 46000,
+      "midpoint": 36000
+    }
+  },
+  "applications": [
+    {
+      "name": "BYU Main Website",
+      "type": "web",
+      "annual_rum_consuming_sessions": 12000000,
+      "priority_user_journeys": [
+        "Admissions exploration",
+        "Program and major research",
+        "Campus services navigation",
+        "Event and academic calendar access",
+        "Alumni and donor engagement",
+        "News and announcements consumption",
+        "Faculty and department directory search"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "Strong academic content",
+          "Clear institutional branding",
+          "Useful campus information"
+        ],
+        "top_negative_themes": [
+          "Navigation complexity",
+          "Inconsistent page performance",
+          "Difficulty locating key services"
+        ]
+      },
+      "competitive_observability_tools": [
+        "Google Analytics",
+        "Adobe Analytics"
+      ],
+      "third_party_services": {
+        "analytics": ["Google Analytics", "Adobe Analytics"],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": ["Cloudflare"],
+        "marketing": ["Meta Pixel"],
+        "social": ["YouTube embeds"],
+        "video": ["YouTube"],
+        "performance": ["Akamai"],
+        "other": []
+      }
+    },
+    {
+      "name": "MyBYU Portal",
+      "type": "web",
+      "annual_rum_consuming_sessions": 6000000,
+      "priority_user_journeys": [
+        "Student login",
+        "Class registration",
+        "Financial aid access",
+        "Tuition payment",
+        "Grades and transcript retrieval",
+        "Campus announcements",
+        "Account management"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "Centralized student tools",
+          "Reliable authentication",
+          "Comprehensive academic resources"
+        ],
+        "top_negative_themes": [
+          "Slow load times during peak periods",
+          "Confusing navigation structure",
+          "Occasional login issues"
+        ]
+      },
+      "competitive_observability_tools": [
+        "Google Analytics"
+      ],
+      "third_party_services": {
+        "analytics": ["Google Analytics"],
+        "ecommerce": [],
+        "payments": ["Touchnet"],
+        "security_cdn": ["Cloudflare"],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": ["Akamai"],
+        "other": []
+      }
+    },
+    {
+      "name": "BYU Mobile App",
+      "type": "mobile",
+      "annual_rum_consuming_sessions": 3000000,
+      "priority_user_journeys": [
+        "Campus map usage",
+        "Class schedule access",
+        "SafeWalk security feature",
+        "Event and campus updates",
+        "Dining and facility information",
+        "Notifications and alerts"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "positive",
+        "top_positive_themes": [
+          "Convenient campus tools",
+          "Useful safety features",
+          "Easy access to schedules"
+        ],
+        "top_negative_themes": [
+          "Occasional crashes",
+          "Outdated UI elements",
+          "Slow loading on older devices"
+        ]
+      },
+      "competitive_observability_tools": [
+        "Firebase Analytics"
+      ],
+      "third_party_services": {
+        "analytics": ["Firebase Analytics"],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    }
+  ]
+}

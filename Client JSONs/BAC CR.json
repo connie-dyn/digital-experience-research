@@ -1,0 +1,136 @@
+{
+  "client": "BAC Credomatic Costa Rica",
+  "dem_revenue_estimate": {
+    "primary_domain": "baccredomatic.com",
+    "estimated_rum_only_annual_revenue": {
+      "low": 37000,
+      "high": 62000,
+      "midpoint": 50000
+    }
+  },
+  "applications": [
+    {
+      "name": "BAC Personas Web (Costa Rica)",
+      "type": "web",
+      "annual_rum_consuming_sessions": 6733469,
+      "priority_user_journeys": [
+        "Log in and strong-authentication approval",
+        "Recover username or reset password",
+        "Transfer funds via SINPE/ACH to third-party accounts",
+        "View account and card balances with transaction history",
+        "Create and fund savings goals",
+        "Pay loans and credit cards",
+        "Generate support requests and check status",
+        "Card controls (lock/unlock) and PIN change",
+        "Cardless cash code generation (Rapibac) and usage",
+        "Currency rate check and alerts"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "Clear balances and movement views",
+          "Convenient card controls and security features",
+          "Useful bill pay and transfer options"
+        ],
+        "top_negative_themes": [
+          "Occasional login or session timeouts",
+          "Intermittent slowdowns during peak hours",
+          "Friction in multi‑factor steps for some users"
+        ]
+      },
+      "competitive_observability_tools": [],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Banca Móvil BAC (Android)",
+      "type": "mobile",
+      "annual_rum_consuming_sessions": 10100204,
+      "priority_user_journeys": [
+        "Biometric login and device trust management",
+        "SINPE/ACH transfers and receipt sharing",
+        "Cardless withdrawal code creation and redemption",
+        "Card lock/unlock and spend controls",
+        "Savings goals (create/fund) and My Finances insights",
+        "Credit card payment and statement review",
+        "Loan payment and schedule view",
+        "Push notifications for approvals and alerts",
+        "In‑app support (claims, letters, WhatsApp contact)"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "positive",
+        "top_positive_themes": [
+          "Broad feature coverage in one app",
+          "Secure authentication and quick approvals",
+          "Convenient cardless withdrawals"
+        ],
+        "top_negative_themes": [
+          "Occasional freezes or lag on older devices",
+          "Timeouts or retries on transfers",
+          "Device/account verification loops for some users"
+        ]
+      },
+      "competitive_observability_tools": [],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Banca Móvil BAC (iOS)",
+      "type": "mobile",
+      "annual_rum_consuming_sessions": 3366734,
+      "priority_user_journeys": [
+        "Biometric login and trusted device flow",
+        "Transfers (SINPE/ACH) with favorite payees",
+        "Savings goals create/fund and reporting",
+        "Credit card payment and loyalty points",
+        "Loan payment and amortization view",
+        "Card controls and PIN change",
+        "Cardless withdrawal code generation",
+        "In‑app receipts and transaction approvals"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "positive",
+        "top_positive_themes": [
+          "Simple navigation and reliable biometrics",
+          "Comprehensive account visibility",
+          "Smooth bill pay and transfers"
+        ],
+        "top_negative_themes": [
+          "Occasional login friction after updates",
+          "Intermittent latency on peak periods",
+          "Minor UI/translation inconsistencies"
+        ]
+      },
+      "competitive_observability_tools": [],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,352 @@
+{
+  "report_metadata": {
+    "client_name": "Kaiser Permanente",
+    "date_generated": "2026-05-26",
+    "industry": "Healthcare",
+    "hq_location": "Oakland, California, USA",
+    "employees": "220000+",
+    "annual_revenue": "$127.7B (2025)",
+    "leadership": [
+      {
+        "role": "Chairman & CEO",
+        "name": "Gregory A. Adams",
+        "linkedin": null
+      },
+      {
+        "role": "Chief Digital Officer",
+        "name": "Narayanan \"Nari\" Gopala",
+        "linkedin": null
+      },
+      {
+        "role": "Chief Financial Officer",
+        "name": "Kathy Lancaster",
+        "linkedin": null
+      }
+    ],
+    "ticker": null,
+    "market_cap": null,
+    "key_digital_properties": [
+      "kaiserpermanente.org",
+      "Kaiser Permanente Mobile App"
+    ]
+  },
+  "executive_summary": "Kaiser Permanente operates one of the most digitally advanced healthcare ecosystems, integrating care delivery with digital engagement at scale. The organization has made significant investments in telehealth, mobile platforms, and unified patient experiences, driven by leadership prioritizing accessibility and convenience. Digital channels are now central to how members interact with care, from appointment scheduling to accessing medical records. However, industry benchmarks show that healthcare digital experiences lag behind other sectors, and competitive pressure is intensifying. This creates a strong need to optimize performance, reliability, and patient journeys across critical touchpoints. Dynatrace DEM can play a key role in ensuring seamless, high-performing digital experiences aligned with care delivery outcomes.",
+  "dem_revenue_estimate": {
+    "primary_domain": "kaiserpermanente.org",
+    "total_rum_consuming_sessions": 675000000,
+    "estimated_rum_only_annual_revenue": {
+      "low": 1519000,
+      "midpoint": 2025000,
+      "high": 2531000
+    },
+    "pricing_model": {
+      "low_price_per_session": 0.00225,
+      "mid_price_per_session": 0.003,
+      "high_price_per_session": 0.00375
+    }
+  },
+  "applications": [
+    {
+      "name": "Kaiser Permanente Web",
+      "type": "web",
+      "domain": "kaiserpermanente.org",
+      "monthly_visits": 56000000,
+      "annual_visits": 672000000,
+      "bounce_rate": 0.2556,
+      "rum_consuming_sessions": 500000000,
+      "priority_user_journeys": [
+        "Find a doctor and book appointment",
+        "Access lab results and medical records",
+        "Refill prescriptions online",
+        "Virtual care / telehealth consultations",
+        "Billing and insurance management"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "Convenience of digital care",
+          "Integrated patient records",
+          "Ease of appointment scheduling"
+        ],
+        "top_negative_themes": [
+          "Slow performance during peak times",
+          "Navigation challenges",
+          "Complex login/account issues"
+        ]
+      },
+      "competitive_observability_tools": [],
+      "third_party_services": {
+        "analytics": ["Google Analytics"],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": ["Akamai"],
+        "marketing": ["Google Tag Manager"],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Kaiser Permanente Mobile App",
+      "type": "mobile",
+      "domain": "com.kp.mobile",
+      "monthly_visits": 0,
+      "annual_visits": 0,
+      "bounce_rate": 0.25,
+      "rum_consuming_sessions": 175000000,
+      "priority_user_journeys": [
+        "Schedule and manage appointments",
+        "Secure messaging with care teams",
+        "Prescription management",
+        "Digital ID and check-in",
+        "Telehealth visits"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "positive",
+        "top_positive_themes": [
+          "All-in-one healthcare access",
+          "Ease of scheduling",
+          "Convenience and accessibility"
+        ],
+        "top_negative_themes": [
+          "Occasional bugs",
+          "Login friction",
+          "Customer support frustrations"
+        ]
+      },
+      "competitive_observability_tools": [],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    }
+  ],
+  "pillars": {
+    "leadership_strategic_signals": [
+      {
+        "id": "LS-001",
+        "app_ref": null,
+        "type": "press_release",
+        "headline": "Chief Digital Officer leads transformation of member experience",
+        "detail": "Kaiser Permanente appointed a Chief Digital Officer to lead digital transformation of experiences for over 12 million members.",
+        "source_name": "PR Newswire",
+        "source_url": "https://www.prnewswire.com/news-releases/kaiser-permanente-names-nari-gopala-as-chief-digital-officer-301807316.html",
+        "source_date": "2023-04-25",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["digital_transformation"]
+      },
+      {
+        "id": "LS-002",
+        "app_ref": null,
+        "type": "executive_quote",
+        "headline": "Digital tools central to member experience",
+        "detail": "CEO Greg Adams stated digital tools have changed how members manage their health and emphasized delivering digital solutions based on member preferences.",
+        "source_name": "PR Newswire",
+        "source_url": "https://www.prnewswire.com/news-releases/kaiser-permanente-names-nari-gopala-as-chief-digital-officer-301807316.html",
+        "source_date": "2023-04-25",
+        "speaker_or_author": "Greg A. Adams",
+        "speaker_title": "CEO",
+        "monetary_impact": null,
+        "tags": ["customer_experience"]
+      }
+    ],
+    "digital_reputation_user_sentiment": [
+      {
+        "id": "DR-001",
+        "app_ref": "Kaiser Permanente Mobile App",
+        "type": "user_review",
+        "headline": "Mobile app rated highly by users",
+        "detail": "The Kaiser Permanente mobile app has a 4.8 rating with over 1 million reviews, indicating strong user satisfaction.",
+        "source_name": "Apple App Store",
+        "source_url": "https://apps.apple.com/us/app/kaiser-permanente/id493390354",
+        "source_date": null,
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["customer_sentiment"]
+      },
+      {
+        "id": "DR-002",
+        "app_ref": null,
+        "type": "analyst_report",
+        "headline": "Healthcare digital experience lags other industries",
+        "detail": "Healthcare payer digital experience scores trail industries like wealth management and insurance in J.D. Power study.",
+        "source_name": "Becker's Payer Issues",
+        "source_url": "https://www.beckerspayer.com/virtual-care/payers-ranked-by-2025-digital-experience-j-d-power/",
+        "source_date": "2025-04-08",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["benchmark"]
+      }
+    ],
+    "financial_earnings_signals": [
+      {
+        "id": "FE-001",
+        "app_ref": null,
+        "type": "earnings_call",
+        "headline": "Kaiser Permanente reports $127.7B in revenue",
+        "detail": "Kaiser Permanente reported $127.7B in operating revenue for 2025, highlighting scale of operations and digital demand.",
+        "source_name": "PR Newswire",
+        "source_url": "https://www.prnewswire.com/news-releases/kaiser-permanente-and-risant-health-report-2025-financial-results-302681719.html",
+        "source_date": "2026-02-06",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": "$127.7B revenue",
+        "tags": ["revenue"]
+      }
+    ],
+    "technology_talent_investment": [
+      {
+        "id": "TT-001",
+        "app_ref": null,
+        "type": "vendor_announcement",
+        "headline": "Dedicated digital leadership role created",
+        "detail": "Kaiser Permanente created a Chief Digital Officer role to lead enterprise-wide digital innovation and experience improvements.",
+        "source_name": "PR Newswire",
+        "source_url": "https://www.prnewswire.com/news-releases/kaiser-permanente-names-nari-gopala-as-chief-digital-officer-301807316.html",
+        "source_date": "2023-04-25",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["talent"]
+      }
+    ],
+    "transformation_strategic_initiatives": [
+      {
+        "id": "TS-001",
+        "app_ref": "Kaiser Permanente Mobile App",
+        "type": "product_launch",
+        "headline": "Expansion of digital health tools and telehealth",
+        "detail": "Kaiser Permanente expanded virtual care options including 24/7 telehealth and digital self-service capabilities.",
+        "source_name": "Kaiser Permanente",
+        "source_url": "https://about.kaiserpermanente.org/news/the-future-of-health-care-is-digital",
+        "source_date": "2023-10-23",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["telehealth"]
+      }
+    ],
+    "industry_competitive_pressure": [
+      {
+        "id": "IC-001",
+        "app_ref": null,
+        "type": "benchmark",
+        "headline": "Healthcare digital experience underperforms other industries",
+        "detail": "Healthcare digital satisfaction scores are significantly lower than other industries, highlighting pressure to improve UX and performance.",
+        "source_name": "Becker's Payer Issues",
+        "source_url": "https://www.beckerspayer.com/virtual-care/payers-ranked-by-2025-digital-experience-j-d-power/",
+        "source_date": "2025-04-08",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["industry_pressure"]
+      }
+    ]
+  },
+  "financial_signals_table": [
+    {
+      "metric": "Operating Revenue",
+      "value": "$127.7B",
+      "source_url": "https://www.prnewswire.com/news-releases/kaiser-permanente-and-risant-health-report-2025-financial-results-302681719.html",
+      "source_label": "2025 Financial Results"
+    }
+  ],
+  "observability_footprint_summary": "Kaiser Permanente is investing heavily in digital transformation and integrated care platforms, led by a Chief Digital Officer and supported by modernization initiatives. While there is strong evidence of platform innovation, limited public evidence of advanced observability tooling suggests an opportunity for Dynatrace to provide unified monitoring across digital and clinical systems.",
+  "third_party_risk_summary": {
+    "total_scripts_detected": 3,
+    "high_risk_categories": ["analytics", "marketing"],
+    "dem_implication": "Third-party tools, particularly analytics and marketing scripts, can introduce latency and impact performance on critical healthcare journeys where responsiveness is essential."
+  },
+  "journey_to_dem_mapping": [
+    {
+      "app": "Kaiser Permanente Web",
+      "journey": "Find a doctor and book appointment",
+      "dem_capabilities": ["RUM", "Synthetics", "Session Replay"],
+      "business_value": "Ensures patients can reliably access care, reducing appointment drop-offs and improving engagement."
+    },
+    {
+      "app": "Kaiser Permanente Mobile App",
+      "journey": "Telehealth consultation",
+      "dem_capabilities": ["Mobile RUM", "Session Replay", "Error Tracking"],
+      "business_value": "Guarantees stable virtual care experiences, directly impacting patient satisfaction and care delivery."
+    }
+  ],
+  "dem_opportunity_map": [
+    {
+      "finding": "Large-scale digital engagement across web and mobile channels",
+      "dem_capability": "RUM",
+      "priority": "high",
+      "finding_refs": ["FE-001", "LS-001"]
+    },
+    {
+      "finding": "Growing reliance on telehealth and digital care journeys",
+      "dem_capability": "Synthetics",
+      "priority": "high",
+      "finding_refs": ["TS-001"]
+    },
+    {
+      "finding": "Healthcare digital experience lags other industries",
+      "dem_capability": "Session Replay",
+      "priority": "medium",
+      "finding_refs": ["DR-002", "IC-001"]
+    }
+  ],
+  "recommended_talk_track": "You’re already operating one of the largest digital healthcare ecosystems in the country, and leadership has clearly prioritized digital engagement and virtual care experiences. With that scale comes increased risk — especially as benchmarks show healthcare digital experiences lag other industries. Organizations like yours are seeing performance gaps directly impact patient satisfaction and engagement. Dynatrace can help ensure every digital interaction — from appointment booking to telehealth — is fast, reliable, and fully optimized.",
+  "business_kpi": [
+    {
+      "kpi_name": "Digital engagement among members",
+      "kpi_value": "92% of members digitally access services",
+      "source_url": "https://about.kaiserpermanente.org/news/the-future-of-health-care-is-digital",
+      "source_label": "Kaiser Permanente Digital Strategy",
+      "dem_relevance": "High digital engagement increases the importance of delivering consistent and high-quality digital experiences."
+    },
+    {
+      "kpi_name": "Mobile app rating",
+      "kpi_value": "4.8 / 5",
+      "source_url": "https://apps.apple.com/us/app/kaiser-permanente/id493390354",
+      "source_label": "Apple App Store",
+      "dem_relevance": "App performance and usability directly impact ratings and user retention."
+    },
+    {
+      "kpi_name": "Annual revenue",
+      "kpi_value": "$127.7B",
+      "source_url": "https://www.prnewswire.com/news-releases/kaiser-permanente-and-risant-health-report-2025-financial-results-302681719.html",
+      "source_label": "2025 Financial Results",
+      "dem_relevance": "Large-scale operations amplify the financial impact of digital channel performance."
+    }
+  ],
+  "competitors": [
+    {
+      "name": "Cigna Healthcare",
+      "key_moves": "Top ranked in digital experience among commercial payers",
+      "source_url": "https://www.beckerspayer.com/virtual-care/payers-ranked-by-2025-digital-experience-j-d-power/",
+      "source_label": "J.D. Power Study"
+    },
+    {
+      "name": "UnitedHealthcare",
+      "key_moves": "Maintains strong digital capabilities across payer ecosystem",
+      "source_url": "https://www.beckerspayer.com/virtual-care/payers-ranked-by-2025-digital-experience-j-d-power/",
+      "source_label": "J.D. Power Study"
+    }
+  ],
+  "industry_benchmarks": [
+    {
+      "benchmark": "Healthcare digital experience score",
+      "value": "653 average commercial score",
+      "source_url": "https://www.beckerspayer.com/virtual-care/payers-ranked-by-2025-digital-experience-j-d-power/",
+      "source_label": "J.D. Power Study 2025"
+    }
+  ]
+}
