@@ -184,6 +184,24 @@ function getClientName(data, fileName) {
   );
 }
 
+function headingHint(hint, sectionTitle) {
+  if (!hint) return '';
+  const label = `${sectionTitle} tip: ${hint}`;
+  return `<span class="heading-hint" tabindex="0" role="note" title="${escapeHtml(hint)}" aria-label="${escapeHtml(label)}">?</span>`;
+}
+
+function renderSectionHeading(title, options = {}) {
+  const { count, hint } = options;
+  const badge = Number.isFinite(count) ? ` <span class="badge">${count}</span>` : '';
+  return `<h2 class="section-heading">${escapeHtml(title)}${badge}${headingHint(hint, title)}</h2>`;
+}
+
+function renderSubheading(title, options = {}) {
+  const { count, hint } = options;
+  const badge = Number.isFinite(count) ? ` <span class="badge">${count}</span>` : '';
+  return `<h3 class="section-subheading">${escapeHtml(title)}${badge}${headingHint(hint, title)}</h3>`;
+}
+
 // ── Finding Index Builder ────────────────────────────────────────
 function buildFindingIndex(d) {
   const index = {};
@@ -622,7 +640,9 @@ function renderExecutiveSummary(d) {
   if (!d.executive_summary) return '';
   return `
   <section id="sec-summary" class="top-section">
-    <h2 class="section-heading">Executive Summary</h2>
+    ${renderSectionHeading('Executive Summary', {
+      hint: 'Align discovery to business priorities and current pressure points.'
+    })}
     <div class="exec-summary-card">
       <p>${escapeHtml(d.executive_summary)}</p>
     </div>
@@ -639,7 +659,10 @@ function renderLeadership(d) {
 
   return `
     <div class="leadership-section">
-      <h3 class="section-subheading">Leadership <span class="badge">${leaders.length}</span></h3>
+      ${renderSubheading('Leadership', {
+        count: leaders.length,
+        hint: 'Review LinkedIn and public statements so customer conversations stay leadership-aligned.'
+      })}
       <div class="table-wrapper">
         <table class="styled-table leadership-table">
           <thead>
@@ -678,7 +701,10 @@ function renderApplications(d) {
   if (!apps.length) return '';
   return `
   <section id="sec-applications" class="top-section">
-    <h2 class="section-heading">Applications <span class="badge">${apps.length}</span></h2>
+    ${renderSectionHeading('Applications', {
+      count: apps.length,
+      hint: 'Prioritize app conversations by traffic, sentiment, and business impact.'
+    })}
     ${apps.map(renderApp).join('')}
   </section>`;
 }
@@ -721,25 +747,33 @@ function renderApp(app) {
     </div>` : ''}
 
     ${journeys.length ? `
-      <h3 class="section-subheading">Priority User Journeys <span class="badge">${journeys.length}</span></h3>
+      ${renderSubheading('Priority User Journeys', {
+        count: journeys.length,
+        hint: 'Use these to validate Business Flows, Synthetics, and prioritized custom views.'
+      })}
       <ul class="journey-list">
         ${journeys.map((j) => `<li>${escapeHtml(j)}</li>`).join('')}
       </ul>
     ` : ''}
 
     ${voc.overall_sentiment || pos.length || neg.length ? `
-      <h3 class="section-subheading">Voice of Customer ${sentimentBadge(voc.overall_sentiment)}</h3>
+      <h3 class="section-subheading">Voice of Customer${headingHint('Translate sentiment into measurable experience goals and outcomes.', 'Voice of Customer')} ${sentimentBadge(voc.overall_sentiment)}</h3>
       ${pos.length ? `<div class="theme-group"><strong>Positive Themes</strong><div class="pills">${pos.map((x) => pill(x, 'pos')).join('')}</div></div>` : ''}
       ${neg.length ? `<div class="theme-group"><strong>Negative Themes</strong><div class="pills">${neg.map((x) => pill(x, 'neg')).join('')}</div></div>` : ''}
     ` : ''}
 
     ${tools.length ? `
-      <h3 class="section-subheading">Competitive Observability Tools <span class="badge">${tools.length}</span></h3>
+      ${renderSubheading('Competitive Observability Tools', {
+        count: tools.length,
+        hint: 'Understand incumbent tools to position Dynatrace differentiation clearly.'
+      })}
       <div class="pills">${tools.map((x) => pill(x, 'tool')).join('')}</div>
     ` : ''}
 
     ${Object.keys(tps).some((cat) => Array.isArray(tps[cat]) && tps[cat].length) ? `
-      <h3 class="section-subheading">Third-Party Services</h3>
+      ${renderSubheading('Third-Party Services', {
+        hint: 'Surface external dependencies that may drive customer experience risk.'
+      })}
       ${Object.entries(tps)
         .map(([cat, arr]) =>
           Array.isArray(arr) && arr.length
@@ -757,7 +791,10 @@ function renderPillar(d, key, sectionId, title) {
   if (!Array.isArray(findings) || !findings.length) return '';
   return `
   <section id="${sectionId}" class="top-section">
-    <h2 class="section-heading">${escapeHtml(title)} <span class="badge">${findings.length}</span></h2>
+    ${renderSectionHeading(title, {
+      count: findings.length,
+      hint: 'Use these evidence points to tailor your POV and value story.'
+    })}
     ${findings.map(renderFinding).join('')}
   </section>`;
 }
@@ -805,7 +842,10 @@ function renderFinancialTable(d) {
   if (!rows.length) return '';
   return `
   <section id="sec-financial-table" class="top-section">
-    <h2 class="section-heading">Financial Signals <span class="badge">${rows.length}</span></h2>
+    ${renderSectionHeading('Financial Signals', {
+      count: rows.length,
+      hint: 'Connect reliability and performance improvements to financial outcomes.'
+    })}
     <div class="table-wrapper">
       <table class="styled-table leadership-table">
         <thead>
@@ -838,7 +878,10 @@ function renderOpportunities(d) {
 
   return `
   <section id="sec-opportunities" class="top-section">
-    <h2 class="section-heading">DEM Opportunity Map <span class="badge">${ops.length}</span></h2>
+    ${renderSectionHeading('DEM Opportunity Map', {
+      count: ops.length,
+      hint: 'Turn insights into prioritized, actionable next steps for teams.'
+    })}
     <div class="table-wrapper">
       <table class="styled-table leadership-table">
         <thead>
@@ -887,7 +930,9 @@ function renderTalkTrack(d) {
   if (!d.recommended_talk_track) return '';
   return `
   <section id="sec-talk-track" class="top-section">
-    <h2 class="section-heading">Recommended Talk Track</h2>
+    ${renderSectionHeading('Recommended Talk Track', {
+      hint: 'Use this concise storyline for stakeholder readouts and alignment.'
+    })}
     <div class="exec-summary-card">
       <p>${escapeHtml(d.recommended_talk_track)}</p>
     </div>
@@ -900,7 +945,10 @@ function renderCompetitors(d) {
   if (!comps.length) return '';
   return `
   <section id="sec-competitors" class="top-section">
-    <h2 class="section-heading">Competitors <span class="badge">${comps.length}</span></h2>
+    ${renderSectionHeading('Competitors', {
+      count: comps.length,
+      hint: 'Benchmark competitor moves to create urgency and context.'
+    })}
     <div class="table-wrapper">
       <table class="styled-table leadership-table">
         <thead>
@@ -931,7 +979,10 @@ function renderIndustryBenchmarks(d) {
   if (!benchmarks.length) return '';
   return `
   <section id="sec-benchmarks" class="top-section">
-    <h2 class="section-heading">Industry Benchmarks <span class="badge">${benchmarks.length}</span></h2>
+    ${renderSectionHeading('Industry Benchmarks', {
+      count: benchmarks.length,
+      hint: 'Set realistic targets and maturity goals using external baselines.'
+    })}
     <div class="table-wrapper">
       <table class="styled-table leadership-table">
         <thead>

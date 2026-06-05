@@ -448,6 +448,29 @@ details[open] { background: #0f1623; }
   vertical-align: middle;
 }
 
+.heading-hint {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.05rem;
+  height: 1.05rem;
+  margin-left: 0.4rem;
+  border-radius: 999px;
+  border: 1px solid rgba(36,161,255,.5);
+  color: var(--dt-text-2);
+  font-size: 0.72rem;
+  line-height: 1;
+  cursor: help;
+  user-select: none;
+  background: rgba(36,161,255,.12);
+}
+
+.heading-hint:hover {
+  color: var(--dt-text);
+  border-color: rgba(36,161,255,.85);
+  background: rgba(36,161,255,.2);
+}
+
 /* ── Finding details tables ───────────────────────── */
 details .table-wrapper {
   margin: 0.5rem 0;
