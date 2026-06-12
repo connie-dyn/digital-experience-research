@@ -14,6 +14,9 @@
     <div class="brand">
       <span class="brand-name">Digital Experience Research</span>
     </div>
+    <div class="header-actions">
+      <button id="btnViewMyClients" class="btn primary" type="button">View My Clients</button>
+    </div>
   </header>
 
   <div class="layout">
@@ -74,6 +77,47 @@
   </div>
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- View My Clients Modal -->
+  <div id="myClientsModal" class="modal hidden" role="dialog" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2 id="modalTitle">View My Clients</h2>
+        <button id="btnCloseModal" class="btn-close" type="button" aria-label="Close modal">×</button>
+      </div>
+      <div class="modal-body">
+        <p class="modal-intro">To visualize your clients, follow these steps:</p>
+        <ol class="modal-instructions">
+          <li>Run the DEM Superprompt on your AI tool of choice (Claude, ChatGPT, etc.)</li>
+          <li>Copy the JSON output from your AI</li>
+          <li>Choose one of the options below to load your data</li>
+        </ol>
+
+        <div class="modal-options">
+          <div class="modal-option">
+            <h3>Option 1: Select a Folder of JSON Files</h3>
+            <p class="help-text">If you saved multiple client JSON files to a local folder, select that folder here.</p>
+            <div class="inline-actions">
+              <button id="btnPickFolderModal" class="btn primary" type="button">Select Folder</button>
+              <input id="dirInputModal" class="visually-hidden" type="file" webkitdirectory directory multiple accept=".json" />
+            </div>
+          </div>
+
+          <div class="modal-divider">OR</div>
+
+          <div class="modal-option">
+            <h3>Option 2: Paste a Single JSON</h3>
+            <p class="help-text">Paste your AI's JSON output below, then click "View Now".</p>
+            <textarea id="pasteJsonInputModal" class="text-paste" aria-label="Paste client JSON" placeholder="Paste your client JSON here..."></textarea>
+            <div class="inline-actions">
+              <button id="btnVisualizeJsonModal" class="btn primary" type="button">View Now</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
 
   <script src="superprompt.bundle.js"></script>
   <script src="app.js"></script>

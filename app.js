@@ -7,6 +7,7 @@
 /* ── State ────────────────────────────────────────────────────────── */
 const state = {
   clients: [],
+  temporaryClients: [], // Temporary clients for this session
   currentClientId: null,
   numberFmt: new Intl.NumberFormat(undefined, { maximumFractionDigits: 0 }),
   currencyFmt: new Intl.NumberFormat(undefined, {
@@ -29,6 +30,14 @@ const el = {
   btnCopySuperprompt: document.getElementById('btnCopySuperprompt'),
   pasteJsonInput: document.getElementById('pasteJsonInput'),
   btnVisualizeJson: document.getElementById('btnVisualizeJson'),
+  // Modal elements
+  myClientsModal: document.getElementById('myClientsModal'),
+  btnViewMyClients: document.getElementById('btnViewMyClients'),
+  btnCloseModal: document.getElementById('btnCloseModal'),
+  btnPickFolderModal: document.getElementById('btnPickFolderModal'),
+  dirInputModal: document.getElementById('dirInputModal'),
+  pasteJsonInputModal: document.getElementById('pasteJsonInputModal'),
+  btnVisualizeJsonModal: document.getElementById('btnVisualizeJsonModal'),
 };
 
 const BUNDLED_JSON_DIR = 'Client JSONs';
@@ -202,6 +211,55 @@ function renderSubheading(title, options = {}) {
   return `<h3 class="section-subheading">${escapeHtml(title)}${badge}${headingHint(hint, title)}</h3>`;
 }
 
+// ═══════════════════════════════════════════════════════════════════════
+// MODAL MANAGEMENT
+// ═══════════════════════════════════════════════════════════════════════
+
+function openModal() {
+  if (el.myClientsModal) {
+    el.myClientsModal.classList.remove('hidden');
+    el.myClientsModal.setAttribute('aria-hidden', 'false');
+    // Focus the close button for accessibility
+    setTimeout(() => el.btnCloseModal?.focus(), 100);
+  }
+}
+
+function closeModal() {
+  if (el.myClientsModal) {
+    el.myClientsModal.classList.add('hidden');
+    el.myClientsModal.setAttribute('aria-hidden', 'true');
+    // Clear inputs
+    if (el.pasteJsonInputModal) el.pasteJsonInputModal.value = '';
+    if (el.dirInputModal) el.dirInputModal.value = '';
+  }
+}
+
+// Modal button event listeners
+if (el.btnViewMyClients) {
+  el.btnViewMyClients.addEventListener('click', openModal);
+}
+
+if (el.btnCloseModal) {
+  el.btnCloseModal.addEventListener('click', closeModal);
+}
+
+// Close modal on overlay click
+if (el.myClientsModal) {
+  el.myClientsModal.addEventListener('click', (ev) => {
+    if (ev.target === el.myClientsModal || ev.target.classList.contains('modal-overlay')) {
+      closeModal();
+    }
+  });
+  // Close modal on Escape key
+  document.addEventListener('keydown', (ev) => {
+    if (ev.key === 'Escape' && !el.myClientsModal.classList.contains('hidden')) {
+      closeModal();
+    }
+  });
+}
+
+// ═══════════════════════════════════════════════════════════════════════
+
 // ── Finding Index Builder ────────────────────────────────────────
 function buildFindingIndex(d) {
   const index = {};
@@ -218,7 +276,104 @@ function buildFindingIndex(d) {
 }
 
 // ═══════════════════════════════════════════════════════════════════════
-// FOLDER LOADING
+// FOLDER LOADING (Modal Version)
+// ═══════════════════════════════════════════════════════════════════════
+
+if (el.btnPickFolderModal) {
+  el.btnPickFolderModal.addEventListener('click', async () => {
+    if ('showDirectoryPicker' in window) {
+      try {
+        const dirHandle = await window.showDirectoryPicker();
+        const jsonFiles = [];
+        for await (const entry of dirHandle.values()) {
+          if (entry.kind === 'file' && entry.name.toLowerCase().endsWith('.json')) {
+            jsonFiles.push(entry);
+          }
+        }
+        if (!jsonFiles.length) {
+          toast('No .json files found in the selected folder.');
+          return;
+        }
+        const filePairs = await Promise.all(
+          jsonFiles.map(async (fh) => ({ name: fh.name, file: await fh.getFile() }))
+        );
+        await loadFiles(filePairs.map((p) => p.file), true);
+        closeModal();
+      } catch (e) {
+        if (e?.name !== 'AbortError') {
+          console.error(e);
+          toast('Could not access folder. Try the file-input fallback.');
+        }
+      }
+    } else if (el.dirInputModal) {
+      el.dirInputModal.click();
+    }
+  });
+}
+
+if (el.dirInputModal) {
+  el.dirInputModal.addEventListener('change', async (ev) => {
+    const files = Array.from(ev.target.files || []).filter((f) =>
+      f.name.toLowerCase().endsWith('.json')
+    );
+    if (!files.length) {
+      toast('No .json files selected.');
+      return;
+    }
+    await loadFiles(files, true);
+    closeModal();
+  });
+}
+
+if (el.btnVisualizeJsonModal && el.pasteJsonInputModal) {
+  el.btnVisualizeJsonModal.addEventListener('click', () => {
+    const raw = el.pasteJsonInputModal.value.trim();
+    if (!raw) {
+      toast('Paste a client JSON first.');
+      return;
+    }
+
+    const cleaned = raw
+      .replace(/^```(?:json)?\s*/i, '')
+      .replace(/\s*```$/i, '')
+      .trim();
+
+    let parsed;
+    try {
+      parsed = JSON.parse(cleaned);
+    } catch (e) {
+      console.error('Invalid pasted JSON:', e);
+      toast('Invalid JSON. Check for missing commas or quotes.');
+      return;
+    }
+
+    const entries = Array.isArray(parsed) ? parsed : [parsed];
+    const validEntries = entries.filter((x) => x && typeof x === 'object');
+
+    if (!validEntries.length) {
+      toast('No valid client object found in pasted JSON.');
+      return;
+    }
+
+    const clients = validEntries.map((data, idx) => ({
+      id: crypto.randomUUID(),
+      name: getClientName(data, `Pasted Client ${idx + 1}.json`),
+      sourceFile: 'Pasted JSON',
+      data,
+      isTemporary: true,
+    }));
+
+    setClients(clients, {
+      sourceLabel: 'pasted client JSON object',
+      messagePrefix: 'Visualized',
+      isTemporary: true,
+    });
+    closeModal();
+  });
+}
+
+// ═══════════════════════════════════════════════════════════════════════
+// ORIGINAL FOLDER LOADING (for backward compatibility)
 // ═══════════════════════════════════════════════════════════════════════
 
 if (el.btnPickFolder) {
@@ -340,7 +495,7 @@ loadSuperpromptIntoTextarea();
 tryAutoLoadBundledClients();
 
 function setClients(clients, options = {}) {
-  const { sourceLabel = 'client file', messagePrefix = 'Loaded' } = options;
+  const { sourceLabel = 'client file', messagePrefix = 'Loaded', isTemporary = false } = options;
   const results = [...clients];
 
   if (!results.length) {
@@ -350,17 +505,27 @@ function setClients(clients, options = {}) {
   results.sort((a, b) =>
     a.name.localeCompare(b.name, undefined, { sensitivity: 'base' })
   );
-  state.clients = results;
+
+  if (isTemporary) {
+    state.temporaryClients = results;
+  } else {
+    state.clients = results;
+  }
+
   buildClientList();
-  selectClient(state.clients[0].id);
+  const allClients = [...state.temporaryClients, ...state.clients];
+  const firstClient = allClients[0];
+  if (firstClient) {
+    selectClient(firstClient.id);
+  }
   toast(
-    `${messagePrefix} ${state.clients.length} ${sourceLabel}${
-      state.clients.length > 1 ? 's' : ''
+    `${messagePrefix} ${results.length} ${sourceLabel}${
+      results.length > 1 ? 's' : ''
     }.`
   );
 }
 
-async function loadFiles(files) {
+async function loadFiles(files, isTemporary = false) {
   const results = (
     await Promise.all(
       files.map(async (f) => {
@@ -372,6 +537,7 @@ async function loadFiles(files) {
             name: getClientName(data, f.name),
             sourceFile: f.name,
             data,
+            isTemporary,
           };
         } catch (e) {
           console.warn('Skipping invalid JSON:', f.name, e);
@@ -389,6 +555,7 @@ async function loadFiles(files) {
   setClients(results, {
     sourceLabel: 'client file',
     messagePrefix: 'Loaded',
+    isTemporary,
   });
 }
 
@@ -485,6 +652,36 @@ const NAV_SECTIONS = [
 
 function buildClientList() {
   el.clientList.innerHTML = '';
+  
+  // Display temporary clients first with special styling
+  for (const c of state.temporaryClients) {
+    const li = document.createElement('li');
+    li.setAttribute('role', 'treeitem');
+
+    const btn = document.createElement('button');
+    btn.className = 'client-item temporary';
+    btn.textContent = c.name;
+    btn.setAttribute('aria-selected', String(c.id === state.currentClientId));
+    btn.setAttribute('title', 'This client is temporary for this session only');
+    btn.addEventListener('click', () => selectClient(c.id));
+    li.appendChild(btn);
+
+    if (c.id === state.currentClientId) {
+      const sub = document.createElement('div');
+      sub.className = 'subnav';
+      for (const s of NAV_SECTIONS) {
+        const sb = document.createElement('button');
+        sb.textContent = s.label;
+        sb.addEventListener('click', () => scrollToSection(s.id));
+        sub.appendChild(sb);
+      }
+      li.appendChild(sub);
+    }
+
+    el.clientList.appendChild(li);
+  }
+  
+  // Display regular bundled clients
   for (const c of state.clients) {
     const li = document.createElement('li');
     li.setAttribute('role', 'treeitem');
@@ -515,7 +712,11 @@ function buildClientList() {
 function selectClient(clientId) {
   state.currentClientId = clientId;
   buildClientList();
-  const client = state.clients.find((x) => x.id === clientId);
+  // Search in both temporary and regular clients
+  let client = state.temporaryClients.find((x) => x.id === clientId);
+  if (!client) {
+    client = state.clients.find((x) => x.id === clientId);
+  }
   if (!client) return;
   el.welcome.classList.add('hidden');
   el.detail.classList.remove('hidden');
