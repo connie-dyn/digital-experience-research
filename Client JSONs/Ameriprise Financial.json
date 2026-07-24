@@ -1,0 +1,744 @@
+{
+  "report_metadata": {
+    "client_name": "Ameriprise Financial, Inc.",
+    "date_generated": "2026-07-10",
+    "industry": "Financial Services — Wealth & Asset Management, Insurance & Annuities",
+    "hq_location": "Minneapolis, Minnesota, USA",
+    "employees": "~22,000 (approx. 10,000 financial advisors)",
+    "annual_revenue": "$18.5B GAAP net revenues (FY2025); $18.3B adjusted operating",
+    "leadership": [
+      {
+        "role": "Chairman and Chief Executive Officer",
+        "name": "James M. Cracchiolo",
+        "linkedin": "https://www.linkedin.com/in/jim-cracchiolo-a95770108"
+      },
+      {
+        "role": "Executive Vice President and Chief Financial Officer",
+        "name": "Walter S. Berman",
+        "linkedin": null
+      },
+      {
+        "role": "Executive Vice President and Global Chief Information Officer (Head of Technology, Service & Operations)",
+        "name": "Gerard Smyth",
+        "linkedin": "https://www.linkedin.com/in/gerardpsmyth"
+      },
+      {
+        "role": "Executive Vice President – Marketing, Communications and Community Relations",
+        "name": "Deirdre D. McGraw",
+        "linkedin": null
+      },
+      {
+        "role": "President – Advice & Wealth Management, Products and Service Delivery",
+        "name": "Joseph E. Sweeney",
+        "linkedin": null
+      },
+      {
+        "role": "EVP and Global Chief Investment Officer – Columbia Threadneedle Investments",
+        "name": "William Davies",
+        "linkedin": null
+      }
+    ],
+    "ticker": "NYSE: AMP",
+    "market_cap": "~$42.7B–$50.2B (2025–2026 range)",
+    "key_digital_properties": [
+      "ameriprise.com",
+      "my.ameriprise.com",
+      "wam.ameriprise.com",
+      "ameripriseadvisors.com",
+      "Ameriprise Financial mobile app (iOS)",
+      "Ameriprise Financial mobile app (Android)",
+      "Ameriprise Advisor Deposit app"
+    ]
+  },
+  "executive_summary": "Ameriprise Financial is a diversified, advisor-led wealth and asset management leader whose digital properties serve as trust and productivity engines rather than transactional storefronts, giving reliability and experience outsized strategic weight. Leadership, led by CIO Gerard Smyth, consistently frames digital transformation, automation, and client/advisor experience as core investment priorities, validated by external technology-innovation recognition. Customer sentiment is polarized: the mobile app is highly rated for convenience while web and advisory-service channels attract meaningful complaint volume, and app reviewers cite loading, login, and feature-parity issues. Record AUM, double-digit transactional growth, and a 4.9/5 client-satisfaction score elevate digital reliability to a board-level KPI. Competitors are visibly accelerating AI and digital tooling investments, intensifying pressure to modernize. No single observability vendor publicly dominates the estate, creating a clear opportunity to standardize on Dynatrace DEM across the client portal, advisor platforms, and mobile app.",
+  "dem_revenue_estimate": {
+    "primary_domain": "ameriprise.com",
+    "total_rum_consuming_sessions": 17249050,
+    "estimated_rum_only_annual_revenue": {
+      "low": 39000,
+      "midpoint": 52000,
+      "high": 65000
+    },
+    "pricing_model": {
+      "low_price_per_session": 0.00225,
+      "mid_price_per_session": 0.003,
+      "high_price_per_session": 0.00375
+    }
+  },
+  "applications": [
+    {
+      "name": "ameriprise.com (Public Site & Client Access)",
+      "type": "web",
+      "domain": "ameriprise.com",
+      "monthly_visits": 1800000,
+      "annual_visits": 21600000,
+      "bounce_rate": 0.2487,
+      "rum_consuming_sessions": 16228080,
+      "priority_user_journeys": [
+        "New user registration / online account access setup",
+        "Client login and account dashboard view",
+        "Find-an-advisor / ZIP code advisor search",
+        "Account balance, positions, and performance review",
+        "Secure document access and e-signature",
+        "Market research, quotes, and financial calculators",
+        "Customer service and app FAQ / troubleshooting",
+        "Advisor recruiting / careers application"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "Personalized financial advice and planning tools",
+          "Educational resources, market insights, and calculators",
+          "Online account management convenience"
+        ],
+        "top_negative_themes": [
+          "Unclear advisor fees and aggressive sales tactics complaints",
+          "Slow / inconsistent service resolution across branch vs. corporate",
+          "Account transfer and paperwork processing friction"
+        ]
+      },
+      "competitive_observability_tools": [],
+      "third_party_services": {
+        "analytics": ["Qualtrics (VOC/experience)", "Adobe Analytics (typical)"],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": ["Akamai (typical financial-services CDN)"],
+        "marketing": ["Google Tag Manager (typical)"],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": ["Elan Financial Services (co-brand card integration)"]
+      }
+    },
+    {
+      "name": "my.ameriprise.com (Secure Client Portal)",
+      "type": "web",
+      "domain": "my.ameriprise.com",
+      "monthly_visits": 141700,
+      "annual_visits": 1700400,
+      "bounce_rate": 0.4857,
+      "rum_consuming_sessions": 874516,
+      "priority_user_journeys": [
+        "Secure client login and 2-step verification",
+        "Portfolio allocation and performance monitoring",
+        "Funds transfer between eligible and external accounts",
+        "Bill pay and recurring transfers",
+        "Message Center secure communication with advisor",
+        "Total View aggregated account picture"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "Consolidated view of total asset value",
+          "Secure messaging with advisor",
+          "Convenient self-service account actions"
+        ],
+        "top_negative_themes": [
+          "Login / authentication friction",
+          "Feature parity gaps vs. desktop",
+          "Session timeout and reliability concerns"
+        ]
+      },
+      "competitive_observability_tools": [],
+      "third_party_services": {
+        "analytics": ["Qualtrics"],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": ["Akamai (typical)"],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": []
+      }
+    },
+    {
+      "name": "wam.ameriprise.com (Wealth/Advisor Management Portal)",
+      "type": "web",
+      "domain": "wam.ameriprise.com",
+      "monthly_visits": 77000,
+      "annual_visits": 924000,
+      "bounce_rate": 0.8415,
+      "rum_consuming_sessions": 146454,
+      "priority_user_journeys": [
+        "Advisor/client wealth account access",
+        "Banking and lending product servicing",
+        "Credit card / co-brand account linking",
+        "Account statement retrieval",
+        "Cash management servicing"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "Access to banking and credit products",
+          "Integration with broader Ameriprise account suite"
+        ],
+        "top_negative_themes": [
+          "Very high bounce rate signals landing/entry friction",
+          "Short average visit duration indicates task abandonment",
+          "Navigation complexity"
+        ]
+      },
+      "competitive_observability_tools": [],
+      "third_party_services": {
+        "analytics": ["Qualtrics"],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": ["Akamai (typical)"],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": ["Elan Financial Services"]
+      }
+    },
+    {
+      "name": "Ameriprise Financial Mobile App (iOS & Android)",
+      "type": "mobile",
+      "domain": "apps.apple.com/us/app/ameriprise-financial/id437992173 | com.ameriprise.AmeripriseFinancial",
+      "monthly_visits": null,
+      "annual_visits": null,
+      "bounce_rate": null,
+      "rum_consuming_sessions": null,
+      "priority_user_journeys": [
+        "Biometric / 2-step verification login",
+        "Account snapshot and total asset value view",
+        "Mobile check deposit",
+        "One-time and recurring funds transfers / bill pay",
+        "Document upload and e-signature",
+        "Secure Message Center with advisor",
+        "Push notification management",
+        "Market news, quotes, and historic charts"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "mixed",
+        "top_positive_themes": [
+          "App has improved and feels more reliable over time",
+          "Easy account checking and money transfer",
+          "Convenient e-signature saves time; clean simple design"
+        ],
+        "top_negative_themes": [
+          "Stuck on loading screen / spinning (reliability)",
+          "Login not recognizing correct credentials",
+          "Limited feature parity vs. desktop / 'can't see a quarter of what's on computer'"
+        ]
+      },
+      "competitive_observability_tools": [],
+      "third_party_services": {
+        "analytics": [],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": [],
+        "marketing": [],
+        "social": [],
+        "video": [],
+        "performance": [],
+        "other": ["SSL/encryption, session auto-logout (native security)"]
+      }
+    }
+  ],
+  "pillars": {
+    "leadership_strategic_signals": [
+      {
+        "id": "LS-001",
+        "app_ref": null,
+        "type": "executive_quote",
+        "headline": "CIO Gerard Smyth centers strategy on digital transformation of client, advisor, and employee experience",
+        "detail": "Smyth 'is particularly focused on advancing the client, advisor and employee experience through ongoing digital transformation,' moving processes online, expanding automation and analytics, and 'placing great value on the voice of the customer,' treating user feedback and data-driven insights as keys to meeting technology expectations.",
+        "source_name": "Equilar ExecAtlas – Gerard P. Smyth Executive Bio",
+        "source_url": "https://people.equilar.com/bio/gerard-smyth-ameriprise-financial-inc/32364416",
+        "source_date": "2025-02-11",
+        "speaker_or_author": "Gerard Smyth",
+        "speaker_title": "EVP & Global Chief Information Officer",
+        "monetary_impact": null,
+        "tags": ["digital_transformation", "client_experience", "voice_of_customer", "CIO"]
+      },
+      {
+        "id": "LS-002",
+        "app_ref": null,
+        "type": "press_release",
+        "headline": "Smyth: 'We consistently invest in and enhance our technology capabilities' as Ameriprise wins BISA Technology Innovation Award",
+        "detail": "On the PracticeTech® platform award, Smyth said Ameriprise is 'focused on integrating systems and data and automating manual tasks, so our financial advisors have more time to spend with clients and grow their businesses.' BISA recognized Ameriprise as a technology innovation leader in 2025.",
+        "source_name": "Ameriprise Financial Investor Relations – News Release",
+        "source_url": "https://ir.ameriprise.com/news/news-details/2025/Ameriprise-Financial-Earns-Technology-Innovation-Award-for-its-PracticeTech-platform/default.aspx",
+        "source_date": "2025-04-21",
+        "speaker_or_author": "Gerard Smyth",
+        "speaker_title": "EVP & Chief Information Officer",
+        "monetary_impact": null,
+        "tags": ["technology_award", "platform_investment", "automation"]
+      },
+      {
+        "id": "LS-003",
+        "app_ref": null,
+        "type": "earnings_call",
+        "headline": "CEO Cracchiolo ties continued investment in 'premier technology and security, digital tools' to shareholder value",
+        "detail": "On the Q2 2025 earnings call, Cracchiolo said the firm is 'transforming our operating model to drive best-in-class margins' and 'whether it's premier technology and security, digital tools or product solutions, we're constantly innovating and evolving with client and advisor needs.'",
+        "source_name": "Ameriprise Financial Newsroom – Q2 2025 Results",
+        "source_url": "https://www.ameriprise.com/newsroom/news-releases/ameriprise-financial-reports-second-quarter-2025-results",
+        "source_date": "2025-07-24",
+        "speaker_or_author": "James M. Cracchiolo",
+        "speaker_title": "Chairman & CEO",
+        "monetary_impact": null,
+        "tags": ["digital_tools", "operating_model", "technology_security"]
+      },
+      {
+        "id": "LS-004",
+        "app_ref": null,
+        "type": "investor_letter",
+        "headline": "2025 Annual Report: 'continuously evolving, innovating and adapting to better serve clients'",
+        "detail": "In his shareholder letter, Cracchiolo emphasizes a 132-year history of continuous evolution and innovation to 'better serve clients and create value for all our stakeholders,' framing transformation as central to the firm's identity in its 20th year as a public company.",
+        "source_name": "Ameriprise Financial 2025 Annual Report Microsite",
+        "source_url": "https://www.ameriprise.com/microsite/2025-annual-report",
+        "source_date": "2026-02-19",
+        "speaker_or_author": "James M. Cracchiolo",
+        "speaker_title": "Chairman & CEO",
+        "monetary_impact": null,
+        "tags": ["annual_report", "innovation", "client_service"]
+      }
+    ],
+    "digital_reputation_user_sentiment": [
+      {
+        "id": "DR-001",
+        "app_ref": "Ameriprise Financial Mobile App (iOS & Android)",
+        "type": "user_review",
+        "headline": "Mobile app highly rated (4.8–4.9) but reviewers report loading and login failures",
+        "detail": "The iOS app holds 4.9/5 across 37K ratings and Android 4.8/5 across 6.49K reviews (100K+ downloads). However, individual reviews cite the app 'stuck on the loading screen and just spinning,' credentials 'not recognized,' and limited feature parity ('can't see a quarter of what you can access on your computer') — classic RUM/Session Replay diagnostic gaps.",
+        "source_name": "Apple App Store & Google Play – Ameriprise Financial",
+        "source_url": "https://apps.apple.com/us/app/ameriprise-financial/id437992173",
+        "source_date": "2026-06-30",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["app_rating", "reliability", "login_failure", "feature_parity"]
+      },
+      {
+        "id": "DR-002",
+        "app_ref": null,
+        "type": "user_review",
+        "headline": "Web/advisory-service reviews skew strongly negative on Trustpilot and ConsumerAffairs",
+        "detail": "Trustpilot shows a 1.5/5 'Bad' TrustScore across 52 reviews and ConsumerAffairs a 1.8/5 across 434 reviews, with recurring complaints about fees, sales pressure, and slow multi-channel service resolution. The gap between app satisfaction and service reputation highlights the value of experience evidence across journeys.",
+        "source_name": "Trustpilot / ConsumerAffairs – Ameriprise Financial Reviews",
+        "source_url": "https://www.trustpilot.com/review/www.ameriprise.com",
+        "source_date": "2026-07-01",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["negative_sentiment", "service_quality", "reputation"]
+      },
+      {
+        "id": "DR-003",
+        "app_ref": null,
+        "type": "analyst_report",
+        "headline": "BBB logs 49 complaints over 3 years; 19 closed in last 12 months",
+        "detail": "The Better Business Bureau records 49 total complaints against Ameriprise Financial headquarters in the last three years (19 closed in the last 12 months), spanning service and processing issues — a signal of digital and operational friction in servicing journeys.",
+        "source_name": "Better Business Bureau – Ameriprise Financial",
+        "source_url": "https://www.bbb.org/us/mn/minneapolis/profile/financial-planning-consultants/ameriprise-financial-0704-551/complaints",
+        "source_date": "2025-09-15",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["complaints", "service_friction"]
+      },
+      {
+        "id": "DR-004",
+        "app_ref": null,
+        "type": "award",
+        "headline": "Ameriprise named to Forbes' America's Best Companies (2025 & 2026) and WSJ Best-Managed Companies",
+        "detail": "Ameriprise was recognized on Forbes' 2025 and 2026 lists of America's Best Companies, ranked a Top 250 firm on the WSJ Best-Managed Companies of 2025, and named to TIME's 2026 America's Most Iconic Companies — reputational assets that raise the stakes for consistent digital experience.",
+        "source_name": "Ameriprise Financial / MarketScreener – FY2025 Results",
+        "source_url": "https://www.marketscreener.com/news/ameriprise-financial-reports-fourth-quarter-and-full-year-2025-results-ce7e5bded089f22c",
+        "source_date": "2026-01-29",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["award", "brand_reputation"]
+      }
+    ],
+    "financial_earnings_signals": [
+      {
+        "id": "FE-001",
+        "app_ref": null,
+        "type": "earnings_call",
+        "headline": "Transactional activity up 10% and client satisfaction at 4.9/5 in Q1 2026",
+        "detail": "Q1 2026 results reported transactional activity increased 10% (annuity and brokerage sales), a client engagement/satisfaction score of 4.9 out of 5, and adviser productivity of $1.2M per adviser (+10% YoY) — digital-servicing volume and satisfaction metrics that directly benefit from DEM instrumentation.",
+        "source_name": "The Motley Fool – Ameriprise Q1 2026 Earnings Transcript",
+        "source_url": "https://www.fool.com/earnings/call-transcripts/2026/04/23/ameriprise-amp-q1-2026-earnings-transcript/",
+        "source_date": "2026-04-23",
+        "speaker_or_author": "James M. Cracchiolo",
+        "speaker_title": "Chairman & CEO",
+        "monetary_impact": "+10% transactional activity; 4.9/5 client satisfaction",
+        "tags": ["transaction_growth", "client_satisfaction", "advisor_productivity"]
+      },
+      {
+        "id": "FE-002",
+        "app_ref": null,
+        "type": "earnings_call",
+        "headline": "Record $1.7T AUMA and Q4 revenue up 10% to $4.9B with continued technology investment",
+        "detail": "Q4 2025 delivered record results — revenue up 10% YoY to $4.9B, adjusted EPS +16% to $10.83, ROE 53.2% — with management guiding to 'continued investment in technology and advisor productivity' in 2026 and AUMA reaching a record $1.7 trillion.",
+        "source_name": "Yahoo Finance / Quartr – AMP Q4 FY2025 Transcript",
+        "source_url": "https://finance.yahoo.com/quote/AMP/earnings/AMP-Q4-2025-earnings_call-400046.html",
+        "source_date": "2026-01-29",
+        "speaker_or_author": "Walter S. Berman",
+        "speaker_title": "EVP & CFO",
+        "monetary_impact": "$4.9B quarterly revenue; $1.7T AUMA",
+        "tags": ["revenue_growth", "technology_investment", "AUM"]
+      },
+      {
+        "id": "FE-003",
+        "app_ref": null,
+        "type": "analyst_report",
+        "headline": "Technology investments credited for margin and productivity gains in 2025",
+        "detail": "Analysis of Q2 2025 performance attributes sustained high margins and EPS gains to 'rigorous expense discipline and strategic technology investments,' with the firm 'investing in client experience and technology' and leveraging automation for expense optimization.",
+        "source_name": "Silicon Flash – Ameriprise Q2 2025 Deep Dive",
+        "source_url": "https://siliconflash.com/driving-growth-and-innovation-a-deep-dive-into-ameriprises-q2-2025-performance/",
+        "source_date": "2025-07-24",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["margin", "technology_investment", "automation"]
+      }
+    ],
+    "technology_talent_investment": [
+      {
+        "id": "TT-001",
+        "app_ref": null,
+        "type": "job_posting",
+        "headline": "236+ open roles including Enterprise Architecture Platforms & AI, Quality Engineering, and AI/ML Ops",
+        "detail": "Ameriprise's careers site lists 200+ open technology roles including 'Vice President, Enterprise Architecture Platforms & AI Enablement,' 'Sr AI Automation Engineer – SDLC & GenAI Platforms,' 'Sr Full Stack AI Engineer,' 'Senior Quality Assurance Analyst,' and 'AI/ML Operations Engineer' — evidence of active cloud, AI, and reliability engineering buildout that pairs naturally with DEM.",
+        "source_name": "Ameriprise Careers / Workday Job Board",
+        "source_url": "https://ameriprise.wd5.myworkdayjobs.com/Ameriprise",
+        "source_date": "2026-07-09",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["hiring", "AI", "enterprise_architecture", "quality_engineering"]
+      },
+      {
+        "id": "TT-002",
+        "app_ref": null,
+        "type": "tech_blog",
+        "headline": "18-month Technology Leadership Development Program builds cloud-native, automation, and app-migration talent",
+        "detail": "Ameriprise runs an 18-month Technology Leadership Development Program targeting CS/engineering graduates with rotations focused on 'cloud-native tools, automation, and application migration,' plus 2025 investments in AI and automation (e.g., the Signature Wealth UMA platform integrating 85+ investment models).",
+        "source_name": "AInvest – Next-Gen Advisors & Wealth Management Innovation",
+        "source_url": "https://www.ainvest.com/news/rise-gen-advisors-future-wealth-management-innovation-2508/",
+        "source_date": "2025-08-26",
+        "speaker_or_author": "Julian West",
+        "speaker_title": "Analyst (AInvest)",
+        "monetary_impact": null,
+        "tags": ["cloud_migration", "talent_program", "automation", "AI"]
+      },
+      {
+        "id": "TT-003",
+        "app_ref": null,
+        "type": "vendor_announcement",
+        "headline": "PracticeTech® integrated advisor platform signals appetite for unified, data-integrated tooling",
+        "detail": "The BISA-award-winning PracticeTech® platform is a 'secure, integrated technology capability' unifying reporting, delegation, meeting prep, and marketing — indicating a strategic preference for integrated, observable platforms where DEM can provide end-to-end experience telemetry.",
+        "source_name": "CSIMarket – Ameriprise Strategic Innovations",
+        "source_url": "https://csimarket.com/news/ameriprise-financial-s-strategic-innovations-and-advisor-acquisitions-signal-growth-trajectory2025-04-21191306",
+        "source_date": "2025-04-21",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["platform", "integration", "advisor_tech"]
+      }
+    ],
+    "transformation_strategic_initiatives": [
+      {
+        "id": "TS-001",
+        "app_ref": null,
+        "type": "product_launch",
+        "headline": "Launch of Ameriprise Signature Wealth Program (unified managed account platform)",
+        "detail": "In Q2 2025 Ameriprise launched the Signature Wealth Program, a UMA platform letting advisors build personalized portfolios from 85+ institutional models in a single interface — a new digital platform surface that expands the instrumentable footprint for RUM and Business Analytics.",
+        "source_name": "Ameriprise Newsroom – Q2 2025 Results",
+        "source_url": "https://www.ameriprise.com/newsroom/news-releases/ameriprise-financial-reports-second-quarter-2025-results",
+        "source_date": "2025-07-24",
+        "speaker_or_author": "James M. Cracchiolo",
+        "speaker_title": "Chairman & CEO",
+        "monetary_impact": null,
+        "tags": ["product_launch", "platform", "UMA"]
+      },
+      {
+        "id": "TS-002",
+        "app_ref": null,
+        "type": "partnership",
+        "headline": "Huntington Bank multi-year agreement adds ~260 advisers and $28B in assets (onboarding late 2026)",
+        "detail": "Ameriprise signed a multiyear deal with Huntington Bank adding approximately 260 advisers and ~$28 billion in assets, with onboarding planned for late 2026 — a large-scale platform/onboarding migration that raises reliability and experience-monitoring stakes across advisor and client channels.",
+        "source_name": "The Motley Fool – Ameriprise Q1 2026 Earnings Transcript",
+        "source_url": "https://www.fool.com/earnings/call-transcripts/2026/04/23/ameriprise-amp-q1-2026-earnings-transcript/",
+        "source_date": "2026-04-23",
+        "speaker_or_author": "James M. Cracchiolo",
+        "speaker_title": "Chairman & CEO",
+        "monetary_impact": "~$28B assets; ~260 advisers",
+        "tags": ["partnership", "onboarding", "migration", "scale"]
+      },
+      {
+        "id": "TS-003",
+        "app_ref": null,
+        "type": "org_change",
+        "headline": "Operating-model transformation with automation and AI as expense/experience levers",
+        "detail": "Management repeatedly cites 'transforming our operating model,' 'firm-wide operational transformation,' and 'client experience enhancements' as drivers of best-in-class margins, with asset-management operating margin reaching 44% in Q1 2026 'reflecting transformation efforts.'",
+        "source_name": "Stock Analysis – AMP Earnings Transcripts Summary",
+        "source_url": "https://stockanalysis.com/stocks/amp/transcripts/",
+        "source_date": "2026-04-23",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": "44% asset mgmt operating margin",
+        "tags": ["operating_model", "transformation", "automation"]
+      }
+    ],
+    "industry_competitive_pressure": [
+      {
+        "id": "IC-001",
+        "app_ref": null,
+        "type": "competitor_dx_investment",
+        "headline": "Charles Schwab piloting 40 AI-driven advisor-client tools at scale",
+        "detail": "Schwab, serving ~15,000 RIAs and $4.7T in that channel, is 'currently testing 40 AI-driven tools' to improve efficiency and personalization in real-time advisor-client engagement — direct competitive pressure on Ameriprise's digital advisor experience.",
+        "source_name": "Advisor Perspectives – Advisor Tech AI Race",
+        "source_url": "https://www.advisorperspectives.com/articles/2025/08/20/advisor-tech-whos-winning-ai-race",
+        "source_date": "2025-08-20",
+        "speaker_or_author": "3xEquity",
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["competitor", "AI", "Schwab", "advisor_tech"]
+      },
+      {
+        "id": "IC-002",
+        "app_ref": null,
+        "type": "competitor_dx_investment",
+        "headline": "Raymond James, LPL Financial, Cetera, and Ameriprise all 'moving aggressively' on embedded AI",
+        "detail": "Industry analysis names Raymond James and LPL Financial among firms 'moving aggressively to implement AI' embedded directly into advisor workflows (not pilots) to support personalization, efficiency, and new revenue — heightening the urgency for reliable, observable digital experiences.",
+        "source_name": "Advisor Perspectives – Advisor Tech AI Race",
+        "source_url": "https://www.advisorperspectives.com/articles/2025/08/20/advisor-tech-whos-winning-ai-race",
+        "source_date": "2025-08-20",
+        "speaker_or_author": "3xEquity",
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["competitor", "AI", "LPL", "Raymond_James"]
+      },
+      {
+        "id": "IC-003",
+        "app_ref": null,
+        "type": "competitor_move",
+        "headline": "Edward Jones investing $500M in technology upgrades",
+        "detail": "Comparative reviews note Edward Jones — a direct Ameriprise competitor with ~$1.8–1.9T in client assets — has committed roughly $500M to technology/digital-tool upgrades, raising the digital-experience baseline in advisor-led wealth management.",
+        "source_name": "Unbiased – LPL Financial vs. Edward Jones",
+        "source_url": "https://www.unbiased.com/discover/financial-advice/lpl-financial-vs-edward-jones",
+        "source_date": "2026-05-11",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": "$500M technology investment (Edward Jones)",
+        "tags": ["competitor", "Edward_Jones", "tech_investment"]
+      },
+      {
+        "id": "IC-004",
+        "app_ref": null,
+        "type": "regulatory",
+        "headline": "Financial-services digital channels face WCAG/ADA accessibility and data-privacy (GDPR/CCPA) mandates",
+        "detail": "As a global wealth manager operating across the US, UK, EU (Columbia Threadneedle), and India, Ameriprise's client-facing digital properties are subject to accessibility (WCAG/ADA) and privacy (GDPR/CCPA) requirements — compliance drivers where synthetic monitoring and RUM support availability and experience SLAs.",
+        "source_name": "Ameriprise Careers – Global Operations Overview",
+        "source_url": "https://ameriprise.wd5.myworkdayjobs.com/Ameriprise",
+        "source_date": "2026-07-09",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["regulatory", "accessibility", "privacy", "global"]
+      }
+    ]
+  },
+  "financial_signals_table": [
+    {
+      "metric": "FY2025 GAAP net revenues",
+      "value": "$18.48B",
+      "source_url": "https://www.ameriprise.com/microsite/2025-annual-report",
+      "source_label": "2025 Annual Report"
+    },
+    {
+      "metric": "Assets under management, administration & advisement (FY2025)",
+      "value": "$1.694T (record)",
+      "source_url": "https://www.marketscreener.com/news/ameriprise-financial-reports-fourth-quarter-and-full-year-2025-results-ce7e5bded089f22c",
+      "source_label": "FY2025 Results"
+    },
+    {
+      "metric": "Q1 2026 transactional activity growth",
+      "value": "+10% YoY",
+      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/04/23/ameriprise-amp-q1-2026-earnings-transcript/",
+      "source_label": "Q1 2026 Earnings Transcript"
+    },
+    {
+      "metric": "Client satisfaction / engagement score (Q1 2026)",
+      "value": "4.9 / 5.0",
+      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/04/23/ameriprise-amp-q1-2026-earnings-transcript/",
+      "source_label": "Q1 2026 Earnings Transcript"
+    },
+    {
+      "metric": "Adviser productivity (Q1 2026)",
+      "value": "$1.2M per adviser (+10% YoY)",
+      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/04/23/ameriprise-amp-q1-2026-earnings-transcript/",
+      "source_label": "Q1 2026 Earnings Transcript"
+    },
+    {
+      "metric": "Mobile app rating (iOS / Android)",
+      "value": "4.9 (37K ratings) / 4.8 (6.49K reviews); 100K+ downloads",
+      "source_url": "https://apps.apple.com/us/app/ameriprise-financial/id437992173",
+      "source_label": "App Store / Google Play"
+    }
+  ],
+  "observability_footprint_summary": "Public technology fingerprinting did not surface a dominant incumbent RUM/observability vendor across ameriprise.com, my.ameriprise.com, or wam.ameriprise.com; the most consistently detectable third-party experience tooling is Qualtrics (VOC/survey) alongside typical financial-services CDN (Akamai) and tag management. Hiring and program signals show heavy investment in cloud-native migration, AI/ML operations, enterprise-architecture-plus-AI platforms, and quality engineering, indicating an expanding, modernizing estate that currently lacks a publicly evident unified digital-experience monitoring standard. This is a favorable displacement/greenfield posture for Dynatrace: with app reliability complaints (loading, login) and high-bounce advisory portals unaddressed, Dynatrace RUM, Mobile RUM, Session Replay, and Synthetics can become the single system of record for digital experience across client, advisor, and banking journeys ahead of the large Huntington Bank onboarding.",
+  "third_party_risk_summary": {
+    "total_scripts_detected": 6,
+    "high_risk_categories": ["analytics (Qualtrics/Adobe)", "security_cdn (Akamai)", "marketing (Google Tag Manager)", "other (Elan Financial co-brand integrations)"],
+    "dem_implication": "Even a lean third-party stack introduces performance and reliability risk on authenticated financial journeys — survey/VOC scripts, tag managers, and co-brand financial integrations (Elan) can degrade Core Web Vitals and inject third-party failures on login and funds-transfer flows. Dynatrace RUM with third-party/resource waterfall analysis and Session Replay would pinpoint which external calls cause the 'stuck loading' and login-failure symptoms reported by app users, protecting the 4.9/5 satisfaction KPI."
+  },
+  "journey_to_dem_mapping": [
+    {
+      "app": "Ameriprise Financial Mobile App (iOS & Android)",
+      "journey": "Biometric/2-step login and account snapshot",
+      "dem_capabilities": ["Mobile RUM", "Session Replay", "Error Tracking", "Crash Analytics"],
+      "business_value": "Directly addresses 'stuck on loading' and credential-not-recognized complaints that threaten the 4.8–4.9 app rating and erode client trust in the highest-frequency journey."
+    },
+    {
+      "app": "Ameriprise Financial Mobile App (iOS & Android)",
+      "journey": "Mobile check deposit and funds transfer",
+      "dem_capabilities": ["Mobile RUM", "Session Replay", "Business Analytics", "Error Tracking"],
+      "business_value": "Protects money-movement success rates and self-service completion — the transactional activity (+10% YoY) that management ties to revenue and satisfaction."
+    },
+    {
+      "app": "my.ameriprise.com (Secure Client Portal)",
+      "journey": "Secure login, portfolio review, and Message Center",
+      "dem_capabilities": ["RUM", "Session Replay", "Synthetics", "Core Web Vitals"],
+      "business_value": "Reduces authentication friction and feature-parity abandonment on the primary web servicing surface, improving client engagement scores."
+    },
+    {
+      "app": "wam.ameriprise.com (Wealth/Advisor Management Portal)",
+      "journey": "Advisor/client wealth and banking servicing",
+      "dem_capabilities": ["RUM", "Synthetics", "API Monitoring"],
+      "business_value": "An 84% bounce rate and 25-second average visits signal severe entry friction; RUM + Synthetics would isolate whether it is availability, performance, or navigation, protecting advisor productivity ($1.2M/adviser)."
+    },
+    {
+      "app": "ameriprise.com (Public Site & Client Access)",
+      "journey": "New user registration / online account access setup",
+      "dem_capabilities": ["RUM", "Synthetics", "Session Replay", "Core Web Vitals"],
+      "business_value": "Ensures reliable onboarding ahead of the Huntington Bank migration (~260 advisers, ~$28B assets) where thousands of new clients will register."
+    }
+  ],
+  "dem_opportunity_map": [
+    {
+      "finding": "Mobile app 4.8–4.9 rated but reviewers report loading/spinning and login failures with no evident RUM standard",
+      "dem_capability": "Mobile RUM",
+      "priority": "high",
+      "finding_refs": ["DR-001", "FE-001"]
+    },
+    {
+      "finding": "Feature-parity and reliability complaints across app and portal need session-level root-cause evidence",
+      "dem_capability": "Session Replay",
+      "priority": "high",
+      "finding_refs": ["DR-001", "DR-002"]
+    },
+    {
+      "finding": "wam.ameriprise.com shows 84% bounce and 25s visits, indicating availability/performance friction on a servicing portal",
+      "dem_capability": "Synthetics",
+      "priority": "high",
+      "finding_refs": ["DR-003"]
+    },
+    {
+      "finding": "Huntington Bank onboarding (~260 advisers, ~$28B) and Signature Wealth launch expand instrumentable surfaces during a high-risk migration window",
+      "dem_capability": "Unified Platform",
+      "priority": "high",
+      "finding_refs": ["TS-001", "TS-002"]
+    },
+    {
+      "finding": "+10% transactional activity and 4.9/5 satisfaction make money-movement journeys business-critical KPIs",
+      "dem_capability": "Business Analytics",
+      "priority": "medium",
+      "finding_refs": ["FE-001", "FE-002"]
+    },
+    {
+      "finding": "Competitors (Schwab 40 AI tools; Edward Jones $500M tech; LPL/Raymond James embedded AI) are raising the digital-experience baseline",
+      "dem_capability": "RUM",
+      "priority": "medium",
+      "finding_refs": ["IC-001", "IC-002", "IC-003"]
+    },
+    {
+      "finding": "Active cloud-native migration, AI/ML ops, and enterprise-architecture hiring indicate a modernizing estate needing unified observability",
+      "dem_capability": "Unified Platform",
+      "priority": "medium",
+      "finding_refs": ["TT-001", "TT-002", "TS-003"]
+    }
+  ],
+  "recommended_talk_track": "Ameriprise's own words make the case: CIO Gerard Smyth says he places 'great value on the voice of the customer' and is focused on advancing the client and advisor experience through digital transformation, while the CEO ties 'premier technology and digital tools' directly to shareholder value. Yet even with a 4.9/5 app rating and 4.9/5 client-satisfaction score, real users are reporting apps 'stuck on the loading screen' and logins that aren't recognized — exactly the blind spots Dynatrace Mobile RUM and Session Replay eliminate. With transactional activity up 10%, the Huntington Bank onboarding of ~260 advisers and ~$28B in assets landing in late 2026, and competitors like Schwab piloting 40 AI tools and Edward Jones investing $500M in technology, now is the moment to make Dynatrace the single system of record for digital experience across your client portal, advisor platforms, and mobile app — protecting the satisfaction and productivity KPIs your board watches most.",
+  "business_kpi": [
+    {
+      "kpi_name": "Client Satisfaction / Engagement Score",
+      "kpi_value": "4.9 / 5.0 (Q1 2026)",
+      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/04/23/ameriprise-amp-q1-2026-earnings-transcript/",
+      "source_label": "Q1 2026 Earnings Transcript",
+      "dem_relevance": "This board-visible KPI is directly influenced by digital reliability; RUM and Session Replay on login, transfer, and check-deposit journeys protect and improve it by surfacing and resolving the friction reviewers report."
+    },
+    {
+      "kpi_name": "Adviser Productivity (Revenue per Adviser)",
+      "kpi_value": "$1.2M per adviser (+10% YoY, Q1 2026)",
+      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/04/23/ameriprise-amp-q1-2026-earnings-transcript/",
+      "source_label": "Q1 2026 Earnings Transcript",
+      "dem_relevance": "Advisor-facing platforms (PracticeTech, wam.ameriprise.com) drive productivity; DEM on these surfaces reduces downtime and workflow friction that directly costs advisor selling time."
+    },
+    {
+      "kpi_name": "Mobile App Rating (iOS / Android)",
+      "kpi_value": "4.9 (37K ratings) / 4.8 (6.49K reviews)",
+      "source_url": "https://apps.apple.com/us/app/ameriprise-financial/id437992173",
+      "source_label": "Apple App Store / Google Play",
+      "dem_relevance": "App ratings are a public digital-experience scorecard; Mobile RUM + Crash/Error analytics defend the rating by catching loading and login failures before they generate negative reviews."
+    }
+  ],
+  "competitors": [
+    {
+      "name": "Charles Schwab",
+      "key_moves": "Serves ~15,000 RIAs and $4.7T in that channel; piloting 40 AI-driven tools for real-time advisor-client engagement, personalization, and workflow efficiency.",
+      "source_url": "https://www.advisorperspectives.com/articles/2025/08/20/advisor-tech-whos-winning-ai-race",
+      "source_label": "Advisor Perspectives (Aug 2025)"
+    },
+    {
+      "name": "Edward Jones",
+      "key_moves": "~$1.8–1.9T client assets; committed roughly $500M to technology/digital-tool upgrades and continues major investment in client-service tools; embedding AI into advisor workflows.",
+      "source_url": "https://www.unbiased.com/discover/financial-advice/lpl-financial-vs-edward-jones",
+      "source_label": "Unbiased (May 2026)"
+    },
+    {
+      "name": "LPL Financial",
+      "key_moves": "~$1T AUM independent-advisor platform 'moving aggressively' to embed AI directly into advisor workflows for personalization and efficiency; strong digital portal.",
+      "source_url": "https://www.advisorperspectives.com/articles/2025/08/20/advisor-tech-whos-winning-ai-race",
+      "source_label": "Advisor Perspectives (Aug 2025)"
+    },
+    {
+      "name": "Raymond James",
+      "key_moves": "Named among firms aggressively implementing embedded AI in advisor workflows (not pilots) to support client personalization and new revenue opportunities.",
+      "source_url": "https://www.advisorperspectives.com/articles/2025/08/20/advisor-tech-whos-winning-ai-race",
+      "source_label": "Advisor Perspectives (Aug 2025)"
+    }
+  ],
+  "industry_benchmarks": [
+    {
+      "benchmark": "ameriprise.com bounce rate (financial-services web)",
+      "value": "24.87% (Oct 2025)",
+      "source_url": "https://analytics.explodingtopics.com/website/ameriprise.com",
+      "source_label": "Semrush via Exploding Topics"
+    },
+    {
+      "benchmark": "my.ameriprise.com bounce rate (client portal)",
+      "value": "48.57%",
+      "source_url": "https://www.similarweb.com/website/my.ameriprise.com/",
+      "source_label": "SimilarWeb"
+    },
+    {
+      "benchmark": "wam.ameriprise.com bounce rate / avg visit (servicing portal)",
+      "value": "84.15% bounce; 00:00:25 avg visit",
+      "source_url": "https://www.similarweb.com/website/wam.ameriprise.com/",
+      "source_label": "SimilarWeb"
+    },
+    {
+      "benchmark": "ameriprise.com average visit duration",
+      "value": "4:38 (Oct 2025)",
+      "source_url": "https://analytics.explodingtopics.com/website/ameriprise.com",
+      "source_label": "Semrush via Exploding Topics"
+    }
+  ]
+}

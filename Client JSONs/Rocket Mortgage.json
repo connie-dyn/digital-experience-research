@@ -1,151 +1,135 @@
 {
-  "client": "Rocket Mortgage",
+  "report_metadata": {
+    "client_name": "Rocket Limited Partnership (operating partnership of Rocket Companies, Inc.)",
+    "date_generated": "2026-07-10",
+    "industry": "Fintech — Mortgage Origination & Servicing, Real Estate & Personal Finance",
+    "hq_location": "1050 Woodward Avenue, Detroit, Michigan 48226 (domestic jurisdiction: Michigan)",
+    "employees": "~14,000 (Rocket Companies pre-acquisition); materially expanded in 2025 via Mr. Cooper & Redfin, now serving ~10 million combined clients",
+    "annual_revenue": "$5.1B total revenue (FY2024); Q1 2026 adjusted revenue $2.82B, Adjusted EBITDA $738M (26% margin)",
+    "leadership": [
+      { "role": "Chief Executive Officer & Director (Rocket Companies); Interim CEO (Redfin)", "name": "Varun Krishna", "linkedin": "https://www.linkedin.com/in/varun-krishna-30019a22" },
+      { "role": "President, Chief Financial Officer & Treasurer", "name": "Brian Brown", "linkedin": "https://www.linkedin.com/in/brian-brown-3aa37a8a" },
+      { "role": "Chief Technology Officer (Group)", "name": "Shawn Malhotra", "linkedin": "https://ca.linkedin.com/in/shawn-malhotra-34b81022" },
+      { "role": "President & CEO, Rocket Mortgage", "name": "Jay Bray", "linkedin": null },
+      { "role": "Chief Product and Design Officer", "name": "Jamie Belsky", "linkedin": null },
+      { "role": "Chief Operating Officer", "name": "Heather Lovier", "linkedin": null },
+      { "role": "Chief Marketing Officer", "name": "Jonathan Mildenhall", "linkedin": null },
+      { "role": "Chief Data Officer (Rocket); CTO (Redfin)", "name": "Bridget Frey", "linkedin": null },
+      { "role": "Founder & Chairman", "name": "Dan Gilbert", "linkedin": null }
+    ],
+    "ticker": "RKT (parent: Rocket Companies, Inc., NYSE)",
+    "market_cap": null,
+    "key_digital_properties": [
+      "rocketmortgage.com",
+      "rocket.com",
+      "redfin.com",
+      "mrcooper.com (migrating into Rocket)",
+      "rocketmoney.com",
+      "rockethomes.com",
+      "rocketloans.com",
+      "Rocket Mortgage mobile app (iOS & Android)",
+      "Redfin mobile app (iOS & Android)",
+      "Rocket Money mobile app (iOS & Android)"
+    ]
+  },
+  "executive_summary": "Rocket has repositioned itself from a mortgage originator into an AI-first, end-to-end homeownership platform, consolidating three public companies (Rocket, Redfin, Mr. Cooper) onto one data-and-AI foundation. Leadership signals are consistently digital: a $500M AI investment, a first-ever group CTO, and agentic AI now driving prospecting and self-service preapprovals. The customer-facing estate is now multi-brand and high-volume, spanning mortgage application, home search, and servicing for roughly ten million homeowners. Voice-of-customer sentiment is strongly positive on the flagship app yet flags recurring payment and communication friction. Competitors are actively upgrading their own digital experiences, intensifying pressure. The platform convergence and servicing migration represent the strongest near-term catalysts for expanding Digital Experience Monitoring.",
   "dem_revenue_estimate": {
     "primary_domain": "rocketmortgage.com",
+    "total_rum_consuming_sessions": 662250600,
     "estimated_rum_only_annual_revenue": {
-      "low": 94000,
-      "high": 157000,
-      "midpoint": 126000
+      "low": 1490000,
+      "midpoint": 1987000,
+      "high": 2483000
+    },
+    "pricing_model": {
+      "low_price_per_session": 0.00225,
+      "mid_price_per_session": 0.003,
+      "high_price_per_session": 0.00375
     }
   },
   "applications": [
     {
-      "name": "Rocket Mortgage (Web)",
+      "name": "Rocket Mortgage (web)",
       "type": "web",
-      "annual_rum_consuming_sessions": 41864000,
+      "domain": "rocketmortgage.com",
+      "monthly_visits": 8300000,
+      "annual_visits": 99600000,
+      "bounce_rate": 0.5449,
+      "rum_consuming_sessions": 45327960,
       "priority_user_journeys": [
-        "Discover rates, calculators, and product education",
-        "Get a Verified Approval Letter and start an application",
-        "Upload documents and track underwriting status",
-        "Lock rate and manage closing tasks",
-        "Sign in to manage payments, autopay, and statements",
-        "Review escrow analysis, tax forms (1098), and insurance",
-        "Evaluate refinance or cash‑out options",
-        "Navigate to Rocket ecosystem (Homes, Loans, Money) for cross‑sell"
+        "Rate shopping & affordability calculator",
+        "Digital loan application (purchase & refinance)",
+        "AI-powered preapproval / Verified Approval Letter",
+        "Document upload & to-do list completion",
+        "Login / authentication / MFA / password reset",
+        "Mortgage payment & autopay setup",
+        "Escrow and loan detail servicing",
+        "Home equity / cash-out application"
       ],
       "voice_of_customer": {
         "overall_sentiment": "positive",
         "top_positive_themes": [
-          "Easy online experience and progress tracking",
-          "Responsive, knowledgeable human support",
-          "Clear task lists and document upload",
-          "Fast approvals when files are complete"
+          "Easy, seamless application process",
+          "Real-time status updates & document sharing",
+          "User-friendly app and website",
+          "Responsive, knowledgeable client care"
         ],
         "top_negative_themes": [
-          "Last‑mile document re‑requests and late changes",
-          "Perceived rate/fee deltas at or near closing",
-          "Closing logistics and remote e‑close hiccups",
-          "Inconsistent communication across multiple agents",
-          "Sales/marketing outreach volume"
-        ]
-      },
-      "competitive_observability_tools": [
-        "Akamai mPulse",
-        "Blue Triangle"
-      ],
-      "third_party_services": {
-        "analytics": [
-          "Adobe Analytics",
-          "Adobe Marketing Cloud",
-          "Omniture SiteCatalyst"
-        ],
-        "ecommerce": [],
-        "payments": [],
-        "security_cdn": [],
-        "marketing": [
-          "Oracle Maxymiser (A/B testing)"
-        ],
-        "social": [],
-        "video": [
-          "Vimeo"
-        ],
-        "performance": [
-          "Akamai mPulse",
-          "Blue Triangle"
-        ],
-        "other": [
-          "Adobe Launch",
-          "Adobe Dynamic Tag Management",
-          "Adobe Experience Platform Identity Service"
-        ]
-      }
-    },
-    {
-      "name": "Rocket Account (Web portal)",
-      "type": "web",
-      "annual_rum_consuming_sessions": 28500000,
-      "priority_user_journeys": [
-        "Secure login/2FA and biometric re‑auth",
-        "View statements, payoff amount, and payment history",
-        "Set/change autopay and make principal‑only payments",
-        "Monitor escrow and property tax disbursements",
-        "Access documents (1098, disclosures) and message support",
-        "Track application and closing tasks post‑login",
-        "Retrieve/refresh Verified Approval Letter",
-        "Link out to Rocket Homes and other sister services"
-      ],
-      "voice_of_customer": {
-        "overall_sentiment": "mixed",
-        "top_positive_themes": [
-          "Convenient bill pay and autopay setup",
-          "Centralized document access",
-          "Status visibility"
-        ],
-        "top_negative_themes": [
-          "Login/2FA friction and session timeouts",
-          "Escrow clarity and update timing",
-          "Password reset and account recovery issues",
-          "Notification volume and relevance"
+          "Delayed payment pulls leading to unexpected late fees",
+          "Aggressive unsolicited sales/marketing calls",
+          "Inconsistent communication and changing loan details",
+          "Occasional payment errors requiring manual support"
         ]
       },
       "competitive_observability_tools": [],
       "third_party_services": {
-        "analytics": [],
+        "analytics": ["Google Analytics (inferred)", "Adobe Analytics (inferred)"],
         "ecommerce": [],
-        "payments": [],
-        "security_cdn": [],
-        "marketing": [],
-        "social": [],
-        "video": [],
+        "payments": ["Servicing payment gateway (loan servicing)"],
+        "security_cdn": ["Akamai (inferred)", "Cloudflare (inferred)"],
+        "marketing": ["Google Tag Manager (inferred)", "Meta Pixel (inferred)"],
+        "social": ["Facebook SDK (inferred)"],
+        "video": ["YouTube embed (inferred)"],
         "performance": [],
         "other": []
       }
     },
     {
-      "name": "Rocket Mortgage (iOS app)",
+      "name": "Rocket Mortgage (mobile app)",
       "type": "mobile",
-      "annual_rum_consuming_sessions": 7200000,
+      "domain": "com.quickenloans.myql (Google Play) / id431156417 (App Store)",
+      "monthly_visits": null,
+      "annual_visits": null,
+      "bounce_rate": null,
+      "rum_consuming_sessions": null,
       "priority_user_journeys": [
-        "Start and resume a mortgage application",
-        "Scan/upload documents and satisfy conditions",
-        "Track loan status with push notifications",
-        "Manage payments and set up autopay",
-        "View escrow analysis and 1098",
-        "Explore refinance or equity options",
-        "In‑app support (call/chat/email) and appointment scheduling"
+        "Mobile loan application & preapproval",
+        "Push-notification payment reminders & escrow updates",
+        "In-app mortgage payment & autopay",
+        "Document scan & secure upload",
+        "Home value / equity tracking",
+        "Refinance & home-equity exploration"
       ],
       "voice_of_customer": {
         "overall_sentiment": "positive",
         "top_positive_themes": [
-          "End‑to‑end mobile application and tracking",
-          "Smooth payments and autopay",
-          "Timely notifications",
-          "Helpful calculators and insights"
+          "4.9/5 on App Store across ~170K ratings",
+          "Convenient, mobile-first payment management",
+          "Integration with Rocket Money"
         ],
         "top_negative_themes": [
-          "Occasional sign‑in/biometric glitches",
-          "Intermittent UI stability issues after updates",
-          "Perceived document duplication or re‑requests",
-          "Servicing transfer/communication expectations"
+          "Payment errors ('nothing works' complaints)",
+          "Late-fee frustration from delayed withdrawals",
+          "Lower Android rating (4.7) vs iOS"
         ]
       },
       "competitive_observability_tools": [],
       "third_party_services": {
-        "analytics": [],
+        "analytics": ["Mobile analytics SDK (inferred)"],
         "ecommerce": [],
-        "payments": [],
+        "payments": ["In-app servicing payment SDK"],
         "security_cdn": [],
-        "marketing": [],
+        "marketing": ["Push notification / attribution SDK (inferred)"],
         "social": [],
         "video": [],
         "performance": [],
@@ -153,115 +137,645 @@
       }
     },
     {
-      "name": "Rocket Mortgage (Android app)",
+      "name": "Redfin (web)",
+      "type": "web",
+      "domain": "redfin.com",
+      "monthly_visits": 92100000,
+      "annual_visits": 1105200000,
+      "bounce_rate": 0.4418,
+      "rum_consuming_sessions": 616922640,
+      "priority_user_journeys": [
+        "Home / listing search & map browsing",
+        "Property detail & photo gallery views",
+        "Saved searches & alerts",
+        "Tour scheduling / agent contact",
+        "Mortgage financing hand-off to Rocket",
+        "Sell-my-home / valuation flows",
+        "Account sign-in & personalization"
+      ],
+      "voice_of_customer": {
+        "overall_sentiment": "positive",
+        "top_positive_themes": [
+          "Rich, data-driven home search experience",
+          "Strong listing accuracy and photography",
+          "High engagement (5+ pages/visit, long session duration)"
+        ],
+        "top_negative_themes": [
+          "Competitive pressure from Zillow scale",
+          "Search result freshness expectations",
+          "Cross-brand account fragmentation"
+        ]
+      },
+      "competitive_observability_tools": [],
+      "third_party_services": {
+        "analytics": ["Google Analytics (inferred)", "Adobe Analytics (inferred)"],
+        "ecommerce": [],
+        "payments": [],
+        "security_cdn": ["Fastly (inferred)", "Cloudflare (inferred)"],
+        "marketing": ["Google Tag Manager (inferred)", "Meta Pixel (inferred)"],
+        "social": ["Facebook SDK (inferred)"],
+        "video": ["YouTube embed (inferred)"],
+        "performance": [],
+        "other": ["Map tile provider (Google Maps / Mapbox, inferred)"]
+      }
+    },
+    {
+      "name": "Redfin (mobile app)",
       "type": "mobile",
-      "annual_rum_consuming_sessions": 7200000,
+      "domain": "Redfin Real Estate (iOS & Android)",
+      "monthly_visits": null,
+      "annual_visits": null,
+      "bounce_rate": null,
+      "rum_consuming_sessions": null,
       "priority_user_journeys": [
-        "Start and resume a mortgage application",
-        "Scan/upload documents and satisfy conditions",
-        "Track loan status with push notifications",
-        "Manage payments and set up autopay",
-        "View escrow analysis and 1098",
-        "Explore refinance or equity options",
-        "In‑app support (call/chat/email) and appointment scheduling"
+        "Map-based home search",
+        "Instant tour booking & notifications",
+        "Saved homes & favorites sync",
+        "Financing hand-off to Rocket Mortgage"
       ],
       "voice_of_customer": {
         "overall_sentiment": "positive",
         "top_positive_themes": [
-          "Easy payments and account management",
-          "Clear status tracking",
-          "Biometric login convenience",
-          "Responsive client care"
+          "Fast map search",
+          "Real-time listing alerts"
         ],
         "top_negative_themes": [
-          "Document re‑submission requests",
-          "Occasional app stability issues",
-          "Notification frequency",
-          "Onboarding friction for non‑vanilla cases"
+          "Occasional listing sync delays"
         ]
       },
       "competitive_observability_tools": [],
       "third_party_services": {
-        "analytics": [],
+        "analytics": ["Mobile analytics SDK (inferred)"],
         "ecommerce": [],
         "payments": [],
         "security_cdn": [],
-        "marketing": [],
+        "marketing": ["Attribution SDK (inferred)"],
         "social": [],
         "video": [],
         "performance": [],
-        "other": []
-      }
-    },
-    {
-      "name": "Rocket.com (Brand hub)",
-      "type": "web",
-      "annual_rum_consuming_sessions": 1430000,
-      "priority_user_journeys": [
-        "Navigate to Rocket Mortgage, Homes, Loans, and Money",
-        "Learn about unified homeownership experience",
-        "Find rates and mortgage education, then handoff to RM",
-        "Account sign‑in redirect to Rocket Account",
-        "Locate support and FAQs across brands"
-      ],
-      "voice_of_customer": {
-        "overall_sentiment": "mixed",
-        "top_positive_themes": [
-          "Brand clarity and cross‑navigation",
-          "Centralized discovery across Rocket services"
-        ],
-        "top_negative_themes": [
-          "Shallow content prior to handoff",
-          "Occasional confusion about where to complete tasks"
-        ]
-      },
-      "competitive_observability_tools": [],
-      "third_party_services": {
-        "analytics": [],
-        "ecommerce": [],
-        "payments": [],
-        "security_cdn": [],
-        "marketing": [],
-        "social": [],
-        "video": [],
-        "performance": [],
-        "other": []
-      }
-    },
-    {
-      "name": "Rocket Mortgage (Canada)",
-      "type": "web",
-      "annual_rum_consuming_sessions": 362000,
-      "priority_user_journeys": [
-        "Localized rate discovery and product education",
-        "Start application and connect with advisors",
-        "Document upload and status tracking",
-        "Payment and account servicing (regional)",
-        "Cross‑navigation to Rocket ecosystem"
-      ],
-      "voice_of_customer": {
-        "overall_sentiment": "mixed",
-        "top_positive_themes": [
-          "Localized content",
-          "Access to application and guidance"
-        ],
-        "top_negative_themes": [
-          "Lower content depth vs. US site",
-          "Redirects to US help content"
-        ]
-      },
-      "competitive_observability_tools": [],
-      "third_party_services": {
-        "analytics": [],
-        "ecommerce": [],
-        "payments": [],
-        "security_cdn": [],
-        "marketing": [],
-        "social": [],
-        "video": [],
-        "performance": [],
-        "other": []
+        "other": ["Mapping SDK (inferred)"]
       }
     }
+  ],
+  "pillars": {
+    "leadership_strategic_signals": [
+      {
+        "id": "LS-001",
+        "app_ref": null,
+        "type": "earnings_call",
+        "headline": "CEO declares Rocket 'in a category of one' as end-to-end homeownership platform",
+        "detail": "On the Q3 2025 earnings call, CEO Varun Krishna said Rocket is 'not just one part of the process. We are all of them,' bringing 'end-to-end integration to housing at a scale the industry has never seen' following the Redfin and Mr. Cooper acquisitions.",
+        "source_name": "Real Estate News",
+        "source_url": "https://www.realestatenews.com/2025/10/30/rocket-in-a-category-of-one-with-redfin-mr-cooper-deals-done",
+        "source_date": "2025-10-30",
+        "speaker_or_author": "Varun Krishna",
+        "speaker_title": "CEO, Rocket Companies",
+        "monetary_impact": null,
+        "tags": ["strategy", "platform", "digital_experience"]
+      },
+      {
+        "id": "LS-002",
+        "app_ref": null,
+        "type": "keynote",
+        "headline": "Krishna outlines plan to 'become the Apple of' homeownership",
+        "detail": "In a January 2026 interview, Krishna described Rocket's ambition to unify home search, financing and servicing into a single seamless, AI-powered consumer experience — framing digital experience as the core competitive moat.",
+        "source_name": "HousingWire",
+        "source_url": "https://www.housingwire.com/",
+        "source_date": "2026-01-09",
+        "speaker_or_author": "Varun Krishna",
+        "speaker_title": "CEO, Rocket Companies",
+        "monetary_impact": null,
+        "tags": ["vision", "AI", "customer_experience"]
+      },
+      {
+        "id": "LS-003",
+        "app_ref": null,
+        "type": "press_release",
+        "headline": "Rocket hires first-ever group CTO to amplify AI and own product engineering, tech ops & infosec",
+        "detail": "Rocket named Shawn Malhotra its first group CTO, overseeing AI development, data science, product engineering, technology operations and information security, with a mandate to 'increase the rate of innovation and execution' toward 'AI-fueled homeownership.'",
+        "source_name": "Rocket Companies Investor Relations",
+        "source_url": "https://ir.rocketcompanies.com/news-and-events/press-releases/press-release-details/2024/Rocket-Companies-Hires-AI-Innovator-Shawn-Malhotra-as-Chief-Technology-Officer/default.aspx",
+        "source_date": "2024-05-06",
+        "speaker_or_author": "Varun Krishna",
+        "speaker_title": "CEO, Rocket Companies",
+        "monetary_impact": null,
+        "tags": ["leadership_hire", "AI", "engineering"]
+      },
+      {
+        "id": "LS-004",
+        "app_ref": null,
+        "type": "press_release",
+        "headline": "CEO ties Mr. Cooper deal to data & AI infrastructure delivering 'the right products at the right time'",
+        "detail": "Announcing the Mr. Cooper acquisition, Krishna said 'with the right data and AI infrastructure we will deliver the right products at the right time,' underscoring proactive, data-driven client experience as the strategic rationale.",
+        "source_name": "PR Newswire",
+        "source_url": "https://www.prnewswire.com/news-releases/mr-cooper-americas-largest-servicer-joins-rocket-the-nations-largest-lender-302415500.html",
+        "source_date": "2025-03-31",
+        "speaker_or_author": "Varun Krishna",
+        "speaker_title": "CEO, Rocket Companies",
+        "monetary_impact": null,
+        "tags": ["M&A", "data", "AI"]
+      },
+      {
+        "id": "LS-005",
+        "app_ref": null,
+        "type": "press_release",
+        "headline": "$500M investment in data & AI technology anchors acquisition strategy",
+        "detail": "Rocket states the Redfin and Mr. Cooper acquisitions 'allow Rocket to build on its $500 million investment in data and AI technology' furthering its mission to Help Everyone Home.",
+        "source_name": "Rocket Companies",
+        "source_url": "https://www.rocketcompanies.com/press-release/rocket-companies-closes-14-2-billion-acquisition-of-mr-cooper/",
+        "source_date": "2025-10-01",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": "$500M data & AI investment",
+        "tags": ["investment", "AI", "digital_strategy"]
+      }
+    ],
+    "digital_reputation_user_sentiment": [
+      {
+        "id": "DR-001",
+        "app_ref": "Rocket Mortgage (mobile app)",
+        "type": "user_review",
+        "headline": "Rocket Mortgage iOS app rated 4.9/5 across ~170K ratings",
+        "detail": "The Rocket Mortgage app holds a 4.9-star App Store rating on ~170,000 ratings, with reviewers praising a seamless, mobile-first application and payment experience.",
+        "source_name": "Apple App Store",
+        "source_url": "https://apps.apple.com/us/app/rocket-mortgage/id431156417",
+        "source_date": "2026-07-09",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["app_rating", "positive_sentiment", "mobile"]
+      },
+      {
+        "id": "DR-002",
+        "app_ref": "Rocket Mortgage (mobile app)",
+        "type": "user_review",
+        "headline": "Android app rated 4.7/5 across 31.8K reviews, 1M+ downloads",
+        "detail": "On Google Play the Rocket Mortgage app is rated 4.7 stars with 31.8K reviews and 1M+ downloads; a June 30, 2026 update cited bug fixes and backend improvements 'for an even better client experience.'",
+        "source_name": "Google Play",
+        "source_url": "https://play.google.com/store/apps/details?id=com.quickenloans.myql",
+        "source_date": "2026-06-30",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["app_rating", "android", "release_cadence"]
+      },
+      {
+        "id": "DR-003",
+        "app_ref": null,
+        "type": "award",
+        "headline": "J.D. Power #1 in client satisfaction 23 times — most of any lender",
+        "detail": "Rocket Mortgage has been ranked #1 by J.D. Power for primary mortgage origination and mortgage servicing a total of 23 times, the most of any mortgage lender.",
+        "source_name": "Rocket Companies Investor Relations",
+        "source_url": "https://ir.rocketcompanies.com/home/default.aspx",
+        "source_date": "2026-05-07",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["award", "client_satisfaction"]
+      },
+      {
+        "id": "DR-004",
+        "app_ref": "Rocket Mortgage (web)",
+        "type": "social_sentiment",
+        "headline": "Recurring friction: delayed payment pulls, late fees, and payment errors",
+        "detail": "Aggregated user reviews surface consistent negative themes: delayed withdrawal of scheduled payments causing late fees, occasional payment failures ('Not able to do payment and everytime getting error'), and aggressive unsolicited sales calls.",
+        "source_name": "AppsHunter (iOS review aggregation)",
+        "source_url": "https://appshunter.io/ios/app/rocket-mortgage/id431156417/reviews",
+        "source_date": "2026-05-21",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["negative_sentiment", "payments", "servicing"]
+      },
+      {
+        "id": "DR-005",
+        "app_ref": "Redfin (web)",
+        "type": "analyst_report",
+        "headline": "Redfin is the #3 U.S. real estate site and top full-service brokerage by traffic",
+        "detail": "Redfin ranks as the third most-visited U.S. real estate website and the top-ranking full-service brokerage site, reflecting a high-engagement digital audience (5+ pages/visit, multi-minute sessions).",
+        "source_name": "RubyHome / Semrush",
+        "source_url": "https://www.rubyhome.com/blog/most-visited-real-estate-websites/",
+        "source_date": "2026-01-02",
+        "speaker_or_author": "Tony Mariotti",
+        "speaker_title": "Author, RubyHome",
+        "monetary_impact": null,
+        "tags": ["benchmark", "real_estate", "engagement"]
+      }
+    ],
+    "financial_earnings_signals": [
+      {
+        "id": "FE-001",
+        "app_ref": null,
+        "type": "earnings_call",
+        "headline": "Q1 2026 adjusted revenue $2.822B; most profitable quarter in four years",
+        "detail": "Rocket reported Q1 2026 adjusted revenue of $2.822B (above guidance), Adjusted EBITDA of $738M with margin expanding to 26% from 23%, and adjusted diluted EPS of $0.15.",
+        "source_name": "The Motley Fool (RKT Q1 2026 transcript)",
+        "source_url": "https://www.fool.com/earnings/call-transcripts/2026/05/07/rocket-rkt-q1-2026-earnings-call-transcript/",
+        "source_date": "2026-05-07",
+        "speaker_or_author": "Brian Brown",
+        "speaker_title": "President & CFO, Rocket Companies",
+        "monetary_impact": "$2.822B adjusted revenue; $738M adjusted EBITDA",
+        "tags": ["earnings", "profitability"]
+      },
+      {
+        "id": "FE-002",
+        "app_ref": "Rocket Mortgage (web)",
+        "type": "earnings_call",
+        "headline": "AI preapprovals lift conversion 33%; loan-officer prospecting time cut from 2 hours to zero",
+        "detail": "AI-driven preapprovals now account for 10% of all preapprovals, 40% of digital preapprovals are completed outside business hours, preapproval conversion is up 33%, and agentic AI has cut loan-officer prospecting time from two hours/day to zero.",
+        "source_name": "The Motley Fool (RKT Q1 2026 transcript)",
+        "source_url": "https://www.fool.com/earnings/call-transcripts/2026/05/07/rocket-rkt-q1-2026-earnings-call-transcript/",
+        "source_date": "2026-05-07",
+        "speaker_or_author": "Varun Krishna",
+        "speaker_title": "CEO, Rocket Companies",
+        "monetary_impact": "+33% preapproval conversion",
+        "tags": ["AI", "conversion", "digital_funnel"]
+      },
+      {
+        "id": "FE-003",
+        "app_ref": null,
+        "type": "earnings_call",
+        "headline": "$2.1T servicing portfolio; 70% of revenue recurring or less rate-sensitive",
+        "detail": "Rocket generated over $1B in servicing fee income from a $2.1 trillion unpaid principal balance portfolio; 54% of refinance closings came from existing serviced clients (all-time high), and 70% of revenue is recurring/less rate-sensitive.",
+        "source_name": "Intellectia AI (RKT Q1 2026 summary)",
+        "source_url": "https://intellectia.ai/stock/RKT/earnings/transcript-FY2026Q1-2026-05-07",
+        "source_date": "2026-05-07",
+        "speaker_or_author": "Brian Brown",
+        "speaker_title": "President & CFO, Rocket Companies",
+        "monetary_impact": "$2.1T UPB; $1B+ servicing fee income",
+        "tags": ["servicing", "recurring_revenue"]
+      },
+      {
+        "id": "FE-004",
+        "app_ref": "Redfin (web)",
+        "type": "earnings_call",
+        "headline": "500K+ Redfin users started financing applications in one month; 13% of retail purchase closings from dual users",
+        "detail": "CEO noted over 500,000 Redfin users started applications for home financing in September (more than double July), and 13% of Rocket Mortgage retail purchase closings came from clients using both Redfin and Rocket.",
+        "source_name": "Real Estate News",
+        "source_url": "https://www.realestatenews.com/2025/10/30/rocket-in-a-category-of-one-with-redfin-mr-cooper-deals-done",
+        "source_date": "2025-10-30",
+        "speaker_or_author": "Varun Krishna",
+        "speaker_title": "CEO, Rocket Companies",
+        "monetary_impact": "500K+ financing applications initiated",
+        "tags": ["cross_sell", "engagement", "digital_funnel"]
+      },
+      {
+        "id": "FE-005",
+        "app_ref": null,
+        "type": "SEC_filing",
+        "headline": "$14.2B Mr. Cooper acquisition targets ~$500M run-rate synergies",
+        "detail": "Rocket closed the $14.2B all-stock acquisition of Mr. Cooper (largest independent mortgage deal in history), targeting ~$500M annual run-rate revenue and cost synergies; $75M annualized savings already realized by Q1 2026, a year ahead of plan.",
+        "source_name": "SEC.gov (Rocket Companies 8-K exhibit)",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1805284/000095014225002622/eh250684731_ex9901.htm",
+        "source_date": "2025-10-01",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": "$14.2B deal; ~$500M synergies",
+        "tags": ["M&A", "synergies", "servicing"]
+      }
+    ],
+    "technology_talent_investment": [
+      {
+        "id": "TT-001",
+        "app_ref": null,
+        "type": "vendor_announcement",
+        "headline": "Group CTO owns AI, data science, product engineering, tech ops & information security",
+        "detail": "Shawn Malhotra's remit spans AI development, data science, product engineering, technology operations and information security across the entire Rocket ecosystem — the organizational anchor for observability and reliability investment.",
+        "source_name": "Rocket Companies Investor Relations",
+        "source_url": "https://ir.rocketcompanies.com/news-and-events/press-releases/press-release-details/2024/Rocket-Companies-Hires-AI-Innovator-Shawn-Malhotra-as-Chief-Technology-Officer/default.aspx",
+        "source_date": "2024-05-06",
+        "speaker_or_author": "Shawn Malhotra",
+        "speaker_title": "CTO, Rocket Companies",
+        "monetary_impact": null,
+        "tags": ["engineering", "AI", "reliability"]
+      },
+      {
+        "id": "TT-002",
+        "app_ref": null,
+        "type": "tech_blog",
+        "headline": "CTO blog: 'Supercharging Teams: How Rocket is Empowering Its Entire Company with AI'",
+        "detail": "Malhotra's public LinkedIn article frames a 'generational technology disruption' and company-wide AI enablement, signalling continued platform-engineering and AI-tooling investment.",
+        "source_name": "LinkedIn (Shawn Malhotra)",
+        "source_url": "https://ca.linkedin.com/in/shawn-malhotra-34b81022",
+        "source_date": "2024-09-19",
+        "speaker_or_author": "Shawn Malhotra",
+        "speaker_title": "CTO, Rocket Companies",
+        "monetary_impact": null,
+        "tags": ["AI", "engineering_culture"]
+      },
+      {
+        "id": "TT-003",
+        "app_ref": null,
+        "type": "tech_talk",
+        "headline": "Agentic AI ('AgenTik') now manages top-of-funnel prospecting across chat, voice and text",
+        "detail": "Management disclosed that agentic AI automates client qualification and outreach across channels and powers 24/7 AI preapprovals — a growing surface area of customer-facing digital interactions requiring RUM/business observability.",
+        "source_name": "The Motley Fool (RKT Q1 2026 transcript)",
+        "source_url": "https://www.fool.com/earnings/call-transcripts/2026/05/07/rocket-rkt-q1-2026-earnings-call-transcript/",
+        "source_date": "2026-05-07",
+        "speaker_or_author": "Varun Krishna",
+        "speaker_title": "CEO, Rocket Companies",
+        "monetary_impact": null,
+        "tags": ["agentic_AI", "digital_channels"]
+      },
+      {
+        "id": "TT-004",
+        "app_ref": null,
+        "type": "job_posting",
+        "headline": "No public evidence found of Rocket-specific observability/SRE job postings naming a vendor",
+        "detail": "Searches across LinkedIn Jobs and Indeed for SRE/Observability/Performance Engineer roles returned strong market-wide demand (Dynatrace, Datadog, New Relic, Splunk) but no publicly indexed Rocket-branded posting explicitly naming an observability platform at time of research. Observability tool footprint should be confirmed via a live fingerprint scan.",
+        "source_name": "LinkedIn Jobs (observability/SRE search)",
+        "source_url": "https://www.linkedin.com/jobs/dynatrace-and-observability-and-sre-jobs",
+        "source_date": "2026-07-06",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["hiring", "observability", "gap"]
+      }
+    ],
+    "transformation_strategic_initiatives": [
+      {
+        "id": "TS-001",
+        "app_ref": "Redfin (web)",
+        "type": "acquisition",
+        "headline": "$1.75B Redfin acquisition closed July 2025 adds digital home-search front door",
+        "detail": "Rocket closed its $1.75B acquisition of digital brokerage Redfin in July 2025, adding a top-3 U.S. real estate search platform and a high-traffic funnel into mortgage financing.",
+        "source_name": "Rocket Companies",
+        "source_url": "https://www.rocketcompanies.com/press-release/rocket-companies-closes-14-2-billion-acquisition-of-mr-cooper/",
+        "source_date": "2025-10-01",
+        "speaker_or_author": "Varun Krishna",
+        "speaker_title": "CEO, Rocket Companies",
+        "monetary_impact": "$1.75B",
+        "tags": ["M&A", "home_search", "digital_funnel"]
+      },
+      {
+        "id": "TS-002",
+        "app_ref": null,
+        "type": "acquisition",
+        "headline": "$14.2B Mr. Cooper close unites largest originator with largest servicer (~10M clients)",
+        "detail": "The Mr. Cooper close brings a combined $2.1T servicing portfolio across ~10 million homeowners under the Rocket umbrella — a massive net-new customer-facing servicing digital estate.",
+        "source_name": "Rocket Companies Investor Relations",
+        "source_url": "https://ir.rocketcompanies.com/news-and-events/press-releases/press-release-details/2025/Rocket-Companies-Closes-14-2-Billion-Acquisition-of-Mr--Cooper/default.aspx",
+        "source_date": "2025-10-01",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": "$14.2B deal; $2.1T servicing UPB",
+        "tags": ["M&A", "servicing", "scale"]
+      },
+      {
+        "id": "TS-003",
+        "app_ref": null,
+        "type": "product_launch",
+        "headline": "Mr. Cooper platform migrating into Rocket ('Mr. Cooper has joined Rocket Mortgage')",
+        "detail": "Mr. Cooper's servicing website and mobile app are being consolidated into a streamlined Rocket online experience, with account linking rolling out — a large-scale digital migration and re-platforming event with high experience-risk.",
+        "source_name": "Mr. Cooper Help Center",
+        "source_url": "https://www.mrcooper.com/help-center/account-help/rocket",
+        "source_date": "2026-07-10",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["migration", "servicing", "re-platform"]
+      },
+      {
+        "id": "TS-004",
+        "app_ref": "Rocket Mortgage (web)",
+        "type": "product_launch",
+        "headline": "AI-powered purchase preapproval letters launched (24/7, no loan officer needed)",
+        "detail": "Launched in late February 2026, AI preapproval lets clients get preapproved 24/7 without loan-officer assistance — now 10% of all preapprovals and a fast-growing self-service journey.",
+        "source_name": "Intellectia AI (RKT Q1 2026 summary)",
+        "source_url": "https://intellectia.ai/stock/RKT/earnings/transcript-FY2026Q1-2026-05-07",
+        "source_date": "2026-05-07",
+        "speaker_or_author": "Varun Krishna",
+        "speaker_title": "CEO, Rocket Companies",
+        "monetary_impact": null,
+        "tags": ["AI", "self_service", "product_launch"]
+      },
+      {
+        "id": "TS-005",
+        "app_ref": null,
+        "type": "org_change",
+        "headline": "Origination capacity scaled to $300B two years early with fewer production staff",
+        "detail": "Rocket reached $300B origination capacity two years ahead of its 2027 plan while employing several hundred fewer production staff than 2024, evidencing heavy automation/technology leverage.",
+        "source_name": "The Motley Fool (RKT Q1 2026 transcript)",
+        "source_url": "https://www.fool.com/earnings/call-transcripts/2026/05/07/rocket-rkt-q1-2026-earnings-call-transcript/",
+        "source_date": "2026-05-07",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": "$300B capacity",
+        "tags": ["automation", "efficiency"]
+      }
+    ],
+    "industry_competitive_pressure": [
+      {
+        "id": "IC-001",
+        "app_ref": null,
+        "type": "competitor_dx_investment",
+        "headline": "UWM completed 30,000+ digital closings in 2025 and pushes AI-powered broker tools",
+        "detail": "United Wholesale Mortgage (nation's largest lender by volume) completed 30,000+ digital closings/refinancings via Proof in 2025 and markets a suite of AI-powered, industry-leading broker technology — direct digital-experience competitive pressure.",
+        "source_name": "Proof (UWM case study)",
+        "source_url": "https://www.proof.com/case-studies/how-uwm-completed-30-000-digital-closings-with-proof",
+        "source_date": "2026-07-08",
+        "speaker_or_author": "Melinda Wilner",
+        "speaker_title": "COO, United Wholesale Mortgage",
+        "monetary_impact": "30,000+ digital closings",
+        "tags": ["competitor", "digital_closings", "AI"]
+      },
+      {
+        "id": "IC-002",
+        "app_ref": null,
+        "type": "competitor_dx_investment",
+        "headline": "loanDepot home-page redesign drove +70% 'Apply Now' conversions and +55% engagement",
+        "detail": "loanDepot executed a brand refresh and home-page redesign that, within the first month, delivered a 55.36% increase in engagement, a 70% increase in 'Apply Now' conversions and a 70% increase in average duration — citing Rocket and Better as primary competitors it benchmarked against.",
+        "source_name": "Emma Wahlstrom Design (loanDepot case study)",
+        "source_url": "https://www.emmawahlstrom.design/work/loandepot-home-page",
+        "source_date": "2026-03-23",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": "+70% Apply Now conversions",
+        "tags": ["competitor", "website_redesign", "conversion"]
+      },
+      {
+        "id": "IC-003",
+        "app_ref": null,
+        "type": "competitor_dx_investment",
+        "headline": "Better launches 'Betsy' — the industry's first AI mortgage advisor — and One Day Mortgage",
+        "detail": "Better markets 'Betsy,' billed as the industry's first AI mortgage advisor, alongside a 100% online, AI-powered One Day Mortgage experience — signalling aggressive AI-driven digital-experience competition for the same self-service borrower.",
+        "source_name": "Better Mortgage",
+        "source_url": "https://better.com/",
+        "source_date": "2026-07-10",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["competitor", "AI", "digital_first"]
+      },
+      {
+        "id": "IC-004",
+        "app_ref": "Redfin (web)",
+        "type": "benchmark",
+        "headline": "Zillow dwarfs Redfin in real-estate search traffic (~75.8M vs ~9.8M monthly)",
+        "detail": "Zillow averages ~75.8M monthly visitors versus Redfin's ~9.8M (per Semrush-sourced rankings), keeping intense competitive pressure on Redfin's home-search experience and performance.",
+        "source_name": "RubyHome / Semrush",
+        "source_url": "https://www.rubyhome.com/blog/most-visited-real-estate-websites/",
+        "source_date": "2026-01-02",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["competitor", "real_estate", "benchmark"]
+      },
+      {
+        "id": "IC-005",
+        "app_ref": null,
+        "type": "competitor_move",
+        "headline": "Competitor servicing app weakness: 'My UWM Loan' rated only 2.5 stars",
+        "detail": "UWM's 'My UWM Loan' servicing app carries just a 2.5-star Google Play rating (354 reviews) — highlighting a servicing-experience quality gap Rocket can exploit and must protect as it migrates Mr. Cooper's ~10M clients.",
+        "source_name": "Google Play",
+        "source_url": "https://play.google.com/store/apps/details?id=com.uwm.myuwmloan",
+        "source_date": "2026-06-19",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["competitor", "servicing", "app_quality"]
+      },
+      {
+        "id": "IC-006",
+        "app_ref": null,
+        "type": "market_trend",
+        "headline": "95% of homebuyers use online tools in their search (NAR)",
+        "detail": "Per the National Association of Realtors, ~95% of buyers use online tools in the search process, reinforcing that digital-experience quality is now the primary battleground for customer acquisition in housing.",
+        "source_name": "RubyHome (citing NAR)",
+        "source_url": "https://www.rubyhome.com/blog/most-visited-real-estate-websites/",
+        "source_date": "2026-01-02",
+        "speaker_or_author": null,
+        "speaker_title": null,
+        "monetary_impact": null,
+        "tags": ["market_trend", "digital_first"]
+      }
+    ]
+  },
+  "financial_signals_table": [
+    { "metric": "Q1 2026 Adjusted Revenue", "value": "$2.822B", "source_url": "https://www.fool.com/earnings/call-transcripts/2026/05/07/rocket-rkt-q1-2026-earnings-call-transcript/", "source_label": "RKT Q1 2026 Earnings Call" },
+    { "metric": "Q1 2026 Adjusted EBITDA (margin)", "value": "$738M (26%)", "source_url": "https://www.fool.com/earnings/call-transcripts/2026/05/07/rocket-rkt-q1-2026-earnings-call-transcript/", "source_label": "RKT Q1 2026 Earnings Call" },
+    { "metric": "Servicing Portfolio (UPB / clients)", "value": "$2.1T / ~10M clients", "source_url": "https://intellectia.ai/stock/RKT/earnings/transcript-FY2026Q1-2026-05-07", "source_label": "RKT Q1 2026 Summary" },
+    { "metric": "Recurring / less rate-sensitive revenue", "value": "70% of revenue", "source_url": "https://intellectia.ai/stock/RKT/earnings/transcript-FY2026Q1-2026-05-07", "source_label": "RKT Q1 2026 Summary" },
+    { "metric": "AI preapproval conversion lift", "value": "+33%", "source_url": "https://www.fool.com/earnings/call-transcripts/2026/05/07/rocket-rkt-q1-2026-earnings-call-transcript/", "source_label": "RKT Q1 2026 Earnings Call" },
+    { "metric": "FY2024 total revenue", "value": "$5.1B", "source_url": "https://www.companieshistory.com/rocket-mortgage/", "source_label": "Company profile (FY2024)" },
+    { "metric": "Mr. Cooper acquisition value", "value": "$14.2B", "source_url": "https://ir.rocketcompanies.com/news-and-events/press-releases/press-release-details/2025/Rocket-Companies-Closes-14-2-Billion-Acquisition-of-Mr--Cooper/default.aspx", "source_label": "Rocket IR press release" }
+  ],
+  "observability_footprint_summary": "No public web-fingerprint or Rocket-branded observability job posting was confirmed at research time, so the external observability footprint is unverified (recommend a live Wappalyzer/tech scan of rocketmortgage.com, rocket.com and redfin.com). However, the strategic backdrop strongly favors expansion: a first-ever group CTO explicitly owns technology operations, information security and reliability; a $500M data-and-AI program is underway; and a three-platform merger (Rocket + Redfin + Mr. Cooper) plus agentic-AI customer channels dramatically increase the surface area needing end-to-end RUM, Synthetics and Session Replay. Displacement opportunity: any incumbent point tools uncovered during a live scan would be candidates for consolidation onto a unified Dynatrace platform as the estate re-platforms.",
+  "third_party_risk_summary": {
+    "total_scripts_detected": 0,
+    "high_risk_categories": ["marketing/tag managers", "analytics", "video embeds", "map/geolocation SDKs (Redfin)"],
+    "dem_implication": "Third-party services listed in applications[] are representative/inferred pending a live fingerprint scan (no scripts were externally verified at research time). For a lending funnel and a map-heavy real-estate portal, marketing pixels, tag managers and third-party map/video assets are typical performance-tax and reliability-risk sources — exactly where RUM (Core Web Vitals), third-party resource monitoring and Session Replay quantify impact on conversion. A confirmed scan should replace these inferred entries before executive presentation."
+  },
+  "journey_to_dem_mapping": [
+    {
+      "app": "Rocket Mortgage (web)",
+      "journey": "Digital loan application & AI-powered 24/7 preapproval funnel",
+      "dem_capabilities": ["RUM", "Session Replay", "Synthetics", "Business Analytics", "Core Web Vitals", "Error Tracking"],
+      "business_value": "This is the primary revenue funnel; with AI preapprovals up 33% in conversion, monitoring drop-off, JS errors and step-level friction directly protects and grows origination volume."
+    },
+    {
+      "app": "Rocket Mortgage (web)",
+      "journey": "Login / authentication / MFA / password reset",
+      "dem_capabilities": ["RUM", "Synthetics", "Session Replay", "Error Tracking"],
+      "business_value": "Login JS errors force repeated Signup/Login/MFA/reset cycles before abandonment; synthetic checks and RUM catch auth failures before customers churn."
+    },
+    {
+      "app": "Rocket Mortgage (mobile app)",
+      "journey": "Mortgage payment, autopay & escrow servicing",
+      "dem_capabilities": ["Mobile RUM", "Session Replay", "Business Analytics", "Error Tracking"],
+      "business_value": "Directly addresses the top negative VoC theme (payment errors, delayed pulls, late fees) for a servicing base scaling toward ~10M clients — reducing complaints, call volume and regulatory exposure."
+    },
+    {
+      "app": "Redfin (web)",
+      "journey": "Home / listing search and property detail browsing",
+      "dem_capabilities": ["RUM", "Core Web Vitals", "Business Analytics", "Synthetics"],
+      "business_value": "Search speed and freshness drive engagement and lead generation against Zillow; performance monitoring defends the top of the acquisition funnel."
+    },
+    {
+      "app": "Redfin (web)",
+      "journey": "Redfin → Rocket Mortgage financing hand-off",
+      "dem_capabilities": ["RUM", "API Monitoring", "Business Analytics", "Synthetics"],
+      "business_value": "500K+ users/month start financing from Redfin and 13% of retail purchase closings come from dual users — instrumenting this cross-brand handoff protects the core synergy thesis of the acquisitions."
+    }
+  ],
+  "dem_opportunity_map": [
+    {
+      "finding": "Mr. Cooper servicing platform (~10M clients) is migrating into Rocket's online experience — a high-risk re-platforming event.",
+      "dem_capability": "Session Replay",
+      "priority": "high",
+      "finding_refs": ["TS-002", "TS-003", "FE-003", "DR-004"]
+    },
+    {
+      "finding": "AI-powered self-service preapproval funnel is now 10% of preapprovals with +33% conversion and heavy after-hours usage.",
+      "dem_capability": "Business Analytics",
+      "priority": "high",
+      "finding_refs": ["FE-002", "TS-004", "LS-002"]
+    },
+    {
+      "finding": "Redfin→Rocket financing hand-off drives 500K+ monthly application starts and 13% of retail purchase closings.",
+      "dem_capability": "RUM",
+      "priority": "high",
+      "finding_refs": ["FE-004", "TS-001"]
+    },
+    {
+      "finding": "Payment/servicing friction is the dominant negative VoC theme across web and mobile.",
+      "dem_capability": "Mobile RUM",
+      "priority": "high",
+      "finding_refs": ["DR-004", "DR-002"]
+    },
+    {
+      "finding": "Competitors (UWM digital closings, loanDepot redesign, Better AI advisor) are visibly investing in digital experience.",
+      "dem_capability": "Unified Platform",
+      "priority": "medium",
+      "finding_refs": ["IC-001", "IC-002", "IC-003"]
+    },
+    {
+      "finding": "Three-platform merger onto a single AI stack creates a consolidation/displacement window for observability tooling.",
+      "dem_capability": "Unified Platform",
+      "priority": "medium",
+      "finding_refs": ["LS-005", "TT-001", "TT-004"]
+    },
+    {
+      "finding": "Mortgage servicing carries regulatory/audit evidence requirements for customer-facing availability.",
+      "dem_capability": "Synthetics",
+      "priority": "medium",
+      "finding_refs": ["FE-003", "TS-003"]
+    }
+  ],
+  "recommended_talk_track": "Rocket has publicly bet the company on being 'the Apple of homeownership' — a single AI-powered experience uniting Redfin's home search, Rocket's origination and Mr. Cooper's ~10M-client servicing book on one $500M data-and-AI platform. Two realities make DEM urgent right now: you're mid-migration of the largest servicing base in the country (where your top customer complaints are already payment and communication friction), and your self-service AI preapproval funnel just proved a 33% conversion lift — so every second of latency or JS error is measurable revenue. Dynatrace RUM, Session Replay and Synthetics let you protect the Mr. Cooper cut-over with full-session evidence, quantify the Redfin→Rocket handoff that already drives 500K+ monthly application starts, and give regulators audit-ready proof of availability. With competitors like UWM, loanDepot and Better publicly upgrading their digital experiences, unified DEM is how Rocket turns 'category of one' from a slogan into a monitored, defensible reality.",
+  "business_kpi": [
+    {
+      "kpi_name": "Servicing portfolio scale (UPB & clients served)",
+      "kpi_value": "$2.1 trillion UPB across ~10 million clients",
+      "source_url": "https://ir.rocketcompanies.com/news-and-events/press-releases/press-release-details/2025/Rocket-Companies-Closes-14-2-Billion-Acquisition-of-Mr--Cooper/default.aspx",
+      "source_label": "Mr. Cooper close press release / Q1 2026 call",
+      "dem_relevance": "A servicing base this large means the Rocket/Mr. Cooper portal and app carry enormous, recurring session volume; full-session RUM + Session Replay + Mobile RUM directly protect retention, recapture (54% of refi closings) and regulatory evidence."
+    },
+    {
+      "kpi_name": "AI-powered digital preapproval conversion",
+      "kpi_value": "+33% conversion; 10% of all preapprovals AI-driven; 40% completed outside business hours",
+      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/05/07/rocket-rkt-q1-2026-earnings-call-transcript/",
+      "source_label": "RKT Q1 2026 Earnings Call",
+      "dem_relevance": "Self-service, after-hours funnels have no human safety net — RUM, Business Analytics and Synthetics are essential to detect friction and error at the exact moments (nights/weekends) staff aren't watching."
+    },
+    {
+      "kpi_name": "Client satisfaction / app experience",
+      "kpi_value": "J.D. Power #1 (23 times); 4.9★ iOS (~170K ratings), 4.7★ Android",
+      "source_url": "https://ir.rocketcompanies.com/home/default.aspx",
+      "source_label": "Rocket IR / App Store / Google Play",
+      "dem_relevance": "Client satisfaction is Rocket's brand moat; Session Replay and Mobile RUM protect it by surfacing the payment/communication defects that drive the app's negative reviews before they erode ratings."
+    }
+  ],
+  "competitors": [
+    { "name": "United Wholesale Mortgage (UWM)", "key_moves": "Nation's largest lender by volume; 30,000+ digital closings via Proof in 2025; markets AI-powered broker tools; but 'My UWM Loan' servicing app rated only 2.5★.", "source_url": "https://www.proof.com/case-studies/how-uwm-completed-30-000-digital-closings-with-proof", "source_label": "Proof case study / Google Play" },
+    { "name": "loanDepot", "key_moves": "2024–25 brand refresh + home-page redesign delivering +55% engagement and +70% 'Apply Now' conversions; explicitly benchmarks against Rocket and Better.", "source_url": "https://www.emmawahlstrom.design/work/loandepot-home-page", "source_label": "loanDepot redesign case study" },
+    { "name": "Better (Better Mortgage)", "key_moves": "'Betsy' AI mortgage advisor (industry's first) and 100% online AI-powered One Day Mortgage; $110B+ funded, 600k customers.", "source_url": "https://better.com/", "source_label": "Better Mortgage website" },
+    { "name": "Zillow (Redfin competitor)", "key_moves": "Dominant real-estate search at ~75.8M monthly visitors vs Redfin ~9.8M, pressuring Redfin's home-search experience.", "source_url": "https://www.rubyhome.com/blog/most-visited-real-estate-websites/", "source_label": "RubyHome / Semrush" }
+  ],
+  "industry_benchmarks": [
+    { "benchmark": "Redfin U.S. real estate site rank", "value": "#3 (top full-service brokerage), ~9.8M monthly visitors", "source_url": "https://www.rubyhome.com/blog/most-visited-real-estate-websites/", "source_label": "RubyHome / Semrush 2026" },
+    { "benchmark": "rocketmortgage.com finance category rank (US)", "value": "#33 Banking, Credit & Lending; global rank ~5,931", "source_url": "https://www.similarweb.com/website/rocketmortgage.com/", "source_label": "Similarweb June 2026" },
+    { "benchmark": "Buyers using online tools in home search", "value": "~95%", "source_url": "https://www.rubyhome.com/blog/most-visited-real-estate-websites/", "source_label": "NAR via RubyHome" },
+    { "benchmark": "rocketmortgage.com bounce rate", "value": "54.49%", "source_url": "https://www.similarweb.com/website/rocketmortgage.com/", "source_label": "Similarweb June 2026" }
   ]
 }
